@@ -10,7 +10,7 @@
 [![Stylus](https://img.shields.io/badge/compatible-Stylus-008080?style=flat-square)](https://addons.mozilla.org/firefox/addon/styl-us/)
 [![Licence](https://img.shields.io/badge/licence-CC%20BY--NC--SA%204.0-blue?style=flat-square)](LICENSE)
 
-[**Télécharger LMU-Redesign.json**](https://github.com/FuriousGB/LMUmoche/releases/latest) · [**Variante UserCSS**](https://github.com/FuriousGB/LMUmoche/releases/tag/v7.0.0-beta.1) · [**Signaler un bug**](https://github.com/FuriousGB/LMUmoche/issues/new/choose)
+[**Télécharger LMU-Redesign.json**](https://github.com/FuriousGB/LMUmoche/releases/tag/v7.0.0-beta.1) · [**Variante UserCSS**](https://github.com/FuriousGB/LMUmoche/releases/tag/v7.0.0-beta.1) · [**Signaler un bug**](https://github.com/FuriousGB/LMUmoche/issues/new/choose)
 
 </div>
 
