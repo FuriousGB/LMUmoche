@@ -13,11 +13,12 @@ Refonte visuelle expérimentale des portails de Le Mans Université (`88` domain
 ## Installation dans Stylus
 
 1. Installe **Stylus** dans Firefox ou Zen Browser : https://addons.mozilla.org/firefox/addon/styl-us/
-2. Ouvre le gestionnaire **Stylus** (*Gérer*).
-3. Glisse et dépose [lecture/LMU-Redesign.json](lecture/LMU-Redesign.json) dans la fenêtre (ou clique sur *Importer* dans la colonne de gauche).
-4. Active **LMU Redesign** et désactive les éventuelles anciennes versions.
+2. Télécharge `LMU-Redesign.json` depuis la page [**Releases**](https://github.com/FuriousGB/LMUmoche/releases) (ou utilise [lecture/LMU-Redesign.json](lecture/LMU-Redesign.json)).
+3. Ouvre le gestionnaire **Stylus** (*Gérer*).
+4. Glisse et dépose `LMU-Redesign.json` dans la fenêtre (ou clique sur *Importer* dans la colonne de gauche).
+5. Active **LMU Redesign** et désactive les éventuelles anciennes versions.
 
-Une variante UserCSS est également disponible : [lecture/LMU-Redesign.user.css](lecture/LMU-Redesign.user.css).
+Une variante UserCSS (`LMU-Redesign.user.css`) est également jointe dans les **Releases** et disponible dans [lecture/LMU-Redesign.user.css](lecture/LMU-Redesign.user.css).
 
 ## Organisation du dépôt
 
