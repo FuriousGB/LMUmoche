@@ -173,7 +173,7 @@ function main() {
     '@version      7.0.0',
     '@description  Design system Surface-First pour Le Mans Universite (88 domaines, clair/sombre auto, 0 perte fonctionnelle)',
     '@author       LMU Redesign',
-    '@license      MIT',
+    '@license      CC-BY-NC-SA-4.0',
     '==/UserStyle== */',
   ].join('\n');
 

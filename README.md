@@ -8,7 +8,7 @@
 [![Statut](https://img.shields.io/badge/statut-b%C3%AAta%20%2F%20vibecod%C3%A9-D97706?style=flat-square)](https://github.com/FuriousGB/LMUmoche/releases)
 [![Domaines](https://img.shields.io/badge/domaines-88%20%2A.univ--lemans.fr-282F63?style=flat-square)](#-portails-couverts)
 [![Stylus](https://img.shields.io/badge/compatible-Stylus-008080?style=flat-square)](https://addons.mozilla.org/firefox/addon/styl-us/)
-[![Licence](https://img.shields.io/badge/licence-MIT-blue?style=flat-square)](LICENSE)
+[![Licence](https://img.shields.io/badge/licence-CC%20BY--NC--SA%204.0-blue?style=flat-square)](LICENSE)
 
 [**Télécharger LMU-Redesign.json**](https://github.com/FuriousGB/LMUmoche/releases/latest) · [**Variante UserCSS**](https://github.com/FuriousGB/LMUmoche/releases/tag/v7.0.0-beta.1) · [**Signaler un bug**](https://github.com/FuriousGB/LMUmoche/issues/new/choose)
 
@@ -97,4 +97,4 @@ Les sorties de QA (`travail/qa-artifacts/`) sont ignorées par Git (surcharge po
 Ce dépôt est **public** : ne postez **aucune donnée personnelle** (nom, numéro étudiant, mail, capture non anonymisée ou archive de session) dans les issues ou pull requests. Utilisez le modèle [**Signaler un bug**](https://github.com/FuriousGB/LMUmoche/issues/new/choose).
 
 - Icônes **Papicons** : licence MIT (`travail/userstyle/assets/papicons/LICENSE-PAPICONS.txt`).
-- Code **LMUmoche** : licence [MIT](LICENSE).
+- Code & styles **LMUmoche** : licence [CC BY-NC-SA 4.0](LICENSE) (attribution, pas d'usage commercial ni revente, partage à l'identique).
