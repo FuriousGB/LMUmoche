@@ -1,0 +1,849 @@
+/* ==========================================================================
+   LMU Redesign V7 — Portails Ametys (ENT public, Mon ENT Etudiant, www, UFR, BU)
+   Paint-only : barres marine LMU, boutons orange #D4451B, cartes nettes
+   ========================================================================== */
+
+/* --- 1. Portail ENT public (ent.univ-lemans.fr) --- */
+@-moz-document domain("ent.univ-lemans.fr") {
+  html body {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  html body header[role="banner"].header {
+    background: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-fg) !important;
+    border-bottom-color: var(--lmu-nav-border) !important;
+  }
+
+  html body header[role="banner"].header .headerTitle {
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  html body header[role="banner"].header .headerContainer .headerBarNav .headerItem .headerItemLink {
+    border-radius: var(--md-sys-shape-pill) !important;
+    border-color: var(--lmu-nav-border) !important;
+    background: var(--lmu-nav-hover) !important;
+    color: var(--lmu-nav-fg) !important;
+    text-decoration: none !important;
+  }
+
+  html body header[role="banner"].header .headerContainer .headerBarNav .headerItem .headerItemLink:hover {
+    background: var(--lmu-nav-active-bg) !important;
+    color: var(--lmu-nav-active-fg) !important;
+    border-color: transparent !important;
+  }
+
+  html body main[role="main"] .ametys-cms-content.article.main {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-xl) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  html body main[role="main"] .ametys-richtext-title-1,
+  html body main[role="main"] h2 {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  html body main[role="main"] .ametys-cms-content .ctaPrimary,
+  html body main[role="main"] .ametys-cms-service .ctaPrimary {
+    border-radius: var(--md-sys-shape-pill) !important;
+    background: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    text-decoration: none !important;
+  }
+
+  html body main[role="main"] .ametys-cms-content .ctaPrimary:hover,
+  html body main[role="main"] .ametys-cms-service .ctaPrimary:hover {
+    background: var(--md-sys-color-primary-hover) !important;
+    color: var(--md-sys-color-on-primary) !important;
+  }
+
+  html body footer[role="contentinfo"].footer {
+    background: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-muted) !important;
+    border-top-color: var(--lmu-nav-border) !important;
+    box-shadow: none !important;
+  }
+
+  html body footer[role="contentinfo"].footer h3 {
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  html body footer[role="contentinfo"].footer a {
+    background: transparent !important;
+    border-radius: var(--md-sys-shape-sm) !important;
+    color: var(--lmu-nav-muted) !important;
+    text-decoration: none;
+  }
+
+  html body footer[role="contentinfo"].footer .contactList a:hover,
+  html body footer[role="contentinfo"].footer a:hover {
+    background: var(--lmu-nav-hover) !important;
+    color: var(--lmu-nav-fg) !important;
+    text-decoration: underline;
+  }
+
+  html body footer[role="contentinfo"].footer .footerBottomContainer {
+    border-top-color: var(--lmu-nav-border);
+  }
+}
+
+/* --- 2. Mon ENT Etudiant & Intranet --- */
+@-moz-document domain("mon-ent-etudiant.univ-lemans.fr"), domain("intranet.univ-lemans.fr") {
+  html body {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  html body .menuPrincipal {
+    background: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-fg) !important;
+    border-right-color: var(--lmu-nav-border) !important;
+    box-shadow: none !important;
+  }
+
+  html body .menuPrincipal .menuImgTitleLink {
+    border-radius: var(--md-sys-shape-md);
+  }
+
+  html body .menuPrincipal .menuImgTitleLink .ENTetudiant {
+    color: var(--lmu-nav-muted) !important;
+  }
+
+  html body .menuPrincipal .menuImgTitleLink .campusEtMoi {
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  html body .menuPrincipal .moteurRecherche {
+    background: var(--lmu-nav-field) !important;
+    border-color: var(--lmu-nav-border) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  html body .menuPrincipal .moteurRecherche i {
+    color: var(--lmu-nav-muted) !important;
+  }
+
+  html body .menuPrincipal .moteurRecherche form input[type="text"] {
+    background: transparent !important;
+    color: var(--lmu-nav-fg) !important;
+    border-color: transparent !important;
+  }
+
+  html body .menuPrincipal .moteurRecherche form input[type="text"]::placeholder {
+    color: var(--lmu-nav-muted) !important;
+    opacity: 1 !important;
+  }
+
+  html body .menuPrincipal .moteurRecherche form input[type="submit"],
+  html body .menuPrincipal .moteurRecherche form button[type="submit"] {
+    background: var(--lmu-nav-active-bg) !important;
+    color: var(--lmu-nav-active-fg) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+    cursor: pointer;
+  }
+
+  html body .menuPrincipal .moteurRecherche form input[type="submit"]:hover,
+  html body .menuPrincipal .moteurRecherche form button[type="submit"]:hover {
+    background: var(--md-sys-color-primary-hover) !important;
+  }
+
+  html body .menuPrincipal .listItems {
+    background: transparent !important;
+  }
+
+  html body .menuPrincipal .listItems .li-categorie a {
+    border-radius: var(--md-sys-shape-pill) !important;
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  html body .menuPrincipal .listItems .li-categorie a i {
+    color: var(--lmu-nav-muted) !important;
+  }
+
+  html body .menuPrincipal .listItems a:hover {
+    background: var(--lmu-nav-hover) !important;
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  html body .menuPrincipal .listItems a:hover i {
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  html body .menuPrincipal .listItems .li-categorie .li-sousCategorie {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-2) !important;
+  }
+
+  html body .menuPrincipal .listItems .li-categorie .li-sousCategorie .camp-second a {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  html body .menuPrincipal .listItems .li-categorie .li-sousCategorie .camp-second a:hover {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  nav.navbar.fixed-top.intraMenuMobile[role="navigation"] {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-bottom-color: var(--md-sys-color-outline-variant) !important;
+    box-shadow: none !important;
+  }
+
+  nav.navbar.fixed-top.intraMenuMobile .ENTetudiant,
+  nav.navbar.fixed-top.intraMenuMobile .campusEtMoi,
+  nav.navbar.fixed-top.intraMenuMobile .burger i,
+  nav.navbar.fixed-top.intraMenuMobile a,
+  nav.navbar.fixed-top.intraMenuMobile button {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  div#offcanvasNavbar.offcanvas.menuDeroule,
+  div#offcanvasNavbar.offcanvas.menuDeroule .offcanvas-header,
+  div#offcanvasNavbar.offcanvas.menuDeroule .offcanvas-body {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  div#offcanvasNavbar.offcanvas.menuDeroule .offcanvas-header h2,
+  div#offcanvasNavbar.offcanvas.menuDeroule .offcanvas-header .btnClose i {
+    background: transparent !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  div#offcanvasNavbar.offcanvas.menuDeroule .search-responsive {
+    background: var(--md-sys-color-surface-container-low) !important;
+    border-bottom-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  div#offcanvasNavbar.offcanvas.menuDeroule .search-responsive i {
+    color: var(--md-sys-color-on-surface-variant) !important;
+  }
+
+  div#offcanvasNavbar.offcanvas.menuDeroule .search-responsive form input {
+    background: var(--lmu-input-bg) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  div#offcanvasNavbar.offcanvas.menuDeroule .search-responsive form button {
+    background: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  div#offcanvasNavbar.offcanvas.menuDeroule .navbar-nav .nav-item,
+  div#offcanvasNavbar.offcanvas.menuDeroule .navbar-nav .nav-item ul {
+    background: transparent !important;
+  }
+
+  div#offcanvasNavbar.offcanvas.menuDeroule .navbar-nav .nav-item a,
+  div#offcanvasNavbar.offcanvas.menuDeroule .navbar-nav .nav-item button {
+    color: var(--md-sys-color-on-surface) !important;
+    border-bottom-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  div#offcanvasNavbar.offcanvas.menuDeroule .navbar-nav .nav-item a:hover,
+  div#offcanvasNavbar.offcanvas.menuDeroule .navbar-nav .nav-item button:hover {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  html body main {
+    background-color: var(--lmu-bg) !important;
+    color: var(--lmu-text) !important;
+  }
+
+  /* Reorganisation CSS Grid non destructive (6.2 : 1280px, 2 col > 900px) */
+  html body main {
+    max-width: 1280px;
+    margin-inline: auto;
+  }
+
+  @media (min-width: 900px) {
+    html body main > .container-fluid > .row,
+    html body main > .container > .row {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+      gap: var(--lmu-space-6);
+      align-items: start;
+    }
+
+    html body main > .container-fluid > .row > [class*="col-"]:first-child,
+    html body main > .container > .row > [class*="col-"]:first-child {
+      grid-column: 1;
+      width: auto !important;
+      max-width: none !important;
+    }
+
+    html body main > .container-fluid > .row > [class*="col-"]:nth-child(2),
+    html body main > .container > .row > [class*="col-"]:nth-child(2) {
+      grid-column: 2;
+      width: auto !important;
+      max-width: none !important;
+    }
+  }
+
+
+  html body main .ametys-cms-content,
+  html body main .ametys-cms-service,
+  html body main [role="region"] {
+    background: transparent !important;
+    box-shadow: none !important;
+    color: var(--md-sys-color-on-surface);
+  }
+
+  html body main h1,
+  html body main h2,
+  html body main h3,
+  html body main h4,
+  html body main h5,
+  html body main h6 {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  html body main ol.breadcrumb a,
+  html body main .breadcrumb a {
+    color: var(--lmu-link) !important;
+  }
+
+  html body main p.withFond,
+  html body main .withFond,
+  html body main p.secondaryTwo,
+  html body main .secondaryTwo {
+    background-color: var(--md-sys-color-tertiary-container) !important;
+    color: var(--md-sys-color-on-tertiary-container) !important;
+  }
+
+  html body main .ametys-cms-content :is(h1, h2, h3, h4, h5, h6, p, li, strong, em):not(.withFond):not(.secondaryTwo):not(.badge):not(.ctaPrimary):not(.ctaSecondary),
+  html body main .ametys-cms-service :is(h1, h2, h3, h4, h5, h6, p, li, strong, em):not(.withFond):not(.secondaryTwo):not(.badge):not(.ctaPrimary):not(.ctaSecondary) {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  html body main .ametys-cms-content :is(.card-text, .abstractText, .dates, .campusDescription),
+  html body main .ametys-cms-service :is(.card-text, .abstractText, .dates, .campusDescription) {
+    color: var(--md-sys-color-on-surface-variant) !important;
+  }
+
+  html body main .ametys-cms-content a:not([class*="cta"]):not([class*="btn"]):not(.badge),
+  html body main .ametys-cms-service a:not([class*="cta"]):not([class*="btn"]):not(.badge) {
+    color: var(--lmu-link) !important;
+  }
+
+  html body main .card a .card-title,
+  html body main .abstract a .contentTitle {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  html body main .card a .card-body,
+  html body main .card a .card-text,
+  html body main .abstract a .abstractText,
+  html body main .abstract a .dates {
+    color: var(--md-sys-color-on-surface-variant) !important;
+  }
+
+  html body main .ametys-cms-service.filtered-pages.filtered-pagesDefaut .serviceContainer .page-list .pageList,
+  html body main .ametys-cms-content.viewUtilLink .containerUtilLink,
+  html body main .ametys-cms-content.viewUtilLink .utilLinks,
+  html body main [class*="essentiel" i]:not(:has(> h2)),
+  html body main .ametys-cms-content:not(.cards):not(.homeTitle):not(.main) > div:has(> ul a) {
+    background: var(--lmu-surface) !important;
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  html body main .ametys-cms-service.filtered-pages.filtered-pagesDefaut .serviceContainer .page-list .pageList .page-list-item,
+  html body main .ametys-cms-content.viewUtilLink .utilLinks .linkItem,
+  html body main [class*="essentiel" i] li,
+  html body main .ametys-cms-content:not(.cards):not(.homeTitle):not(.main) ul li {
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+  }
+
+  html body main .ametys-cms-service.filtered-pages.filtered-pagesDefaut .serviceContainer .page-list .pageList .page-list-item a,
+  html body main .ametys-cms-content.viewUtilLink .utilLinks .linkItem a,
+  html body main [class*="essentiel" i] a,
+  html body main .ametys-cms-content:not(.cards):not(.homeTitle):not(.main) ul li a {
+    color: var(--lmu-link) !important;
+    text-decoration: none !important;
+    background: transparent !important;
+  }
+
+  html body main .ametys-cms-service.filtered-pages.filtered-pagesDefaut .serviceContainer .page-list .pageList .page-list-item a:hover,
+  html body main .ametys-cms-content.viewUtilLink .utilLinks .linkItem a:hover,
+  html body main [class*="essentiel" i] a:hover,
+  html body main .ametys-cms-content:not(.cards):not(.homeTitle):not(.main) ul li a:hover {
+    color: var(--lmu-link-hover) !important;
+    text-decoration: underline !important;
+  }
+
+  html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer,
+  html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list,
+  html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList {
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item,
+  html body main .ametys-cms-service.filtered-pages.filtered-liensUtiles .serviceContainer .pagesListPage .page-list .pageList .page-list-item a,
+  html body main .ametys-cms-content.link .card,
+  html body main [class*="raccourci" i],
+  html body main [class*="tuile" i],
+  html body main [class*="rubrique" i],
+  html body main [class*="tile" i],
+  html body main [class*="shortcut" i],
+  html body main .row > [class*="col-"] > a:not(.ctaPrimary),
+  html body main .bg-light,
+  html body main .bg-white,
+  html body main .bg-secondary {
+    background: var(--lmu-surface) !important;
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item a,
+  html body main .ametys-cms-content.link .card a,
+  html body main .ametys-cms-content.link .card .card-body,
+  html body main .ametys-cms-content.link .card .card-title,
+  html body main [class*="raccourci" i] *,
+  html body main [class*="tuile" i] *,
+  html body main [class*="rubrique" i] *,
+  html body main [class*="tile" i] *,
+  html body main [class*="shortcut" i] *,
+  html body main .row > [class*="col-"] > a:not(.ctaPrimary) * {
+    background: transparent !important;
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+
+  html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item:hover,
+  html body main .ametys-cms-service.filtered-pages.filtered-liensUtiles .serviceContainer .pagesListPage .page-list .pageList .page-list-item a:hover,
+  html body main .ametys-cms-content.link .card:hover,
+  html body main [class*="tuile" i]:hover,
+  html body main [class*="raccourci" i]:hover,
+  html body main [class*="rubrique" i]:hover,
+  html body main .row > [class*="col-"] > a:not(.ctaPrimary):hover {
+    background: var(--md-sys-color-primary-container) !important;
+    background-color: var(--md-sys-color-primary-container) !important;
+    color: var(--md-sys-color-on-primary-container) !important;
+    border-color: var(--md-sys-color-primary) !important;
+  }
+
+  html body main .ametys-cms-content.cards {
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  html body main .ametys-cms-content.cards .card {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  html body main .ametys-cms-content.cards .card:hover {
+    border-color: var(--md-sys-color-primary) !important;
+  }
+
+  html body main .ametys-cms-content.cards .card a {
+    color: var(--md-sys-color-on-surface) !important;
+    text-decoration: none !important;
+  }
+
+  html body main .ametys-cms-content.cards .card img {
+    border-radius: 0 !important;
+  }
+
+  html body main .ametys-cms-content.cards .card .card-body {
+    background: transparent !important;
+  }
+
+  html body main .ametys-cms-content.cards .card .card-body .card-title,
+  html body main .ametys-cms-content.cards .card .card-body .card-title * {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  html body main .ametys-cms-content.cards .card .card-body .card-text,
+  html body main .ametys-cms-content.cards .card .card-body p,
+  html body main .ametys-cms-content.cards .card .card-body div,
+  html body main .ametys-cms-content.cards .card .card-body span {
+    color: var(--md-sys-color-on-surface-variant) !important;
+  }
+
+  html body main .ametys-cms-content.cards .card a .badge,
+  html body main .badge {
+    background: var(--md-sys-color-tertiary-container) !important;
+    color: var(--md-sys-color-on-tertiary-container) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  html body main .ametys-cms-content.main:not(.cards):not(.homeTitle) {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  html body main .ametys-cms-content.main p,
+  html body main .ametys-cms-content.main li,
+  html body main .ametys-cms-content.main dd,
+  html body main .ametys-cms-content.main dt {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  html body main .ctaPrimary,
+  html body main .serviceButton a,
+  html body main .link a {
+    background: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  html body main .ctaPrimary:hover,
+  html body main .serviceButton a:hover,
+  html body main .link a:hover {
+    background: var(--md-sys-color-primary-hover) !important;
+    color: var(--md-sys-color-on-primary) !important;
+  }
+
+  html body main a.ctaSecondary,
+  html body main .ctaSecondary {
+    background: transparent !important;
+    color: var(--md-sys-color-secondary) !important;
+    border-color: var(--md-sys-color-secondary) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  html body main a.ctaSecondary:hover,
+  html body main .ctaSecondary:hover {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  html body footer[role="contentinfo"],
+  html body footer {
+    background: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-muted) !important;
+    border-top-color: var(--lmu-nav-border) !important;
+    box-shadow: none !important;
+  }
+
+  html body footer .directAccessIntitule,
+  html body footer .footerComposantesIntitule,
+  html body footer h2,
+  html body footer h2.footerTitle,
+  html body footer h3 {
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  html body footer a {
+    color: var(--lmu-nav-muted) !important;
+    text-decoration: none;
+  }
+
+  html body footer a:hover {
+    color: var(--lmu-nav-fg) !important;
+    text-decoration: underline;
+  }
+
+  html body footer .reseauxSociaux .reseauxSociauxList .reseauxSociauxItem .reseauxSociauxItemLink {
+    background: var(--lmu-nav-hover) !important;
+    color: var(--lmu-nav-fg) !important;
+  }
+}
+
+/* --- 3. Portails institutionnels Ametys (www, bibliotheques, UFR, labos, SUAPS, sante) --- */
+@-moz-document domain("bibliotheques.univ-lemans.fr"), domain("www.univ-lemans.fr"), domain("sciences.univ-lemans.fr"), domain("ecodroit.univ-lemans.fr"), domain("lettres.univ-lemans.fr"), domain("ensim.univ-lemans.fr"), domain("iut.univ-lemans.fr"), domain("iut-laval.univ-lemans.fr"), domain("eve.univ-lemans.fr"), domain("iags.univ-lemans.fr"), domain("ic2.univ-lemans.fr"), domain("ira.univ-lemans.fr"), domain("laum.univ-lemans.fr"), domain("lium.univ-lemans.fr"), domain("lmm.univ-lemans.fr"), domain("immm.univ-lemans.fr"), domain("chartes.univ-lemans.fr"), domain("documaine.univ-lemans.fr"), domain("ufrst.univ-lemans.fr"), domain("suaps.univ-lemans.fr"), domain("sante.univ-lemans.fr") {
+  html body {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  header,
+  header .headerBUTitle,
+  header [class*="Title" i],
+  nav.topBarNav,
+  nav.menuPrincipal.navbar,
+  .menuPrincipalMobile,
+  nav#offcanvasNavbar.offcanvas,
+  footer.footer[role="contentinfo"],
+  footer[role="contentinfo"] {
+    background: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-fg) !important;
+    border-color: var(--lmu-nav-border) !important;
+    box-shadow: none !important;
+  }
+
+  header .headerBUTitle p,
+  header [class*="Title" i] p {
+    background: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-fg) !important;
+    border-bottom-color: var(--lmu-nav-border) !important;
+  }
+
+  header a,
+  nav.menuPrincipal.navbar .nav-link,
+  nav.menuPrincipal.navbar .nav-link i,
+  .menuPrincipalMobile button i,
+  nav#offcanvasNavbar a,
+  footer.footer a,
+  footer[role="contentinfo"] a {
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  nav.menuPrincipal.navbar .nav-link:hover,
+  nav.menuPrincipal.navbar .nav-link.show {
+    background: var(--lmu-nav-hover) !important;
+    color: var(--lmu-nav-fg) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  nav.menuPrincipal.navbar .dropdown-menu,
+  .menuPrincipalMobile .offcanvas-header,
+  .menuPrincipalMobile .menu-container,
+  .menuPrincipalMobile .offcanvas .menu-container .menu .menuItem.active,
+  .menuPrincipalMobile .offcanvas .menu-container .menu .menuItem .sousMenu.activeMenu .sousMenuItem.activeSousItem {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  nav.menuPrincipal.navbar .dropdown-item,
+  nav.menuPrincipal.navbar .sousMenuItem,
+  nav.menuPrincipal.navbar .sousMenuItem a {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  nav.menuPrincipal.navbar .dropdown-item:hover,
+  nav.menuPrincipal.navbar .sousMenuItem a:hover {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  footer.footer h2,
+  footer.footer h2.footerTitle,
+  footer.footer h3,
+  footer[role="contentinfo"] h2,
+  footer[role="contentinfo"] h2.footerTitle,
+  footer[role="contentinfo"] h3,
+  footer .directAccessIntitule,
+  footer .footerComposantesIntitule {
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  section.menu-responsive nav.navbar,
+  section.menu-responsive nav.navbar a {
+    background: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  footer .reseauxSociaux .reseauxSociauxList .reseauxSociauxItem .reseauxSociauxItemLink,
+  footer.footer :is(.coordonneesPhone, .footerContactLink, .footerPlanLink) {
+    background-color: var(--lmu-nav-hover) !important;
+    border-color: var(--lmu-nav-border) !important;
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  main[role="main"] .formEbsco,
+  main[role="main"] li.grilleListItem,
+  main[role="main"] li.content-list,
+  main[role="main"] .ressourcesPrincipalesItem,
+  main[role="main"] .ametys-cms-content.cards .card,
+  main[role="main"] .ametys-cms-content.main:not(.homeTitle),
+  .ametys-cms-content.view-abstract {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  main[role="main"] .ressourcesSecondairesItem {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+    box-shadow: none !important;
+  }
+
+  main[role="main"] .ressourcesPrincipalesItem:hover,
+  main[role="main"] .ressourcesSecondairesItem:hover {
+    background: var(--md-sys-color-primary-container) !important;
+    color: var(--md-sys-color-on-primary-container) !important;
+    border-color: var(--md-sys-color-primary) !important;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    main[role="main"] .ressourcesPrincipalesItem img,
+    main[role="main"] .ressourcesSecondairesItem img {
+      filter: brightness(0) invert(1) opacity(0.92);
+    }
+  }
+
+  main[role="main"] h1,
+  main[role="main"] h2,
+  main[role="main"] h3,
+  main[role="main"] .ressourcesTitle,
+  main[role="main"] .ressourcesPrincipalesItemLink,
+  main[role="main"] .ressourcesSecondairesItemLink,
+  main[role="main"] .ressourcesLink,
+  main[role="main"] .ametys-cms-content.cards .card .card-title,
+  main[role="main"] .ametys-cms-content.cards .card .card-text {
+    color: inherit !important;
+  }
+
+  main[role="main"] ol.breadcrumb a,
+  main[role="main"] .breadcrumb a {
+    color: var(--lmu-link) !important;
+  }
+
+  main[role="main"] p.withFond,
+  main[role="main"] .withFond,
+  main[role="main"] p.secondaryTwo,
+  main[role="main"] .secondaryTwo {
+    background-color: var(--md-sys-color-tertiary-container) !important;
+    color: var(--md-sys-color-on-tertiary-container) !important;
+  }
+
+  main[role="main"] .ametys-cms-content :is(h1, h2, h3, h4, h5, h6, p, li, strong, em):not(.withFond):not(.secondaryTwo):not(.badge):not(.ctaPrimary):not(.ctaSecondary),
+  main[role="main"] .ametys-cms-service :is(h1, h2, h3, h4, h5, h6, p, li, strong, em):not(.withFond):not(.secondaryTwo):not(.badge):not(.ctaPrimary):not(.ctaSecondary),
+  h2.art-postheader,
+  h2.art-postheader :is(span, a),
+  h3.art-postheader,
+  h3.art-postheader :is(span, a),
+  .ametys-cms-content.view-abstract :is(p, span, div, abbr, time, small, strong, em),
+  .ametys-cms-service.filtered-contents-abstract :is(h2, span, p),
+  .view-main,
+  .view-main :is(p, span, li) {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .ametys-cms-content.view-abstract a:not([class*="cta"]):not([class*="btn"]):not(.badge),
+  .ametys-cms-service.filtered-contents-abstract a:not([class*="cta"]):not([class*="btn"]):not(.badge) {
+    color: var(--lmu-link) !important;
+  }
+
+  .affluencesDiv .affluences-timetable,
+  .affluencesDiv .affluences-timetable-container,
+  .affluencesDiv .affluences-timetable-navbar,
+  .affluencesDiv .affluences-timetable-navbar button {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .affluencesDiv .affluences-timetable :is(div, span, li, p, h2, h3, h4, strong, button) {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  main[role="main"] .badge,
+  .ametys-cms-content .badge,
+  .imageAbstract p.badge {
+    background-color: var(--md-sys-color-tertiary-container) !important;
+    color: var(--md-sys-color-on-tertiary-container) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  main[role="main"] .ametys-cms-content :is(.card-text, .abstractText, .dates, .campusDescription),
+  main[role="main"] .ametys-cms-service :is(.card-text, .abstractText, .dates, .campusDescription),
+  main[role="main"] .card a .card-body,
+  main[role="main"] .card a .card-text,
+  main[role="main"] .abstract a .abstractText,
+  main[role="main"] .abstract a .dates {
+    color: var(--md-sys-color-on-surface-variant) !important;
+  }
+
+  main[role="main"] .ametys-cms-content a:not([class*="cta"]):not([class*="btn"]):not(.badge),
+  main[role="main"] .ametys-cms-service a:not([class*="cta"]):not([class*="btn"]):not(.badge) {
+    color: var(--lmu-link) !important;
+  }
+
+  main[role="main"] .card a .card-title,
+  main[role="main"] .abstract a .contentTitle {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  main[role="main"] .ressourcesPrincipalesItem a,
+  main[role="main"] .ressourcesPrincipalesItem a *,
+  main[role="main"] .ressourcesSecondairesItem a,
+  main[role="main"] .ressourcesSecondairesItem a * {
+    color: inherit !important;
+  }
+
+  main[role="main"] a.ctaSecondary,
+  main[role="main"] .ctaSecondary {
+    background: transparent !important;
+    color: var(--md-sys-color-secondary) !important;
+    border-color: var(--md-sys-color-secondary) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  main[role="main"] a.ctaSecondary:hover,
+  main[role="main"] .ctaSecondary:hover {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  main[role="main"] .formEbsco fieldset,
+  main[role="main"] .formEbsco label {
+    background: transparent !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  main[role="main"] form.ebscoSearch button[type="submit"],
+  main[role="main"] form.ebscoSearch input[type="submit"] {
+    background: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .partie-gauche,
+    .wrapper-partie-gauche,
+    .separatif-gauche-1,
+    .separatif-gauche-2,
+    .back-menu,
+    .container-menu-gauche2,
+    .menu-gauche2,
+    .menu-responsive {
+      background-color: var(--lmu-surface) !important;
+      color: var(--md-sys-color-on-surface) !important;
+      border-color: var(--md-sys-color-outline-variant) !important;
+    }
+
+    .partie-gauche a,
+    .partie-gauche a *,
+    .legende-menu-gauche,
+    .menu-gauche a,
+    .menu-gauche2 :is(a, span, div),
+    .container-menu-gauche2 a,
+    .legende-menu-gauche a {
+      background-color: transparent !important;
+      color: var(--md-sys-color-on-surface) !important;
+    }
+
+    #logo-large,
+    .partie-gauche img[src*="logo" i],
+    .legende-menu-gauche img[src*="logo" i] {
+      filter: brightness(0) invert(1);
+    }
+  }
+}

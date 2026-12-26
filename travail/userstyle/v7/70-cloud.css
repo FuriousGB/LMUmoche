@@ -1,0 +1,198 @@
+/* ==========================================================================
+   LMU Redesign V7 — Espaces Cloud personnels & transfert de fichiers (Palier C)
+   Nextcloud par variables natives (--color-*), FileSender avec 4 niveaux boutons
+   ========================================================================== */
+
+@-moz-document domain("umbox.univ-lemans.fr"), domain("cloud.univ-lemans.fr"), domain("nextcloud.univ-lemans.fr"), domain("owncloud.univ-lemans.fr"), domain("drive.univ-lemans.fr"), domain("stockage.univ-lemans.fr") {
+  :root {
+    --color-main-background: var(--lmu-bg);
+    --color-main-background-translucent: var(--lmu-surface);
+    --color-background-hover: var(--lmu-surface-subtle);
+    --color-background-dark: var(--lmu-surface-subtle);
+    --color-background-darker: var(--lmu-border);
+    --color-background-plain: var(--lmu-surface-subtle);
+    --color-main-text: var(--lmu-text);
+    --color-text-light: var(--lmu-text-muted);
+    --color-text-lighter: var(--lmu-text-muted);
+    --color-text-maxcontrast: var(--lmu-text);
+    --color-primary: var(--lmu-primary);
+    --color-primary-element: var(--lmu-primary);
+    --color-primary-element-hover: var(--lmu-primary-hover);
+    --color-primary-element-light: var(--lmu-primary-soft);
+    --color-primary-element-text: var(--lmu-on-primary);
+    --color-primary-element-text-dark: var(--lmu-on-primary-soft);
+    --color-primary-text: var(--lmu-link);
+    --color-border: var(--lmu-border);
+    --color-border-dark: var(--lmu-border-strong);
+    --color-border-maxcontrast: var(--lmu-border-strong);
+    --color-error: var(--lmu-danger);
+    --color-warning: var(--lmu-warning);
+    --color-success: var(--lmu-success);
+    --border-radius: var(--lmu-radius-md);
+    --border-radius-large: var(--lmu-radius-lg);
+    --border-radius-pill: var(--lmu-radius-pill);
+    --border-radius-container: var(--lmu-radius-xl);
+  }
+
+  body#body-user,
+  body#body-login {
+    background-color: var(--lmu-bg);
+    background-image: none;
+    color: var(--lmu-text);
+  }
+
+  header#header,
+  .header,
+  body#body-login #header.header-guest,
+  body#body-login footer.guest-box {
+    background: var(--lmu-surface);
+    color: var(--lmu-text);
+    border-bottom: 1px solid var(--lmu-border);
+    box-shadow: none;
+  }
+
+  header#header a,
+  .header-menu__trigger,
+  #header .app-menu__entry {
+    color: var(--lmu-text);
+  }
+
+  #header .app-menu__entry--active,
+  #header .app-menu__entry:hover {
+    background: var(--lmu-primary-soft);
+    color: var(--lmu-on-primary-soft);
+    border-radius: var(--lmu-radius-md);
+  }
+
+  #app-navigation,
+  .app-navigation {
+    background: var(--lmu-surface);
+    color: var(--lmu-text);
+    border-right: 1px solid var(--lmu-border);
+  }
+
+  #app-navigation .app-navigation-entry,
+  .app-navigation-entry-link {
+    border-radius: var(--lmu-radius-md);
+    color: var(--lmu-text-muted);
+  }
+
+  #app-navigation .app-navigation-entry:hover,
+  .app-navigation-entry-link:hover {
+    background: var(--lmu-surface-subtle);
+    color: var(--lmu-text);
+  }
+
+  /* Selection 8px + bordure gauche nette sans croissant inset */
+  #app-navigation .app-navigation-entry.active,
+  #app-navigation .app-navigation-entry > a.active,
+  .app-navigation-entry--active > .app-navigation-entry-link {
+    background: var(--lmu-primary-soft);
+    color: var(--lmu-on-primary-soft);
+    border-left: 3px solid var(--lmu-primary);
+    box-shadow: none;
+  }
+
+  .files-list__row--active,
+  #app-content tbody tr.selected {
+    background-color: var(--lmu-primary-soft);
+    color: var(--lmu-on-primary-soft);
+    border-left: 3px solid var(--lmu-primary);
+    box-shadow: none;
+  }
+
+  .button-vue--vue-primary,
+  #controls .button.new,
+  button.primary,
+  input[type="submit"].primary {
+    background: var(--lmu-primary);
+    color: var(--lmu-on-primary);
+    border-color: transparent;
+    border-radius: var(--lmu-radius-pill);
+    padding-inline: var(--lmu-space-4);
+  }
+
+  .button-vue--vue-primary:hover,
+  #controls .button.new:hover {
+    background: var(--lmu-primary-hover);
+  }
+
+  .button-vue--vue-secondary {
+    background: var(--lmu-surface);
+    color: var(--lmu-text);
+    border: 1px solid var(--lmu-border-strong);
+    border-radius: var(--lmu-radius-md);
+  }
+
+  .button-vue--vue-secondary:hover {
+    background: var(--lmu-surface-subtle);
+  }
+
+  body#body-login #login {
+    background: var(--lmu-surface);
+    border: 1px solid var(--lmu-border);
+    border-radius: var(--lmu-radius-xl);
+    box-shadow: none;
+  }
+}
+
+@-moz-document domain("filesender.univ-lemans.fr") {
+  html,
+  body {
+    background: var(--lmu-bg) !important;
+    color: var(--lmu-text) !important;
+  }
+
+  #wrap,
+  .box,
+  .core,
+  .upload_box,
+  .file_selector {
+    background: var(--lmu-surface) !important;
+    color: var(--lmu-text) !important;
+    border: 1px solid var(--lmu-border) !important;
+    border-radius: var(--lmu-radius-lg) !important;
+    box-shadow: none !important;
+  }
+
+  /* Hierarchie 4 niveaux sur FileSender */
+  a.button,
+  button:not([type="submit"]),
+  input[type="button"] {
+    background: var(--lmu-surface);
+    color: var(--lmu-text);
+    border: 1px solid var(--lmu-border-strong);
+    border-radius: var(--lmu-radius-md);
+  }
+
+  a.button:hover,
+  button:not([type="submit"]):hover,
+  input[type="button"]:hover {
+    background: var(--lmu-surface-subtle);
+  }
+
+  .start_upload,
+  button[type="submit"],
+  input[type="submit"],
+  .btn-primary {
+    background: var(--lmu-primary) !important;
+    color: var(--lmu-on-primary) !important;
+    border-color: transparent !important;
+    border-radius: var(--lmu-radius-pill) !important;
+    padding-inline: var(--lmu-space-4);
+  }
+
+  .start_upload:hover,
+  button[type="submit"]:hover,
+  input[type="submit"]:hover {
+    background: var(--lmu-primary-hover) !important;
+  }
+
+  .delete,
+  .btn-danger {
+    background: transparent;
+    color: var(--lmu-danger);
+    border: 1px solid var(--lmu-danger);
+    border-radius: var(--lmu-radius-md);
+  }
+}

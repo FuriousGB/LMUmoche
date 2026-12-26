@@ -1,0 +1,213 @@
+/* ==========================================================================
+   LMU Redesign V4 — Material 3 Expressive Motion & Shape Morphing
+   Ressort spatial & effets M3E (border-radius morphing, GPU transform/opacity)
+   Zero transition sur *, zero hover transform qui casse hitboxes/.li-sousCategorie
+   ========================================================================== */
+
+@keyframes lmu-m3-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.975);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes lmu-m3-stagger-tile {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes lmu-m3-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes lmu-m3-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes lmu-m3-reveal-scroll {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* --- 1. Transitions ciblées sur composants interactifs (hors * et ADE) --- */
+:where(a, button, input, select, textarea, summary, .btn, .v-button, .v-menubar-menuitem, .valo-menu-item, .nav-link, .dropdown-item, .page-link) {
+  transition:
+    background-color var(--lmu-duration-short) var(--md-sys-motion-spring-effects),
+    border-color var(--lmu-duration-short) var(--md-sys-motion-spring-effects),
+    color var(--lmu-duration-short) var(--md-sys-motion-spring-effects),
+    border-radius var(--lmu-duration-medium) var(--md-sys-motion-spring-spatial),
+    transform var(--lmu-duration-short) var(--md-sys-motion-spring-spatial);
+}
+
+:where(.card, .block, .coursebox, .v-panel, .page-list-item, .ressourcesPrincipalesItem, .ressourcesSecondairesItem, .menuPanel li a) {
+  transition:
+    background-color var(--lmu-duration-medium) var(--md-sys-motion-spring-effects),
+    border-color var(--lmu-duration-medium) var(--md-sys-motion-spring-effects),
+    border-radius var(--lmu-duration-medium) var(--md-sys-motion-spring-spatial),
+    transform var(--lmu-duration-medium) var(--md-sys-motion-spring-spatial);
+}
+
+/* --- 2. Entrees principales avec ressort spatial --- */
+#loginForm,
+.container-content,
+.heroBanner,
+#page-content .card,
+.coursemos-login-card,
+.v-panel,
+#messagelist,
+#messageframe {
+  animation: lmu-m3-enter var(--lmu-duration-long) var(--md-sys-motion-spring-spatial) both;
+}
+
+/* --- 3. Apparition en cascade (stagger) des tuiles et cartes --- */
+.filtered-pagesGrille .page-list-item,
+.ressourcesPrincipalesItem,
+.ressourcesSecondairesItem,
+.filActu-content .page-list-item,
+.coursebox {
+  animation: lmu-m3-stagger-tile var(--lmu-duration-long) var(--md-sys-motion-spring-spatial) both;
+}
+
+.filtered-pagesGrille .page-list-item:nth-child(2),
+.ressourcesPrincipalesItem:nth-child(2),
+.filActu-content .page-list-item:nth-child(2),
+.coursebox:nth-child(2) { animation-delay: 45ms; }
+
+.filtered-pagesGrille .page-list-item:nth-child(3),
+.ressourcesPrincipalesItem:nth-child(3),
+.filActu-content .page-list-item:nth-child(3),
+.coursebox:nth-child(3) { animation-delay: 90ms; }
+
+.filtered-pagesGrille .page-list-item:nth-child(4),
+.ressourcesPrincipalesItem:nth-child(4),
+.filActu-content .page-list-item:nth-child(4),
+.coursebox:nth-child(4) { animation-delay: 135ms; }
+
+.filtered-pagesGrille .page-list-item:nth-child(5),
+.ressourcesPrincipalesItem:nth-child(5),
+.filActu-content .page-list-item:nth-child(5),
+.coursebox:nth-child(5) { animation-delay: 180ms; }
+
+.filtered-pagesGrille .page-list-item:nth-child(6),
+.ressourcesPrincipalesItem:nth-child(6),
+.filActu-content .page-list-item:nth-child(6),
+.coursebox:nth-child(6) { animation-delay: 225ms; }
+
+/* --- 4. Modales, popovers et menus (opacity uniquement sur .li-sousCategorie pour ne pas casser translateX(5000px)) --- */
+.dropdown-menu.show,
+.modal.show .modal-dialog,
+.popover.show,
+.ui-menu:not([style*="display: none"]),
+.v-window,
+.v-popupview-popup,
+[role="dialog"]:not([aria-hidden="true"]) {
+  animation: lmu-m3-pop var(--lmu-duration-medium) var(--md-sys-motion-spring-spatial) both;
+}
+
+.menuPrincipal .listItems .li-categorie:hover .li-sousCategorie,
+.menuPrincipal .listItems .li-categorie:focus-within .li-sousCategorie {
+  animation: lmu-m3-fade-in var(--lmu-duration-short) var(--md-sys-motion-spring-effects) both;
+}
+
+/* --- 5. Shape Morphing & Tactile Scale (uniquement pointeur fin, zero translation verticale/hitbox instable) --- */
+@media (hover: hover) and (pointer: fine) {
+  :where(button, .btn, input[type="submit"], .v-button, .button-connect-UM, a.button):not(:disabled):not(.reveal-password):hover {
+    border-radius: var(--md-sys-shape-md) !important;
+  }
+
+  .action-buttons a.button.compose:hover,
+  #taskmenu a.button.compose:hover,
+  .ctaPrimary:hover {
+    border-radius: var(--md-sys-shape-lg) !important;
+    transform: scale(1.03);
+  }
+
+  .filtered-pagesGrille .page-list-item:hover,
+  .ressourcesPrincipalesItem:hover {
+    border-radius: var(--md-sys-shape-xl) !important;
+    transform: scale(1.015);
+  }
+
+  .card:not(#loginForm):hover,
+  .coursebox:hover,
+  .filActu-content .page-list-item:hover {
+    border-radius: var(--md-sys-shape-2xl) !important;
+  }
+
+  .ressourcesSecondairesItem:hover {
+    border-radius: var(--md-sys-shape-md) !important;
+    transform: scale(1.02);
+  }
+
+  #taskmenu a:not(.compose):hover,
+  .valo-menu-item:hover,
+  .folderlist li a:hover {
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+}
+
+/* --- 6. Appui tactile (shape morphing inverse M3E, sans casser .reveal-password ni les menus) --- */
+:where(button, .btn, .v-button, .ctaPrimary, .button-connect-UM, .action-buttons a.button.compose):not(.reveal-password):active {
+  border-radius: var(--md-sys-shape-sm) !important;
+  transform: scale(0.97) !important;
+}
+
+.filtered-pagesGrille .page-list-item:active,
+.ressourcesPrincipalesItem:active {
+  border-radius: var(--md-sys-shape-md) !important;
+  transform: scale(0.98) !important;
+}
+
+/* --- 7. Scroll Reveal progressif CSS natif --- */
+@supports (animation-timeline: view()) {
+  .filActu-content .page-list-item,
+  section.ametys-cms-content,
+  .course_category_tree .category,
+  .v-panel:nth-of-type(n+2),
+  .ressourcesSecondairesItem {
+    animation: lmu-m3-reveal-scroll linear both;
+    animation-timeline: view();
+    animation-range: entry 4% cover 24%;
+  }
+}
+
+/* --- 8. Respect absolu de prefers-reduced-motion --- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    animation-timeline: auto !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

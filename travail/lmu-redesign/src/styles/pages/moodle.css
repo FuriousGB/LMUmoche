@@ -1,0 +1,244 @@
+/* Isolation stricte : https://umtice.univ-lemans.fr/* */
+
+html body {
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+}
+
+/* Barre de navigation Moodle Boost */
+nav.navbar[role="navigation"],
+header#page-header .card,
+.navbar.fixed-top {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-xs);
+}
+
+nav.navbar .nav-link,
+nav.navbar .dropdown-toggle,
+nav.navbar button {
+  min-height: var(--control-height-compact);
+  display: inline-flex;
+  align-items: center;
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+}
+
+nav.navbar .nav-link:hover,
+nav.navbar .nav-link.active {
+  background-color: var(--bg-subtle);
+  color: var(--accent-primary);
+}
+
+/* Passerelle de connexion UMTICE (#page-home-login) */
+#page-home-login {
+  padding: var(--space-8) var(--space-4);
+}
+
+#page-home-login .card {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+/* Préserve un fond sombre contrasté pour le SVG blanc logo-univ-umtice-blanc */
+#page-home-login .logo-platform {
+  background: var(--bg-header);
+  padding: var(--space-6) var(--space-5);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+#page-home-login .logo-platform img {
+  max-height: 54px;
+  width: auto;
+}
+
+#page-home-login .card-body {
+  padding: var(--space-6) var(--space-5);
+}
+
+#page-home-login h2,
+#page-home-login h3 {
+  color: var(--text-primary);
+  margin-bottom: var(--space-4);
+}
+
+#page-home-login .button-connect-login {
+  margin-bottom: var(--space-3);
+}
+
+#page-home-login .button-connect-login a.btn,
+#page-home-login #guestlogin button[type="submit"] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: 48px;
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+/* Maintient un fond institutionnel foncé pour logo_LEMANS_UNIVERSITE_Blanc_2025.svg */
+#page-home-login .button-connect-UM a.btn-primary {
+  background: #164e87;
+  border: 1px solid #103c69;
+  color: #ffffff;
+}
+
+#page-home-login .button-connect-UM a.btn-primary:hover {
+  background: #103c69;
+  color: #ffffff;
+}
+
+#page-home-login .button-connect-UM img {
+  max-height: 24px;
+  width: auto;
+}
+
+#page-home-login .button-connect-colours a.btn {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-default);
+  color: var(--text-primary);
+}
+
+#page-home-login .button-connect-colours a.btn:hover {
+  background: var(--bg-subtle);
+  border-color: var(--border-strong);
+}
+
+#page-home-login .button-connect-colours img {
+  max-height: 24px;
+  width: auto;
+}
+
+#page-home-login .btn-secondary {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-default);
+  color: var(--text-primary);
+}
+
+#page-home-login .btn-secondary:hover {
+  background: var(--bg-subtle);
+  border-color: var(--border-strong);
+}
+
+/* Vues internes de cours, tableau de bord et blocs Moodle */
+#page-wrapper #page,
+#page-content,
+#region-main {
+  background-color: transparent;
+}
+
+#region-main {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-6);
+}
+
+.drawer,
+[data-region="drawer"],
+[data-region="right-hand-drawer"] {
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  border-color: var(--border-subtle);
+}
+
+.block,
+.card,
+.dashboard-card,
+.coursebox {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+}
+
+[data-region="courses-view"] .dashboard-card {
+  overflow: hidden;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+[data-region="courses-view"] .dashboard-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-sm);
+}
+
+.course-section,
+.section.main {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  padding: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.activity-item {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  padding: var(--space-3) var(--space-4);
+  margin-bottom: var(--space-2);
+}
+
+.activity-item a {
+  min-height: var(--control-height-compact);
+  display: inline-flex;
+  align-items: center;
+}
+
+.simplesearchform {
+  gap: var(--space-2);
+}
+
+.simplesearchform .search-icon {
+  min-height: var(--control-height-compact);
+  min-width: var(--control-height);
+  background: var(--accent-primary);
+  border-color: transparent;
+  color: var(--text-on-accent);
+}
+
+.simplesearchform .search-icon:hover {
+  background: var(--accent-primary-hover);
+}
+
+/* Pied de page sombre UMTICE (préserve les logos blancs) */
+footer#page-footer,
+footer#page-footer.bg-dark {
+  background-color: var(--bg-header) !important;
+  color: var(--bg-header-muted) !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding: var(--space-6) var(--space-4);
+}
+
+footer#page-footer a {
+  color: var(--bg-header-text);
+  min-height: var(--control-height-compact);
+  display: inline-flex;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  #region-main {
+    padding: var(--space-4);
+    border-radius: var(--radius-sm);
+  }
+
+  #page-home-login {
+    padding: var(--space-4) var(--space-3);
+  }
+}

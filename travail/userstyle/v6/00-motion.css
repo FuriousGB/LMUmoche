@@ -1,0 +1,63 @@
+/* ==========================================================================
+   LMU Redesign V6 — Animations douces paint-only (zero decalage de layout)
+   ========================================================================== */
+
+@keyframes lmu-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+a,
+button,
+input,
+select,
+textarea,
+[role="button"],
+.btn,
+.card {
+  transition-property: background-color, color, border-color, box-shadow, outline-color, border-radius;
+  transition-duration: 160ms;
+  transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+
+main,
+#loginForm,
+#page-content,
+#layout-content,
+.v-ui,
+#app-content {
+  animation: lmu-fade 220ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card:not(#loginForm):hover {
+    box-shadow: var(--lmu-elev-2);
+    border-radius: var(--md-sys-shape-xl);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  a,
+  button,
+  input,
+  select,
+  textarea,
+  [role="button"],
+  .btn,
+  .card {
+    transition: none !important;
+  }
+
+  main,
+  #loginForm,
+  #page-content,
+  #layout-content,
+  .v-ui,
+  #app-content {
+    animation: none !important;
+  }
+}

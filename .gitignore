@@ -1,0 +1,23 @@
+# Archives locales contenant potentiellement du contexte prive
+*.zip
+
+# Dependances et caches
+node_modules/
+travail/.tools/
+**/__pycache__/
+*.py[cod]
+
+# Sorties de QA et captures locales
+travail/qa-artifacts/
+travail/captures/*.png
+travail/captures/*.jpg
+travail/captures/*.json
+!travail/captures/.gitkeep
+
+# Secrets / IDE / OS
+.env
+.env.*
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

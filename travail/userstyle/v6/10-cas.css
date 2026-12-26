@@ -1,0 +1,180 @@
+/* ==========================================================================
+   LMU Redesign V6 — CAS SSO (cas.univ-lemans.fr)
+   Paint-only : DA Le Mans Universite, zero decalage de layout
+   ========================================================================== */
+
+@-moz-document domain("cas.univ-lemans.fr") {
+  html body.login.mdc-typography {
+    background: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  html body.login.mdc-typography #content {
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  html body.login.mdc-typography #column-left {
+    background: transparent !important;
+  }
+
+  html body.login.mdc-typography #loginForm.login-section {
+    background: var(--lmu-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-xl) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  html body.login.mdc-typography .logo {
+    border-radius: var(--md-sys-shape-sm);
+    background: transparent;
+  }
+
+  html body.login.mdc-typography #fm1 .mdc-text-field--outlined {
+    background-color: var(--lmu-input-bg) !important;
+    border-radius: var(--md-sys-shape-sm) !important;
+  }
+
+  html body.login.mdc-typography #fm1 .mdc-notched-outline__leading,
+  html body.login.mdc-typography #fm1 .mdc-notched-outline__notch,
+  html body.login.mdc-typography #fm1 .mdc-notched-outline__trailing {
+    border-color: var(--md-sys-color-outline) !important;
+  }
+
+  html body.login.mdc-typography #fm1 .mdc-text-field--outlined:not(.mdc-text-field--disabled):not(.mdc-text-field--focused):hover .mdc-notched-outline__leading,
+  html body.login.mdc-typography #fm1 .mdc-text-field--outlined:not(.mdc-text-field--disabled):not(.mdc-text-field--focused):hover .mdc-notched-outline__notch,
+  html body.login.mdc-typography #fm1 .mdc-text-field--outlined:not(.mdc-text-field--disabled):not(.mdc-text-field--focused):hover .mdc-notched-outline__trailing {
+    border-color: var(--md-sys-color-on-surface-variant) !important;
+  }
+
+  html body.login.mdc-typography #fm1 .mdc-text-field--focused .mdc-notched-outline__leading,
+  html body.login.mdc-typography #fm1 .mdc-text-field--focused .mdc-notched-outline__notch,
+  html body.login.mdc-typography #fm1 .mdc-text-field--focused .mdc-notched-outline__trailing {
+    border-color: var(--md-sys-color-primary) !important;
+  }
+
+  html body.login.mdc-typography #fm1 .mdc-floating-label {
+    color: var(--md-sys-color-on-surface-variant) !important;
+  }
+
+  html body.login.mdc-typography #fm1 .mdc-text-field--focused .mdc-floating-label {
+    color: var(--md-sys-color-primary) !important;
+  }
+
+  html body.login.mdc-typography #fm1 .mdc-text-field__input {
+    color: var(--md-sys-color-on-surface) !important;
+    caret-color: var(--md-sys-color-primary);
+  }
+
+  html body.login.mdc-typography #fm1 .mdc-text-field__input:focus-visible {
+    outline: none !important;
+    box-shadow: none !important;
+  }
+
+  html body.login.mdc-typography #fm1 button.reveal-password.mdc-icon-button {
+    border-radius: var(--md-sys-shape-sm) !important;
+    background: transparent !important;
+    color: var(--md-sys-color-on-surface-variant) !important;
+  }
+
+  html body.login.mdc-typography #fm1 button.reveal-password.mdc-icon-button:hover {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  html body.login.mdc-typography #fm1 button.reveal-password i {
+    color: inherit !important;
+  }
+
+  html body.login.mdc-typography #fm1 .mdc-text-field-helper-line,
+  html body.login.mdc-typography #fm1 .mdc-text-field-helper-text,
+  html body.login.mdc-typography #usernameValidationMessage,
+  html body.login.mdc-typography #passwordValidationMessage {
+    color: var(--md-sys-color-on-surface-variant) !important;
+  }
+
+  html body.login.mdc-typography #rememberMeButton[role="switch"] {
+    --mdc-switch-selected-track-color: var(--md-sys-color-primary);
+    --mdc-switch-selected-hover-track-color: var(--md-sys-color-primary-hover);
+    --mdc-switch-selected-handle-color: var(--md-sys-color-on-primary);
+    --mdc-switch-unselected-track-color: var(--md-sys-color-outline);
+    --mdc-switch-unselected-hover-track-color: var(--md-sys-color-on-surface-variant);
+    --mdc-switch-unselected-handle-color: var(--lmu-surface);
+  }
+
+  html body.login.mdc-typography #rememberMeButton[role="switch"] .mdc-switch__track::before,
+  html body.login.mdc-typography #rememberMeButton[role="switch"] .mdc-switch__track::after {
+    border-radius: var(--md-sys-shape-pill);
+  }
+
+  html body.login.mdc-typography #rememberMeButtonLabel,
+  html body.login.mdc-typography #rememberMecheckBoxPanel label {
+    color: var(--md-sys-color-on-surface-variant) !important;
+    cursor: pointer;
+  }
+
+  html body.login.mdc-typography #submitBtn.mdc-button--raised,
+  html body.login.mdc-typography input.mdc-button.mdc-button--raised.transportInput {
+    border-color: transparent !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+    background: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    box-shadow: none !important;
+  }
+
+  html body.login.mdc-typography #submitBtn.mdc-button--raised:hover:not(:disabled),
+  html body.login.mdc-typography input.mdc-button.mdc-button--raised.transportInput:hover:not(:disabled) {
+    background: var(--md-sys-color-primary-hover) !important;
+    box-shadow: none !important;
+  }
+
+  html body.login.mdc-typography #submitBtn.mdc-button--raised:active:not(:disabled) {
+    background: var(--md-sys-color-primary-active) !important;
+  }
+
+  html body.login.mdc-typography #pmlinks {
+    border-top-color: var(--md-sys-color-outline-variant);
+  }
+
+  html body.login.mdc-typography #pmlinks a {
+    border-color: var(--md-sys-color-secondary) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+    background: transparent !important;
+    color: var(--md-sys-color-secondary) !important;
+    text-decoration: none !important;
+  }
+
+  html body.login.mdc-typography #pmlinks a:hover {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    border-color: var(--md-sys-color-secondary) !important;
+    text-decoration: none !important;
+  }
+
+  html body.login.mdc-typography #sidebar {
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-md);
+    background: var(--md-sys-color-surface-container-low) !important;
+    color: var(--md-sys-color-on-surface-variant) !important;
+  }
+
+  html body.login.mdc-typography #sidebar a {
+    color: var(--lmu-link) !important;
+  }
+
+  html body.login.mdc-typography #loginErrorsPanel.banner-danger,
+  html body.login.mdc-typography #msg.errors {
+    border-color: var(--md-sys-color-error) !important;
+    border-radius: var(--md-sys-shape-md) !important;
+    background: var(--md-sys-color-error-container) !important;
+    color: var(--md-sys-color-on-error-container) !important;
+    box-shadow: none !important;
+  }
+
+  html body.login.mdc-typography #codeRequest.card-header .alert.alert-success {
+    border-color: var(--md-sys-color-success) !important;
+    border-radius: var(--md-sys-shape-md) !important;
+    background: var(--md-sys-color-success-container) !important;
+    color: var(--md-sys-color-on-success-container) !important;
+  }
+}

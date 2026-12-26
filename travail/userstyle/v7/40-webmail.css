@@ -1,0 +1,379 @@
+/* ==========================================================================
+   LMU Redesign V7 — Webmail Roundcube Elastic (webmail.univ-lemans.fr — Palier B)
+   3 panneaux nets, selection 8px sans croissant, tabular-nums, corps mail blanc
+   ========================================================================== */
+
+@-moz-document domain("webmail.univ-lemans.fr") {
+  /* Harmonisation html.dark-mode et prefers-color-scheme : priorite unique tokens */
+  html,
+  html.dark-mode,
+  body:not(.iframe):not(#tinymce):not(.mce-content-body),
+  html.dark-mode body:not(.iframe):not(#tinymce):not(.mce-content-body) {
+    background-color: var(--lmu-bg) !important;
+    color: var(--lmu-text) !important;
+  }
+
+  /* Rail de taches gauche marine LMU */
+  #layout-menu,
+  html.dark-mode #layout-menu,
+  #taskmenu,
+  #topline,
+  #topnav {
+    background-color: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-fg) !important;
+    border-color: var(--lmu-nav-border) !important;
+  }
+
+  #layout-menu .popover-header,
+  html.dark-mode #layout-menu .popover-header {
+    background: transparent !important;
+    border-bottom: 1px solid var(--lmu-nav-border) !important;
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  #taskmenu a,
+  #taskbar a,
+  #layout-menu a,
+  html.dark-mode #taskmenu a {
+    color: var(--lmu-nav-muted) !important;
+    background: transparent !important;
+    border-color: transparent !important;
+    border-radius: var(--lmu-radius-md) !important;
+    text-decoration: none !important;
+  }
+
+  /* Bouton Rediger isole en orange primaire */
+  #layout-menu #taskmenu a.compose,
+  #taskmenu a.compose,
+  #taskmenu a.button.compose,
+  .floating-action-buttons a.button.compose {
+    background-color: var(--lmu-nav-active-bg) !important;
+    color: var(--lmu-nav-active-fg) !important;
+    border-radius: var(--lmu-radius-lg) !important;
+  }
+
+  #layout-menu #taskmenu a.compose:hover,
+  #taskmenu a.compose:hover,
+  .floating-action-buttons a.button.compose:hover {
+    background-color: var(--lmu-primary-hover) !important;
+    color: var(--lmu-on-primary) !important;
+  }
+
+  #taskmenu a:hover,
+  #taskbar a:hover,
+  #layout-menu a:hover,
+  #taskmenu a.selected,
+  html.dark-mode #taskmenu a.selected,
+  #taskbar a.button-selected,
+  #layout-menu a[aria-current="page"] {
+    background-color: var(--lmu-nav-hover) !important;
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  #taskmenu .special-buttons,
+  html.dark-mode #layout-menu .special-buttons {
+    background: var(--lmu-nav-bg) !important;
+    border-top: 1px solid var(--lmu-nav-border) !important;
+  }
+
+  #layout-menu .special-buttons a:not(:focus),
+  html.dark-mode #layout-menu .special-buttons a:not(:focus) {
+    background: transparent !important;
+    color: var(--lmu-nav-muted) !important;
+  }
+
+  #taskmenu a.logout,
+  #taskmenu a.logout:hover {
+    color: var(--lmu-danger) !important;
+  }
+
+  /* En-tetes et pieds des 3 panneaux */
+  #layout > div > .header,
+  html.dark-mode #layout > div > .header {
+    background-color: var(--lmu-surface) !important;
+    color: var(--lmu-text) !important;
+    border-bottom: 1px solid var(--lmu-border) !important;
+  }
+
+  #layout > div > .footer,
+  html.dark-mode #layout > div > .footer,
+  .menu.pagenav,
+  .menu.pagenav.pagenav-list,
+  .menu.pagenav.pagenav-list + .navlist {
+    background-color: var(--lmu-surface) !important;
+    color: var(--lmu-text-muted) !important;
+    border-top: 1px solid var(--lmu-border) !important;
+  }
+
+  #layout > div > .header a.button,
+  #layout > div > .footer a.button,
+  html.dark-mode #layout > div > .header a.button,
+  html.dark-mode #layout > div > .footer a.button,
+  .menu.pagenav a {
+    color: var(--lmu-text) !important;
+  }
+
+  /* Barre d'outils niveau Ghost */
+  [role="toolbar"],
+  .toolbar,
+  .menu.toolbar,
+  #mailtoolbar,
+  #messagetoolbar {
+    background: transparent !important;
+  }
+
+  .menu.toolbar a,
+  html.dark-mode .menu.toolbar a,
+  [role="toolbar"] a,
+  [role="toolbar"] button,
+  .toolbar a.button {
+    border-radius: var(--lmu-radius-sm) !important;
+    color: var(--lmu-text-muted) !important;
+    background: transparent !important;
+    text-decoration: none !important;
+  }
+
+  .menu.toolbar a:hover:not(.disabled),
+  [role="toolbar"] a:hover:not(.disabled),
+  [role="toolbar"] button:hover:not(:disabled),
+  .toolbar a.button:hover:not(.disabled) {
+    background-color: var(--lmu-surface-subtle) !important;
+    color: var(--lmu-text) !important;
+  }
+
+  .searchbar,
+  html.dark-mode .searchbar {
+    border-radius: var(--lmu-radius-md) !important;
+    background-color: var(--lmu-surface-subtle) !important;
+    border: 1px solid var(--lmu-border) !important;
+    color: var(--lmu-text) !important;
+  }
+
+  .searchbar input,
+  .searchbar form::before,
+  .searchbar a {
+    color: var(--lmu-text) !important;
+    background: transparent !important;
+    border-color: transparent !important;
+  }
+
+  .searchbar input::placeholder {
+    color: var(--lmu-text-muted) !important;
+  }
+
+  /* 3 panneaux principaux */
+  #layout-sidebar,
+  #mailboxcontainer,
+  .uibox,
+  .boxcontent {
+    background-color: var(--lmu-surface-subtle) !important;
+    color: var(--lmu-text) !important;
+    border-color: var(--lmu-border) !important;
+  }
+
+  #layout-list,
+  #messagelistcontainer,
+  #mailview-left {
+    background-color: var(--lmu-surface) !important;
+    color: var(--lmu-text) !important;
+    border-color: var(--lmu-border) !important;
+  }
+
+  #layout-content,
+  #mailview-right {
+    background-color: var(--lmu-bg) !important;
+    color: var(--lmu-text) !important;
+    border-color: var(--lmu-border) !important;
+  }
+
+  /* Dossiers : rayon 8px + indicateur gauche net (sans croissant inset sur pilule) */
+  #mailboxlist li > a,
+  .folderlist li > a,
+  ul.listing li > a {
+    border-radius: var(--lmu-radius-md) !important;
+    color: var(--lmu-text) !important;
+  }
+
+  #mailboxlist li > a::before,
+  .folderlist li > a::before {
+    color: var(--lmu-text-muted) !important;
+  }
+
+  .folderlist li.mailbox .unreadcount,
+  html.dark-mode .folderlist li.mailbox .unreadcount {
+    border-radius: var(--lmu-radius-pill) !important;
+    background-color: var(--lmu-info-soft) !important;
+    color: var(--md-sys-color-on-tertiary-container) !important;
+    font-variant-numeric: tabular-nums;
+  }
+
+  #mailboxlist li > a:hover,
+  ul.listing li > a:hover {
+    background-color: var(--lmu-surface-subtle) !important;
+  }
+
+  #mailboxlist li.selected > a,
+  .folderlist li.selected > a,
+  ul.listing li.selected > a,
+  ul.listing li[aria-selected="true"] > a {
+    background-color: var(--lmu-primary-soft) !important;
+    color: var(--lmu-on-primary-soft) !important;
+    border-left: 3px solid var(--lmu-primary) !important;
+    box-shadow: none !important;
+    font-weight: 600;
+  }
+
+  #mailboxlist li.selected > a::before,
+  .folderlist li.selected > a::before {
+    color: var(--lmu-primary) !important;
+  }
+
+  .folderlist li.mailbox.selected > a > .unreadcount,
+  .folderlist li.mailbox.recent > a > .unreadcount {
+    background-color: var(--lmu-primary) !important;
+    color: var(--lmu-on-primary) !important;
+  }
+
+  /* Liste de messages aeree sans bordures verticales */
+  table.records-table,
+  table.messagelist,
+  table.headers-table,
+  table.propform {
+    background-color: var(--lmu-surface) !important;
+    color: var(--lmu-text) !important;
+  }
+
+  table.records-table thead th,
+  table.messagelist thead th {
+    background: var(--lmu-surface-subtle) !important;
+    color: var(--lmu-text-muted) !important;
+    border-bottom: 1px solid var(--lmu-border) !important;
+  }
+
+  table.records-table tbody tr,
+  table.messagelist tbody tr {
+    background-color: var(--lmu-surface) !important;
+    border-bottom: 1px solid var(--lmu-border) !important;
+    outline: none !important;
+  }
+
+  table.records-table tbody tr:hover,
+  table.messagelist tbody tr:hover {
+    background-color: var(--lmu-surface-subtle) !important;
+  }
+
+  table.records-table tbody tr.selected,
+  table.records-table tbody tr[aria-selected="true"],
+  table.messagelist tbody tr.selected,
+  table.messagelist tbody tr[aria-selected="true"],
+  table.messagelist tbody tr:focus,
+  table.messagelist tbody tr:focus-within {
+    background-color: var(--lmu-primary-soft) !important;
+    color: var(--lmu-on-primary-soft) !important;
+    border-color: var(--lmu-border) !important;
+    border-left: 3px solid var(--lmu-primary) !important;
+    outline: none !important;
+    box-shadow: none !important;
+  }
+
+  table.records-table tbody td,
+  table.messagelist tbody td {
+    border-top: none !important;
+    border-left: none !important;
+    border-right: none !important;
+    border-bottom: 1px solid var(--lmu-border) !important;
+    padding-block: 10px;
+    color: var(--lmu-text) !important;
+  }
+
+  table.records-table tbody tr.selected td,
+  table.messagelist tbody tr.selected td,
+  table.messagelist tbody tr.selected a {
+    background-color: transparent !important;
+    color: var(--lmu-on-primary-soft) !important;
+  }
+
+  table.messagelist td.subject span.fromto,
+  table.messagelist td.subject span.date {
+    color: var(--lmu-text-muted) !important;
+    font-variant-numeric: tabular-nums;
+  }
+
+  table.messagelist tr.unread td.subject span.subject a,
+  table.messagelist tr.unread td.subject a {
+    color: var(--lmu-text) !important;
+    font-weight: 600;
+  }
+
+  table.messagelist tr:not(.flagged):not(.deleted) td.subject span.msgicon.status.unread::before {
+    width: 8px !important;
+    height: 8px !important;
+    border-radius: 9999px !important;
+    background-color: var(--lmu-primary) !important;
+    color: var(--lmu-primary) !important;
+  }
+
+  /* Lecture du courriel : papier blanc force, integration douce */
+  #message-header,
+  .message-header,
+  #messageheader,
+  #compose-content .compose-headers {
+    background: var(--lmu-surface) !important;
+    color: var(--lmu-text) !important;
+    border-bottom: 1px solid var(--lmu-border) !important;
+  }
+
+  #messagebody,
+  .message-htmlpart,
+  html.dark-mode #messagebody,
+  html.dark-mode .message-htmlpart {
+    background-color: #FFFFFF !important;
+    color: #111625 !important;
+    margin: 12px;
+    border-radius: 12px;
+    border: 1px solid var(--lmu-border) !important;
+  }
+
+  #messagebody a,
+  .message-htmlpart a {
+    color: #B0330E !important;
+  }
+
+  /* Formulaire redaction & popups */
+  .form-control,
+  #compose-headers input,
+  #compose-headers textarea,
+  #compose-attachments,
+  .attachmentslist {
+    background-color: var(--lmu-input-bg) !important;
+    color: var(--lmu-text) !important;
+    border-color: var(--lmu-border-strong) !important;
+    border-radius: var(--lmu-radius-md) !important;
+  }
+
+  .btn-primary,
+  .mainaction,
+  a.button.mainaction,
+  button.btn-primary {
+    background-color: var(--lmu-primary) !important;
+    color: var(--lmu-on-primary) !important;
+    border-color: transparent !important;
+    border-radius: var(--lmu-radius-pill) !important;
+    padding-inline: var(--lmu-space-4);
+  }
+
+  .btn-primary:hover,
+  .mainaction:hover {
+    background-color: var(--lmu-primary-hover) !important;
+  }
+
+  .popover,
+  .ui-dialog,
+  .dropdown-menu {
+    background-color: var(--lmu-surface) !important;
+    color: var(--lmu-text) !important;
+    border: 1px solid var(--lmu-border) !important;
+    border-radius: var(--lmu-radius-lg) !important;
+    box-shadow: var(--lmu-shadow-popover) !important;
+  }
+}

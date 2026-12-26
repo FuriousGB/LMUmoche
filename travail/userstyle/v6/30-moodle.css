@@ -1,0 +1,381 @@
+/* ==========================================================================
+   LMU Redesign V6 — Moodle / UMTICE (umtice, ead, coursumtice)
+   Paint-only : barre haute claire/sombre adaptative, CTA orange LMU
+   ========================================================================== */
+
+@-moz-document domain("umtice.univ-lemans.fr"), domain("ead.univ-lemans.fr"), domain("coursumtice.univ-lemans.fr") {
+  html body {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  html body nav.navbar[role="navigation"],
+  html body nav.navbar.fixed-top {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-bottom-color: var(--md-sys-color-outline-variant) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  html body nav.navbar .nav-link,
+  html body nav.navbar .dropdown-toggle,
+  html body ul.navbar-nav li.nav-item a.nav-link,
+  html body .moremenu .nav-link,
+  html body nav.navbar.fixed-top #usernavigation :is(a, button, span.login, .icon, .icon::before) {
+    color: var(--md-sys-color-on-surface) !important;
+    border-radius: var(--md-sys-shape-sm);
+  }
+
+  html body nav.navbar .nav-link:hover,
+  html body nav.navbar .nav-link.active,
+  html body ul.navbar-nav li.nav-item:hover a.nav-link,
+  html body .moremenu .nav-link.active,
+  html body .moremenu .nav-link:hover {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    html body nav.navbar.fixed-top .navbar-brand img {
+      filter: brightness(0) invert(1);
+    }
+  }
+
+  #page-home-login .card {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-xl) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  #page-home-login .logo-platform {
+    background: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-fg) !important;
+    border-bottom-color: var(--lmu-nav-border) !important;
+  }
+
+  #page-home-login .card-body h2,
+  #page-home-login .card-body h3 {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  #page-home-login .card-body .button-connect-UM a.btn-primary,
+  .pagelayout-login .card-body .button-connect-UM a {
+    border-radius: var(--md-sys-shape-pill) !important;
+    background: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    box-shadow: none !important;
+  }
+
+  #page-home-login .card-body .button-connect-UM a.btn-primary:hover,
+  .pagelayout-login .card-body .button-connect-UM a:hover {
+    background: var(--md-sys-color-primary-hover) !important;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    #page-home-login .card-body .button-connect-UM a img {
+      filter: brightness(0) opacity(0.88);
+    }
+  }
+
+  #page-home-login .card-body .button-connect-colours a.btn,
+  .pagelayout-login .card-body .button-connect-colours a {
+    border-radius: var(--md-sys-shape-pill) !important;
+    border-color: var(--md-sys-color-secondary) !important;
+    background: transparent !important;
+    color: var(--md-sys-color-secondary) !important;
+    box-shadow: none !important;
+  }
+
+  #page-home-login .card-body .button-connect-colours a:hover {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  #page-home-login .card-body .button-connect-colours a img {
+    border-radius: 4px;
+  }
+
+  #page-home-login .btn-secondary,
+  #page-home-login #guestlogin button[type="submit"] {
+    border-radius: var(--md-sys-shape-md) !important;
+    border-color: var(--md-sys-color-secondary) !important;
+    background: transparent !important;
+    color: var(--md-sys-color-secondary) !important;
+    box-shadow: none !important;
+  }
+
+  #page-home-login .btn-secondary:hover,
+  #page-home-login #guestlogin button[type="submit"]:hover {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  #page-home-login a:not(.btn) {
+    color: var(--lmu-link) !important;
+  }
+
+  html body #page,
+  html body #page-wrapper,
+  html body #topofscroll,
+  html body #page.drawers .main-inner {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  #page-wrapper a.sr-only,
+  #page-wrapper a.sr-only-focusable {
+    background-color: var(--md-sys-color-surface) !important;
+    color: var(--lmu-link) !important;
+  }
+
+  html body #page-header,
+  html body .secondary-navigation {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  html body#page-my-index #region-main,
+  html body.pagelayout-mycourses #region-main,
+  html body#page-message-index #region-main {
+    background: transparent !important;
+    color: var(--md-sys-color-on-surface) !important;
+    box-shadow: none !important;
+  }
+
+  html body:not(#page-my-index):not(.pagelayout-mycourses) #page #page-content #region-main,
+  html body#page-course-view-topcoll #page #page-content #region-main,
+  html body#page-course-view-topics #page #page-content #region-main {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  html body .drawer,
+  html body .drawerheader,
+  html body .drawercontent,
+  html body [data-region="drawer"],
+  html body [data-region="right-hand-drawer"] {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  html body .drawer-toggler button,
+  html body .drawer-left-toggle button,
+  html body .drawer-right-toggle button {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  html body .courseindex .courseindex-item,
+  html body .courseindex .courseindex-item .courseindex-link {
+    color: var(--md-sys-color-on-surface) !important;
+    border-radius: var(--md-sys-shape-sm);
+  }
+
+  html body .courseindex .courseindex-item:hover,
+  html body .courseindex .courseindex-item.pageitem {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    box-shadow: inset 3px 0 0 var(--md-sys-color-primary);
+  }
+
+  html body .block,
+  html body .block.card,
+  html body #page #region-main #block-region-content section.card,
+  html body #page #region-main aside#block-region-content section.card,
+  html body #page #region-main #block-region-content .card.block_myoverview .card-body.p-3,
+  html body .coursebox,
+  html body .activity-item,
+  html body .forumpost,
+  html body .que .content,
+  html body .submissionstatustable {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  html body .dashboard-card,
+  html body #page #region-main #block-region-content .card.block_myoverview .card-body.p-3 .col .card.course-card,
+  html body .drawer.d-print-none.show .card .card-deck.course-card-deck.one-row .card {
+    background: var(--md-sys-color-surface-container-low) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  html body #page #region-main #block-region-content .card.block_myoverview .card-body.p-3 .col .card.course-card :is(span.multiline, .coursename, .card-title, a.aalink),
+  html body .dashboard-card :is(span.multiline, .coursename, .card-title, a.aalink) {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  html body #page #region-main #block-region-content .card.block_myoverview .card-body.p-3 .col .card span.categoryname,
+  html body .dashboard-card span.categoryname {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    border-radius: var(--md-sys-shape-sm) !important;
+  }
+
+  html body .progress {
+    background-color: var(--md-sys-color-surface-container-highest) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  html body .progress-bar {
+    background-color: var(--md-sys-color-primary) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  html body#page-my-index .card-body button#groupingdropdown,
+  html body .container-fluid.tertiary-navigation .navitem :is(a.btn, button.btn, .dropdown-toggle),
+  html body .btn-outline-secondary,
+  html body .btn-secondary {
+    background-color: var(--md-sys-color-surface-container-low) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline) !important;
+    border-radius: var(--md-sys-shape-md) !important;
+  }
+
+  html body#page-my-index .card-body .input-group.searchbar input.form-control,
+  html body .form-control,
+  html body .custom-select,
+  html body select {
+    background-color: var(--lmu-input-bg) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline) !important;
+    border-radius: var(--md-sys-shape-sm) !important;
+  }
+
+  html body .dropdown-menu,
+  html body div.popover-region-container,
+  html body .popover-region-header-container,
+  html body .popover-region-footer-container,
+  html body .modal-content {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-md) !important;
+    box-shadow: var(--lmu-elev-2) !important;
+  }
+
+  html body .dropdown-item,
+  html body div.popover-region-container .popover-region-footer-container .popover-region-seeall-text {
+    background-color: transparent !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  html body .dropdown-item:hover,
+  html body .dropdown-item.active,
+  html body div.popover-region-container .popover-region-footer-container .popover-region-seeall-text:hover {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  html body .list-group-item {
+    background-color: transparent !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  html body .maincalendar .calendartable :is(td, th),
+  html body .block_calendar_month .minicalendar :is(td, th) {
+    background-color: transparent !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  html body .maincalendar .calendartable td.today,
+  html body .block_calendar_month .minicalendar td.today {
+    background-color: var(--md-sys-color-primary-container) !important;
+    color: var(--md-sys-color-on-primary-container) !important;
+    border-radius: var(--md-sys-shape-sm);
+  }
+
+  html body .text-muted {
+    color: var(--md-sys-color-on-surface-variant) !important;
+  }
+
+  html body #region-main a:not(.btn):not(.nav-link):not(.page-link):not(.dropdown-item),
+  html body #page-course-view-topics #page #page-content #region-main .course-content :is(.activityname a, .summarytext a, p a),
+  html body #page-course-view-topcoll #page #page-content #region-main .course-content :is(.activityname a, .summarytext a, p a) {
+    color: var(--lmu-link) !important;
+  }
+
+  .course-section,
+  .section.main {
+    background: var(--md-sys-color-background) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-md) !important;
+  }
+
+  .generaltable,
+  table.user-grade {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .generaltable th,
+  .generaltable td,
+  table.user-grade th,
+  table.user-grade td {
+    background-color: transparent !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .generaltable thead th,
+  table.user-grade thead th {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+    color: var(--md-sys-color-on-surface-variant) !important;
+  }
+
+  .btn-primary,
+  button.btn-primary,
+  a.btn-primary {
+    background-color: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-color: transparent !important;
+    border-radius: var(--md-sys-shape-md) !important;
+    box-shadow: none !important;
+  }
+
+  .btn-primary:hover,
+  button.btn-primary:hover,
+  a.btn-primary:hover {
+    background-color: var(--md-sys-color-primary-hover) !important;
+    color: var(--md-sys-color-on-primary) !important;
+  }
+
+  html body footer#page-footer,
+  html body footer#page-footer.bg-dark {
+    background: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-muted) !important;
+    border-top-color: var(--lmu-nav-border) !important;
+  }
+
+  html body footer#page-footer :is(div, p, li, span, .logininfo),
+  html body footer#page-footer .footer-lemansboost :is(div, p, li, span, .logininfo) {
+    color: var(--lmu-nav-muted) !important;
+  }
+
+  html body footer#page-footer :is(a, h5, h6),
+  html body footer#page-footer .footer-lemansboost :is(a, h5, h6) {
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  html body footer#page-footer img[src*="logo" i],
+  html body footer#page-footer img[src*="lemans" i] {
+    filter: brightness(0) invert(1);
+  }
+}

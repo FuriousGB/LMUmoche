@@ -1,0 +1,357 @@
+@-moz-document domain("activation.univ-lemans.fr"), domain("moncompte.univ-lemans.fr") {
+  .activation-header {
+    background: var(--lmu-header) !important;
+    border-bottom: 1px solid var(--lmu-header-border) !important;
+  }
+
+  .activation-header img.logo-lmu {
+    background: var(--lmu-logo-plate);
+    padding: 8px 12px;
+    border-radius: var(--lmu-radius-sm);
+  }
+
+  .box,
+  .box-content-activation-home,
+  .bloc-encadre,
+  main .card {
+    background: var(--lmu-surface) !important;
+    color: var(--lmu-text) !important;
+    border: 1px solid var(--lmu-border) !important;
+    border-radius: var(--lmu-radius-lg) !important;
+    box-shadow: var(--lmu-shadow) !important;
+  }
+
+  a.btn.btn-lmu,
+  button.btn.btn-lmu,
+  input[type="submit"].btn-lmu {
+    background: var(--lmu-accent) !important;
+    color: var(--lmu-on-accent) !important;
+    border: 1px solid transparent !important;
+    border-radius: var(--lmu-radius-md) !important;
+    min-height: 44px;
+    font-weight: 600 !important;
+  }
+
+  a.btn.btn-lmu:hover,
+  button.btn.btn-lmu:hover,
+  input[type="submit"].btn-lmu:hover {
+    background: var(--lmu-accent-hover) !important;
+  }
+
+  footer#footer.cas-footer {
+    background: var(--lmu-header) !important;
+    color: var(--lmu-header-muted) !important;
+    border-top: 1px solid var(--lmu-header-border) !important;
+  }
+}
+
+@-moz-document domain("bibliotheques.univ-lemans.fr"), domain("www.univ-lemans.fr"), domain("sciences.univ-lemans.fr"), domain("ecodroit.univ-lemans.fr"), domain("lettres.univ-lemans.fr"), domain("ensim.univ-lemans.fr"), domain("iut.univ-lemans.fr"), domain("iut-laval.univ-lemans.fr"), domain("eve.univ-lemans.fr"), domain("iags.univ-lemans.fr"), domain("ic2.univ-lemans.fr"), domain("ira.univ-lemans.fr"), domain("laum.univ-lemans.fr"), domain("lium.univ-lemans.fr"), domain("lmm.univ-lemans.fr"), domain("immm.univ-lemans.fr"), domain("chartes.univ-lemans.fr"), domain("documaine.univ-lemans.fr"), domain("ufrst.univ-lemans.fr"), domain("suaps.univ-lemans.fr"), domain("sante.univ-lemans.fr") {
+  html body {
+    background-color: var(--lmu-bg) !important;
+    color: var(--lmu-text) !important;
+  }
+
+  header,
+  header .headerBUTitle,
+  header [class*="Title" i],
+  nav.topBarNav,
+  nav.menuPrincipal.navbar,
+  .menuPrincipalMobile,
+  nav#offcanvasNavbar.offcanvas,
+  footer.footer[role="contentinfo"],
+  footer[role="contentinfo"] {
+    background: var(--lmu-header) !important;
+    color: var(--lmu-header-text) !important;
+    border-color: var(--lmu-header-border) !important;
+    box-shadow: none !important;
+  }
+
+  header .headerBUTitle p,
+  header [class*="Title" i] p {
+    background: var(--lmu-header) !important;
+    color: var(--lmu-header-text) !important;
+    border-bottom: 1px solid var(--lmu-header-border) !important;
+  }
+
+  header a,
+  nav.menuPrincipal.navbar .nav-link,
+  nav.menuPrincipal.navbar .nav-link i,
+  .menuPrincipalMobile button i,
+  nav#offcanvasNavbar a,
+  footer.footer a,
+  footer[role="contentinfo"] a {
+    color: var(--lmu-header-text) !important;
+  }
+
+  nav.menuPrincipal.navbar .nav-link:hover,
+  nav.menuPrincipal.navbar .nav-link.show {
+    color: var(--lmu-accent) !important;
+  }
+
+  nav.menuPrincipal.navbar .dropdown-menu,
+  .menuPrincipalMobile .offcanvas-header,
+  .menuPrincipalMobile .menu-container,
+  .menuPrincipalMobile .offcanvas .menu-container .menu .menuItem.active,
+  .menuPrincipalMobile .offcanvas .menu-container .menu .menuItem .sousMenu.activeMenu .sousMenuItem.activeSousItem {
+    background: var(--lmu-surface-elevated) !important;
+    color: var(--lmu-text) !important;
+    border-color: var(--lmu-border) !important;
+  }
+
+  nav.menuPrincipal.navbar .dropdown-item,
+  nav.menuPrincipal.navbar .sousMenuItem,
+  nav.menuPrincipal.navbar .sousMenuItem a {
+    color: var(--lmu-text) !important;
+  }
+
+  nav.menuPrincipal.navbar .dropdown-item:hover,
+  nav.menuPrincipal.navbar .sousMenuItem a:hover {
+    background: var(--lmu-hover) !important;
+    color: var(--lmu-accent) !important;
+  }
+
+  footer.footer h3,
+  footer[role="contentinfo"] h3,
+  footer .directAccessIntitule,
+  footer .footerComposantesIntitule {
+    color: var(--lmu-header-text) !important;
+  }
+
+  footer .reseauxSociaux .reseauxSociauxList .reseauxSociauxItem .reseauxSociauxItemLink {
+    background-color: var(--lmu-header-hover) !important;
+    border: 1px solid var(--lmu-header-border) !important;
+  }
+
+  main[role="main"] .formEbsco,
+  main[role="main"] li.grilleListItem,
+  main[role="main"] li.content-list,
+  main[role="main"] .ressourcesPrincipalesItem,
+  main[role="main"] .ametys-cms-content.cards .card,
+  main[role="main"] .ametys-cms-content.main:not(.homeTitle) {
+    background: var(--lmu-surface) !important;
+    color: var(--lmu-text) !important;
+    border: 1px solid var(--lmu-border) !important;
+    border-radius: var(--md-sys-shape-xl) !important;
+    box-shadow: var(--lmu-shadow) !important;
+  }
+
+  main[role="main"] .ressourcesPrincipalesItem:nth-child(3n+2) {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  main[role="main"] .ressourcesPrincipalesItem:nth-child(3n) {
+    background: var(--md-sys-color-tertiary-container) !important;
+    color: var(--md-sys-color-on-tertiary-container) !important;
+  }
+
+  main[role="main"] .ressourcesSecondairesItem {
+    background: var(--md-sys-color-surface-container-high) !important;
+    color: var(--lmu-text) !important;
+    border: 1px solid var(--lmu-border) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+    min-height: 44px;
+    box-shadow: none !important;
+  }
+
+  main[role="main"] .ressourcesPrincipalesItem:hover,
+  main[role="main"] .ressourcesSecondairesItem:hover {
+    background: var(--md-sys-color-primary-container) !important;
+    color: var(--md-sys-color-on-primary-container) !important;
+    border-color: var(--md-sys-color-primary) !important;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    main[role="main"] .ressourcesPrincipalesItem img,
+    main[role="main"] .ressourcesSecondairesItem img {
+      filter: brightness(0) invert(1) opacity(0.92);
+    }
+  }
+
+  main[role="main"] h1,
+  main[role="main"] h2,
+  main[role="main"] h3,
+  main[role="main"] .ressourcesTitle,
+  main[role="main"] .ressourcesPrincipalesItemLink,
+  main[role="main"] .ressourcesSecondairesItemLink,
+  main[role="main"] .ressourcesLink,
+  main[role="main"] .ametys-cms-content.cards .card .card-title,
+  main[role="main"] .ametys-cms-content.cards .card .card-text {
+    color: var(--lmu-text) !important;
+  }
+
+  main[role="main"] .formEbsco fieldset,
+  main[role="main"] .formEbsco label {
+    background: transparent !important;
+    color: var(--lmu-text) !important;
+  }
+
+  main[role="main"] form.ebscoSearch button[type="submit"],
+  main[role="main"] form.ebscoSearch input[type="submit"] {
+    background: var(--lmu-accent) !important;
+    color: var(--lmu-on-accent) !important;
+    border: 0 !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+    min-height: 44px;
+    padding: 0 22px !important;
+    font-weight: 600 !important;
+  }
+}
+
+@-moz-document domain("umotion.univ-lemans.fr") {
+  :root {
+    --pod-background: var(--lmu-bg);
+    --pod-font-color: var(--lmu-text);
+    --pod-background-neutre1-bloc: var(--lmu-surface);
+    --pod-background-neutre2-bloc: var(--lmu-subtle);
+    --pod-primary: var(--lmu-accent);
+    --pod-primary-darken: var(--lmu-accent-hover);
+    --pod-link-color: var(--lmu-accent);
+  }
+
+  header.sticky-top,
+  nav.pod-navbar,
+  footer.pod-footer-container {
+    background: var(--lmu-header) !important;
+    color: var(--lmu-header-text) !important;
+    border-color: var(--lmu-header-border) !important;
+  }
+
+  header.sticky-top a,
+  nav.pod-navbar a,
+  footer.pod-footer-container a,
+  nav.pod-navbar .nav-link,
+  nav.pod-navbar .navbar-brand {
+    color: var(--lmu-header-text) !important;
+  }
+
+  main .card,
+  .pod-card,
+  .card.box-shadow {
+    background: var(--lmu-surface) !important;
+    color: var(--lmu-text) !important;
+    border: 1px solid var(--lmu-border) !important;
+    border-radius: var(--lmu-radius-md) !important;
+    box-shadow: var(--lmu-shadow) !important;
+  }
+
+  main .card-title,
+  main .card-text {
+    color: var(--lmu-text) !important;
+  }
+}
+
+@-moz-document domain("portail-visio.univ-lemans.fr"), domain("visio.univ-lemans.fr") {
+  body {
+    background-color: var(--lmu-bg) !important;
+    color: var(--lmu-text) !important;
+    font-family: var(--lmu-font-sans) !important;
+  }
+
+  header,
+  footer {
+    background: var(--lmu-header) !important;
+    color: var(--lmu-header-text) !important;
+    border-color: var(--lmu-header-border) !important;
+  }
+
+  header a,
+  footer a {
+    color: var(--lmu-header-text) !important;
+  }
+
+  main .card,
+  main section,
+  main .box,
+  main [class*="card" i],
+  main [class*="bloc" i] {
+    background: var(--lmu-surface) !important;
+    color: var(--lmu-text) !important;
+    border: 1px solid var(--lmu-border) !important;
+    border-radius: var(--lmu-radius-lg) !important;
+    box-shadow: var(--lmu-shadow) !important;
+  }
+
+  main a.btn,
+  main button,
+  main input[type="submit"] {
+    background: var(--lmu-accent) !important;
+    color: var(--lmu-on-accent) !important;
+    border: 0 !important;
+    border-radius: var(--lmu-radius-md) !important;
+    min-height: 42px;
+  }
+}
+
+@-moz-document domain("inscription.univ-lemans.fr"), domain("inscriptions.univ-lemans.fr"), domain("ipweb.univ-lemans.fr") {
+  html,
+  body {
+    background-color: var(--lmu-bg) !important;
+    color: var(--lmu-text) !important;
+    font-family: var(--lmu-font-sans) !important;
+  }
+
+  body > form,
+  body > table,
+  .cadre,
+  .panel,
+  .box {
+    background-color: var(--lmu-surface) !important;
+    color: var(--lmu-text) !important;
+    border: 1px solid var(--lmu-border) !important;
+    border-radius: var(--lmu-radius-md) !important;
+  }
+
+  input[type="submit"],
+  input[type="button"],
+  button {
+    background: var(--lmu-accent) !important;
+    color: var(--lmu-on-accent) !important;
+    border: 1px solid transparent !important;
+    border-radius: var(--lmu-radius-sm) !important;
+    padding: 8px 16px !important;
+    font-weight: 600 !important;
+  }
+}
+
+@-moz-document domain("rdv.univ-lemans.fr"), domain("rdv-med.univ-lemans.fr"), domain("rdv-sante.univ-lemans.fr"), domain("listes.univ-lemans.fr"), domain("mes-ateliers-sante.univ-lemans.fr"), domain("annuaire.univ-lemans.fr"), domain("sondages.univ-lemans.fr"), domain("evento.univ-lemans.fr") {
+  html,
+  body {
+    background-color: var(--lmu-bg) !important;
+    color: var(--lmu-text) !important;
+    font-family: var(--lmu-font-sans) !important;
+  }
+
+  header,
+  .navbar,
+  #header,
+  .top-bar {
+    background: var(--lmu-header) !important;
+    color: var(--lmu-header-text) !important;
+    border-bottom: 1px solid var(--lmu-header-border) !important;
+  }
+
+  header a,
+  .navbar a {
+    color: var(--lmu-header-text) !important;
+  }
+
+  main,
+  .container,
+  .panel,
+  .card,
+  .x-panel-body {
+    background-color: var(--lmu-surface) !important;
+    color: var(--lmu-text) !important;
+    border-color: var(--lmu-border) !important;
+  }
+
+  .btn-primary,
+  button[type="submit"],
+  input[type="submit"] {
+    background: var(--lmu-accent) !important;
+    color: var(--lmu-on-accent) !important;
+    border-color: transparent !important;
+    border-radius: var(--lmu-radius-md) !important;
+  }
+}

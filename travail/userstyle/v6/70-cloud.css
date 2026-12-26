@@ -1,0 +1,234 @@
+/* ==========================================================================
+   LMU Redesign V6 — Espaces Cloud personnels & transfert de fichiers
+   UMBox, Cloud, Nextcloud, ownCloud, Drive, Stockage, FileSender
+   Paint-only : tokens couleur Nextcloud, accent orange LMU, barre claire/sombre
+   ========================================================================== */
+
+@-moz-document domain("umbox.univ-lemans.fr"), domain("cloud.univ-lemans.fr"), domain("nextcloud.univ-lemans.fr"), domain("owncloud.univ-lemans.fr"), domain("drive.univ-lemans.fr"), domain("stockage.univ-lemans.fr") {
+  :root {
+    --color-main-background: var(--md-sys-color-background);
+    --color-main-background-translucent: var(--lmu-surface);
+    --color-background-hover: var(--md-sys-color-surface-container-high);
+    --color-background-dark: var(--md-sys-color-surface-container);
+    --color-background-darker: var(--md-sys-color-surface-container-highest);
+    --color-background-plain: var(--md-sys-color-surface-container-low);
+    --color-main-text: var(--md-sys-color-on-surface);
+    --color-text-light: var(--md-sys-color-on-surface-variant);
+    --color-text-lighter: var(--md-sys-color-outline);
+    --color-text-maxcontrast: var(--md-sys-color-on-surface);
+    --color-primary: var(--md-sys-color-primary);
+    --color-primary-element: var(--md-sys-color-primary);
+    --color-primary-element-hover: var(--md-sys-color-primary-hover);
+    --color-primary-element-light: var(--md-sys-color-secondary-container);
+    --color-primary-element-text: var(--md-sys-color-on-primary);
+    --color-primary-element-text-dark: var(--md-sys-color-on-secondary-container);
+    --color-primary-text: var(--md-sys-color-primary);
+    --color-border: var(--md-sys-color-outline-variant);
+    --color-border-dark: var(--md-sys-color-outline);
+    --color-border-maxcontrast: var(--md-sys-color-outline);
+    --color-box-shadow: rgba(4, 8, 35, 0.14);
+    --color-error: var(--md-sys-color-error);
+    --color-warning: var(--md-sys-color-warning);
+    --color-success: var(--md-sys-color-success);
+    --border-radius: var(--md-sys-shape-sm);
+    --border-radius-large: var(--md-sys-shape-lg);
+    --border-radius-pill: var(--md-sys-shape-pill);
+    --border-radius-container: var(--md-sys-shape-xl);
+  }
+
+  html,
+  body,
+  body#body-user,
+  body#body-login {
+    background-color: var(--md-sys-color-background) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  header#header,
+  .header,
+  body#body-login #header.header-guest,
+  body#body-login footer.guest-box {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-bottom-color: var(--md-sys-color-outline-variant) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  header#header a,
+  .header-menu__trigger,
+  #header .app-menu__entry {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  #header .app-menu__entry--active,
+  #header .app-menu__entry:hover {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  #unified-search,
+  .unified-search__input-wrapper {
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  #app-navigation,
+  .app-navigation {
+    background: var(--md-sys-color-surface-container-low) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-right-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  #app-navigation .app-navigation-entry,
+  .app-navigation-entry-link {
+    border-radius: var(--md-sys-shape-pill) !important;
+    color: var(--md-sys-color-on-surface-variant) !important;
+  }
+
+  #app-navigation .app-navigation-entry:hover,
+  .app-navigation-entry-link:hover {
+    background: var(--md-sys-color-surface-container-high) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  #app-navigation .app-navigation-entry.active,
+  #app-navigation .app-navigation-entry > a.active,
+  .app-navigation-entry--active > .app-navigation-entry-link {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    box-shadow: inset 3px 0 0 var(--md-sys-color-primary);
+  }
+
+  #app-content,
+  .app-content,
+  #app-sidebar-vue,
+  .app-sidebar {
+    background: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .files-list,
+  .files-list__thead,
+  .files-list__header,
+  #app-content table,
+  #app-content tr,
+  #app-content td,
+  #app-content th {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .files-list__row,
+  #app-content tbody tr {
+    border-bottom-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .files-list__row:hover,
+  #app-content tbody tr:hover {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+  }
+
+  .files-list__row--active,
+  #app-content tbody tr.selected {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    box-shadow: inset 3px 0 0 var(--md-sys-color-primary);
+  }
+
+  .dashboard-panel,
+  .panel--default,
+  .modal-container,
+  .nc-dialog,
+  .oc-dialog {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  .breadcrumb,
+  .files-controls,
+  #controls {
+    background: var(--lmu-surface) !important;
+    border-bottom-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .breadcrumb a,
+  .breadcrumb__crumb {
+    color: var(--lmu-link) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  .button-vue--vue-primary,
+  #controls .button.new,
+  button.primary,
+  input[type="submit"].primary {
+    background: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-color: transparent !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  .button-vue--vue-primary:hover,
+  #controls .button.new:hover {
+    background: var(--md-sys-color-primary-hover) !important;
+  }
+
+  .button-vue--vue-secondary {
+    background: transparent !important;
+    color: var(--md-sys-color-secondary) !important;
+    border-color: var(--md-sys-color-secondary) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  .button-vue--vue-secondary:hover {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  .button-vue--vue-tertiary {
+    background: var(--md-sys-color-tertiary-container) !important;
+    color: var(--md-sys-color-on-tertiary-container) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  body#body-login #login {
+    background: var(--lmu-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-xl) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+}
+
+@-moz-document domain("filesender.univ-lemans.fr") {
+  html,
+  body {
+    background: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  #wrap,
+  .box,
+  .core,
+  .upload_box,
+  .file_selector {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  a.button,
+  button,
+  input[type="submit"],
+  .start_upload {
+    background: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+}

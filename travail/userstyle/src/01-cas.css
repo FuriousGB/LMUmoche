@@ -1,0 +1,321 @@
+html body.login.mdc-typography {
+  min-height: 100dvh;
+  background: var(--lmu-bg) !important;
+  color: var(--lmu-text) !important;
+  font-family: var(--lmu-font-sans) !important;
+}
+
+html body.login.mdc-typography .mdc-typography,
+html body.login.mdc-typography .mdc-button--raised,
+html body.login.mdc-typography .mdc-text-field__input,
+html body.login.mdc-typography .mdc-floating-label,
+html body.login.mdc-typography label,
+html body.login.mdc-typography input,
+html body.login.mdc-typography span:not(.mdi):not([class*="fa-"]) {
+  font-family: var(--lmu-font-sans) !important;
+}
+
+html body.login.mdc-typography #column-right {
+  display: none !important;
+}
+
+html body.login.mdc-typography main#main-content {
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 100dvh;
+  margin: 0 !important;
+  padding: clamp(16px, 4vw, 32px) !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+html body.login.mdc-typography main#main-content,
+html body.login.mdc-typography #content,
+html body.login.mdc-typography #main-container,
+html body.login.mdc-typography #column-left,
+html body.login.mdc-typography #loginForm,
+html body.login.mdc-typography #fm1,
+html body.login.mdc-typography #fm1 .cas-field,
+html body.login.mdc-typography #fm1 .mdc-input-group-field,
+html body.login.mdc-typography #fm1 .mdc-text-field--outlined,
+html body.login.mdc-typography #fm1 .mdc-text-field__input {
+  min-width: 0 !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+html body.login.mdc-typography #content {
+  width: 100%;
+  max-width: 420px !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html body.login.mdc-typography #main-container {
+  display: block !important;
+  min-height: auto !important;
+  height: auto !important;
+  width: 100%;
+  overflow: visible !important;
+}
+
+html body.login.mdc-typography #column-left {
+  width: 100% !important;
+  display: block !important;
+  background: transparent !important;
+}
+
+html body.login.mdc-typography #loginForm.login-section {
+  width: 100%;
+  background: var(--lmu-surface) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-xl) !important;
+  box-shadow: var(--md-sys-elevation-1) !important;
+  padding: clamp(22px, 4vw, 34px) !important;
+}
+
+html body.login.mdc-typography .loginbox {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+}
+
+html body.login.mdc-typography .logo {
+  max-width: 12.5rem;
+  margin: 0 auto 24px auto !important;
+  padding: 8px 12px;
+  border-radius: var(--lmu-radius-sm);
+  background: var(--lmu-logo-plate);
+  text-align: center;
+}
+
+html body.login.mdc-typography .logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Conserve la géométrie native MDC outlined pour éviter tout chevauchement de label */
+html body.login.mdc-typography #fm1 .mdc-text-field--outlined {
+  width: 100% !important;
+  background-color: var(--lmu-surface) !important;
+  border-radius: var(--lmu-radius-sm) !important;
+}
+
+html body.login.mdc-typography #fm1 .mdc-notched-outline__leading,
+html body.login.mdc-typography #fm1 .mdc-notched-outline__notch,
+html body.login.mdc-typography #fm1 .mdc-notched-outline__trailing {
+  border-color: var(--lmu-border-strong) !important;
+  border-width: 1px !important;
+}
+
+html body.login.mdc-typography #fm1 .mdc-text-field--outlined:not(.mdc-text-field--disabled):not(.mdc-text-field--focused):hover .mdc-notched-outline__leading,
+html body.login.mdc-typography #fm1 .mdc-text-field--outlined:not(.mdc-text-field--disabled):not(.mdc-text-field--focused):hover .mdc-notched-outline__notch,
+html body.login.mdc-typography #fm1 .mdc-text-field--outlined:not(.mdc-text-field--disabled):not(.mdc-text-field--focused):hover .mdc-notched-outline__trailing {
+  border-color: var(--lmu-text-muted) !important;
+}
+
+html body.login.mdc-typography #fm1 .mdc-text-field--focused .mdc-notched-outline__leading,
+html body.login.mdc-typography #fm1 .mdc-text-field--focused .mdc-notched-outline__notch,
+html body.login.mdc-typography #fm1 .mdc-text-field--focused .mdc-notched-outline__trailing {
+  border-color: var(--lmu-accent) !important;
+  border-width: 1.5px !important;
+}
+
+html body.login.mdc-typography #fm1 .mdc-floating-label {
+  color: var(--lmu-text-muted) !important;
+}
+
+html body.login.mdc-typography #fm1 .mdc-text-field--focused .mdc-floating-label {
+  color: var(--lmu-accent) !important;
+}
+
+html body.login.mdc-typography #fm1 .mdc-text-field__input {
+  width: 100% !important;
+  color: var(--lmu-text) !important;
+  caret-color: var(--lmu-accent);
+}
+
+html body.login.mdc-typography #fm1 .mdc-text-field__input:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+html body.login.mdc-typography #fm1 #passwordSection .mdc-text-field__input {
+  padding-right: 48px !important;
+}
+
+html body.login.mdc-typography #fm1 button.reveal-password.mdc-icon-button {
+  position: absolute !important;
+  right: 4px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 40px !important;
+  height: 40px !important;
+  min-width: 40px !important;
+  min-height: 40px !important;
+  padding: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: var(--lmu-radius-sm) !important;
+  background: transparent !important;
+  color: var(--lmu-text-muted) !important;
+}
+
+html body.login.mdc-typography #fm1 button.reveal-password.mdc-icon-button:hover {
+  background: var(--lmu-subtle) !important;
+  color: var(--lmu-text) !important;
+}
+
+html body.login.mdc-typography #fm1 button.reveal-password i {
+  display: inline-block !important;
+  width: 20px !important;
+  height: 20px !important;
+  font-size: 0 !important;
+  background-color: currentColor !important;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+html body.login.mdc-typography #fm1 button.reveal-password i::before {
+  content: none !important;
+}
+
+html body.login.mdc-typography #fm1 .mdc-text-field-helper-line {
+  color: var(--lmu-text-muted) !important;
+  padding-left: 0 !important;
+}
+
+/* Interrupteur "Se souvenir de moi" */
+html body.login.mdc-typography #rememberMeSwitchButtonPanel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0 4px;
+}
+
+html body.login.mdc-typography #rememberMeButton[role="switch"] {
+  --mdc-switch-selected-track-color: var(--lmu-accent);
+  --mdc-switch-selected-hover-track-color: var(--lmu-accent-hover);
+  --mdc-switch-selected-handle-color: var(--lmu-on-accent);
+  --mdc-switch-unselected-track-color: var(--lmu-border-strong);
+  --mdc-switch-unselected-hover-track-color: var(--lmu-text-muted);
+  --mdc-switch-unselected-handle-color: var(--lmu-surface);
+}
+
+html body.login.mdc-typography #rememberMeButton[role="switch"] .mdc-switch__track::before,
+html body.login.mdc-typography #rememberMeButton[role="switch"] .mdc-switch__track::after {
+  border-radius: 9999px;
+}
+
+html body.login.mdc-typography #rememberMeButtonLabel,
+html body.login.mdc-typography #rememberMecheckBoxPanel label {
+  color: var(--lmu-text-muted) !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  margin: 0 !important;
+  cursor: pointer;
+}
+
+html body.login.mdc-typography #submitBtn.mdc-button--raised,
+html body.login.mdc-typography input.mdc-button.mdc-button--raised.transportInput {
+  width: 100% !important;
+  min-height: 44px !important;
+  height: 44px !important;
+  margin-top: 16px !important;
+  border: 1px solid transparent !important;
+  border-radius: var(--md-sys-shape-pill) !important;
+  background: var(--md-sys-color-primary) !important;
+  color: var(--md-sys-color-on-primary) !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  filter: none !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+html body.login.mdc-typography #submitBtn.mdc-button--raised:hover:not(:disabled),
+html body.login.mdc-typography input.mdc-button.mdc-button--raised.transportInput:hover:not(:disabled) {
+  background: var(--md-sys-color-primary-hover) !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+html body.login.mdc-typography #pmlinks {
+  margin-top: 20px !important;
+  padding-top: 16px;
+  border-top: 1px solid var(--md-sys-color-outline-variant);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+html body.login.mdc-typography #pmlinks .secondary-link {
+  margin: 0 !important;
+}
+
+html body.login.mdc-typography #pmlinks a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  min-height: 40px !important;
+  height: auto !important;
+  padding: 8px 16px !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-pill) !important;
+  background: var(--md-sys-color-surface-container-low) !important;
+  color: var(--md-sys-color-primary) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+}
+
+html body.login.mdc-typography #pmlinks a:hover {
+  background: var(--lmu-subtle) !important;
+  border-color: var(--lmu-text-muted) !important;
+  text-decoration: none !important;
+}
+
+html body.login.mdc-typography #pmlinks .my-4 {
+  margin: 0 !important;
+}
+
+html body.login.mdc-typography #sidebar {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border: 1px solid var(--lmu-border);
+  border-radius: var(--lmu-radius-md);
+  background: var(--lmu-subtle);
+  color: var(--lmu-text-muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+html body.login.mdc-typography #sidebar p {
+  margin: 0;
+}
+
+html body.login.mdc-typography #sidebar a {
+  color: var(--lmu-accent) !important;
+}
+
+html body.login.mdc-typography #loginErrorsPanel.banner-danger,
+html body.login.mdc-typography #msg.errors {
+  border: 1px solid var(--lmu-danger-border) !important;
+  border-radius: var(--lmu-radius-md) !important;
+  background: var(--lmu-danger-bg) !important;
+  color: var(--lmu-danger) !important;
+  box-shadow: none !important;
+}
+
+html body.login.mdc-typography #codeRequest.card-header .alert.alert-success {
+  border: 1px solid var(--lmu-success-border) !important;
+  border-radius: var(--lmu-radius-md) !important;
+  background: var(--lmu-success-bg) !important;
+  color: var(--lmu-success) !important;
+}

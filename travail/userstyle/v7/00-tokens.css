@@ -1,0 +1,178 @@
+/* ==========================================================================
+   LMU Redesign V7 — Jetons Design System "Surface-First" (WCAG AA)
+   Clair/Sombre automatique selon prefers-color-scheme
+   ========================================================================== */
+
+:root {
+  /* Typographie */
+  --lmu-font-sans: "Inter", "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --lmu-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Espacements (grille 4px) */
+  --lmu-space-1: 4px;
+  --lmu-space-2: 8px;
+  --lmu-space-3: 12px;
+  --lmu-space-4: 16px;
+  --lmu-space-5: 20px;
+  --lmu-space-6: 24px;
+  --lmu-space-8: 32px;
+
+  /* Rayons unifies */
+  --lmu-radius-sm: 6px;
+  --lmu-radius-md: 8px;
+  --lmu-radius-lg: 12px;
+  --lmu-radius-xl: 16px;
+  --lmu-radius-pill: 9999px;
+
+  /* Ombres (strictement popovers/dropdowns/modales) */
+  --lmu-shadow-popover: 0 4px 16px rgba(17, 22, 37, 0.08);
+
+  /* Palette Surface-First Mode Clair (contrastes verifies >= 4.5:1 / >= 3:1) */
+  --lmu-bg: #F7F8FB;
+  --lmu-surface: #FFFFFF;
+  --lmu-surface-subtle: #F0F2F7;
+  --lmu-border: #E2E6F0;
+  --lmu-border-strong: #8792AB;
+  --lmu-text: #111625;
+  --lmu-text-muted: #525B72;
+
+  --lmu-primary: #C83D14;
+  --lmu-primary-hover: #A9310E;
+  --lmu-primary-active: #8E280B;
+  --lmu-on-primary: #FFFFFF;
+  --lmu-primary-soft: #FDECE6;
+  --lmu-on-primary-soft: #6E1C06;
+
+  --lmu-link: #B0330E;
+  --lmu-link-hover: #8E280B;
+
+  --lmu-brand-navy: #282F63;
+  --lmu-on-brand-navy: #FFFFFF;
+  --lmu-brand-navy-muted: #D9E2F5;
+
+  --lmu-info: #145861;
+  --lmu-info-soft: #E5F4F6;
+  --lmu-success: #157347;
+  --lmu-success-soft: #E6F4EC;
+  --lmu-warning: #875900;
+  --lmu-warning-soft: #FFF5DC;
+  --lmu-danger: #C62828;
+  --lmu-danger-soft: #FDEAEA;
+
+  /* Navigation */
+  --lmu-nav-bg: #282F63;
+  --lmu-nav-fg: #FFFFFF;
+  --lmu-nav-muted: #D5DDF2;
+  --lmu-nav-border: #3B4380;
+  --lmu-nav-hover: rgba(255, 255, 255, 0.14);
+  --lmu-nav-active-bg: #C83D14;
+  --lmu-nav-active-fg: #FFFFFF;
+
+  /* Alias compatibilite interne */
+  --md-sys-color-primary: var(--lmu-primary);
+  --md-sys-color-primary-hover: var(--lmu-primary-hover);
+  --md-sys-color-primary-active: var(--lmu-primary-active);
+  --md-sys-color-on-primary: var(--lmu-on-primary);
+  --md-sys-color-primary-container: var(--lmu-primary-soft);
+  --md-sys-color-on-primary-container: var(--lmu-on-primary-soft);
+
+  --md-sys-color-secondary: #282F63;
+  --md-sys-color-on-secondary: #FFFFFF;
+  --md-sys-color-secondary-container: #EAEFF8;
+  --md-sys-color-on-secondary-container: #18204B;
+
+  --md-sys-color-tertiary: var(--lmu-info);
+  --md-sys-color-on-tertiary: #FFFFFF;
+  --md-sys-color-tertiary-container: var(--lmu-info-soft);
+  --md-sys-color-on-tertiary-container: #0D3D44;
+
+  --md-sys-color-error: var(--lmu-danger);
+  --md-sys-color-on-error: #FFFFFF;
+  --md-sys-color-error-container: var(--lmu-danger-soft);
+  --md-sys-color-on-error-container: #7D1111;
+
+  --md-sys-color-background: var(--lmu-bg);
+  --md-sys-color-on-background: var(--lmu-text);
+  --md-sys-color-surface: var(--lmu-bg);
+  --md-sys-color-on-surface: var(--lmu-text);
+  --md-sys-color-on-surface-variant: var(--lmu-text-muted);
+  --md-sys-color-surface-container-low: var(--lmu-surface-subtle);
+  --md-sys-color-surface-container: var(--lmu-surface-subtle);
+  --md-sys-color-surface-container-high: #E7EAF2;
+  --md-sys-color-surface-container-highest: #DDE2EE;
+
+  --md-sys-color-outline: var(--lmu-border-strong);
+  --md-sys-color-outline-variant: var(--lmu-border);
+
+  --md-sys-shape-sm: var(--lmu-radius-sm);
+  --md-sys-shape-md: var(--lmu-radius-md);
+  --md-sys-shape-lg: var(--lmu-radius-lg);
+  --md-sys-shape-xl: var(--lmu-radius-xl);
+  --md-sys-shape-pill: var(--lmu-radius-pill);
+
+  --lmu-input-bg: var(--lmu-surface);
+  --lmu-elev-1: none;
+  --lmu-elev-2: var(--lmu-shadow-popover);
+  --lmu-ring: 0 0 0 2px var(--lmu-primary);
+  --lmu-text-subtle: var(--lmu-text-muted);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --lmu-shadow-popover: 0 6px 20px rgba(0, 0, 0, 0.45);
+
+    --lmu-bg: #0E1117;
+    --lmu-surface: #161B24;
+    --lmu-surface-subtle: #1D2330;
+    --lmu-border: #2A3142;
+    --lmu-border-strong: #677494;
+    --lmu-text: #ECEFF6;
+    --lmu-text-muted: #9CA6BC;
+
+    --lmu-primary: #FF8559;
+    --lmu-primary-hover: #FFA07D;
+    --lmu-primary-active: #FFB89E;
+    --lmu-on-primary: #1E0700;
+    --lmu-primary-soft: #3B1E16;
+    --lmu-on-primary-soft: #FFD6C8;
+
+    --lmu-link: #FF9E7A;
+    --lmu-link-hover: #FFBE9E;
+
+    --lmu-brand-navy: #181E3E;
+    --lmu-on-brand-navy: #F2F5FC;
+    --lmu-brand-navy-muted: #9FB0DC;
+
+    --lmu-info: #6ECAD4;
+    --lmu-info-soft: #14363C;
+    --lmu-success: #57D18B;
+    --lmu-success-soft: #123322;
+    --lmu-warning: #F0B94D;
+    --lmu-warning-soft: #382B0E;
+    --lmu-danger: #FF7B72;
+    --lmu-danger-soft: #3D1616;
+
+    --lmu-nav-bg: #141926;
+    --lmu-nav-fg: #ECEFF6;
+    --lmu-nav-muted: #A4B0C9;
+    --lmu-nav-border: #2A3142;
+    --lmu-nav-hover: rgba(255, 255, 255, 0.08);
+    --lmu-nav-active-bg: #FF8559;
+    --lmu-nav-active-fg: #1E0700;
+
+    --md-sys-color-secondary: #A9BCE8;
+    --md-sys-color-on-secondary: #0F1730;
+    --md-sys-color-secondary-container: #222B45;
+    --md-sys-color-on-secondary-container: #DCE5F8;
+
+    --md-sys-color-tertiary-container: var(--lmu-info-soft);
+    --md-sys-color-on-tertiary-container: #B9EDF2;
+
+    --md-sys-color-on-error-container: #FFD8D5;
+
+    --md-sys-color-surface-container-high: #232A39;
+    --md-sys-color-surface-container-highest: #2C3447;
+
+    --lmu-input-bg: #121620;
+  }
+}

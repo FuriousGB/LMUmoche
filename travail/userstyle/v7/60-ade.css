@@ -1,0 +1,480 @@
+/* ==========================================================================
+   LMU Redesign V7 — Agenda ADE Planning (GXT 2 — Palier A strict)
+   Une seule section unifiee, nettoyage 9-slice GXT, zero decalage geometrique
+   ========================================================================== */
+
+@-moz-document domain("planning.univ-lemans.fr"), domain("edt.univ-lemans.fr"), domain("ade.univ-lemans.fr") {
+  html,
+  body,
+  .x-border-layout-ct,
+  .x-adePanel,
+  .x-panel-mc,
+  .x-panel-ml,
+  .x-window-mc,
+  .x-layout-popup,
+  .x-adeToolbarHeader,
+  .planningPanelBackground,
+  .x-tab-panel-header,
+  .x-tab-panel-footer {
+    background-color: var(--lmu-bg) !important;
+    background-image: none !important;
+    color: var(--lmu-text) !important;
+  }
+
+  .x-splitbar-h,
+  .x-splitbar-v {
+    background-color: var(--lmu-bg) !important;
+    border-color: var(--lmu-border) !important;
+  }
+
+  .x-splitbar-h:hover,
+  .x-splitbar-v:hover {
+    background-color: var(--lmu-primary-soft) !important;
+  }
+
+  /* Bandeaux ADE en marine LMU ponctuel */
+  .x-panel-header,
+  .x-panel-tl .x-panel-header,
+  .x-adePanelHeader,
+  .x-adePanelHeaderTimezone,
+  .x-adePanelSimpleHeader,
+  .x-calendarDialogHeader,
+  .x-adeDialogHeader,
+  .x-window-header,
+  .x-ade-PacGridEvents .x-grid3-header,
+  .resourcesPanelHeader {
+    background-color: var(--lmu-nav-bg) !important;
+    background-image: none !important;
+    color: var(--lmu-nav-fg) !important;
+    border-color: var(--lmu-nav-border) !important;
+  }
+
+  .x-panel-header-text,
+  .x-window-header-text,
+  .x-adePacHeader,
+  .x-adeTextToolHeader,
+  .resourcesPanelHeaderTitle {
+    color: var(--lmu-nav-fg) !important;
+    font-weight: 600;
+  }
+
+  /* Suppression des bordures empilees sur conteneurs 9-slice GXT */
+  .x-panel-bwrap,
+  .x-panel-mc,
+  .planningPanelBorder {
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  /* Corps & panneaux */
+  .x-panel-body,
+  .x-panel-bwrap,
+  .x-panel-body-noheader,
+  .x-panel-mc .x-panel-body,
+  .x-grid-panel .x-panel-mc .x-panel-body,
+  .x-ade-panelOptions,
+  .x-tab-panel-body,
+  .x-ade-backgroundMainHeader,
+  .x-ade-tabBackground,
+  .x-ade-fieldSetBorder,
+  .x-adeBodyPanel,
+  .x-adeMenubar,
+  .x-adeLinkPanelBackground,
+  .resourcesPanel,
+  .infoPanel,
+  .errorPanel,
+  .conflictPanel,
+  .my-treetbl,
+  .my-treetbl-data,
+  .x-grid3 {
+    background-color: var(--lmu-surface) !important;
+    background-image: none !important;
+    color: var(--lmu-text) !important;
+    border-color: var(--lmu-border) !important;
+  }
+
+  /* Barre d'outils unifiee */
+  .x-toolbar,
+  .x-ade-date-toolbar,
+  .x-panel-tbar .x-toolbar,
+  .x-panel-bbar .x-toolbar,
+  .x-tab-panel-bbar .x-toolbar,
+  .x-tab-panel-tbar .x-toolbar {
+    background-color: var(--lmu-surface) !important;
+    background-image: none !important;
+    border-bottom: 1px solid var(--lmu-border) !important;
+    color: var(--lmu-text) !important;
+  }
+
+  .x-ade-timezone-text,
+  .x-ade-SimplifyBox,
+  .x-ade-SimplifyBox .x-fieldset-header-text,
+  .x-form-cb-label,
+  .x-form-item-label {
+    color: var(--lmu-text) !important;
+  }
+
+  /* Neutralisation des 8 cellules decoratives des boutons 9-slice GXT */
+  .x-btn-tl,
+  .x-btn-tc,
+  .x-btn-tr,
+  .x-btn-ml,
+  .x-btn-mr,
+  .x-btn-bl,
+  .x-btn-bc,
+  .x-btn-br {
+    width: 0;
+    height: 0;
+    padding: 0;
+    border: none;
+    background: none;
+  }
+
+  .x-btn-mc {
+    background-color: var(--lmu-surface-subtle) !important;
+    background-image: none !important;
+    border: 1px solid var(--lmu-border-strong) !important;
+    border-radius: var(--lmu-radius-sm) !important;
+    padding: var(--lmu-space-1) 10px;
+  }
+
+  .x-btn-over .x-btn-mc {
+    background-color: var(--lmu-primary-soft) !important;
+    border-color: var(--lmu-primary) !important;
+  }
+
+  .x-btn-click .x-btn-mc,
+  .x-btn-menu-active .x-btn-mc,
+  .x-btn-pressed .x-btn-mc {
+    background-color: var(--lmu-primary-soft) !important;
+    border-color: var(--lmu-primary) !important;
+  }
+
+  .x-btn .x-btn-text,
+  .x-ade-PacToolBarButton .x-btn-text,
+  .x-ade-PacTextColorOver .x-btn-text {
+    color: var(--lmu-text) !important;
+  }
+
+  /* Mini-calendrier */
+  .x-date-picker,
+  .x-ade-date .x-date-picker {
+    background-color: var(--lmu-surface) !important;
+    border: 1px solid var(--lmu-border) !important;
+    border-radius: var(--lmu-radius-lg) !important;
+    color: var(--lmu-text) !important;
+  }
+
+  .x-date-header,
+  .x-date-middle,
+  .x-date-left,
+  .x-date-right,
+  .x-ade-date .x-date-middle,
+  .x-ade-date .x-date-left,
+  .x-ade-date .x-date-right {
+    background-color: var(--lmu-surface-subtle) !important;
+    background-image: none !important;
+    color: var(--lmu-text) !important;
+  }
+
+  .x-date-middle .x-btn .x-btn-text,
+  .x-ade-date .x-date-middle .x-btn .x-btn-text {
+    color: var(--lmu-text) !important;
+  }
+
+  .x-date-days td,
+  .x-date-inner th,
+  .x-ade-date .x-date-inner th {
+    background-color: var(--lmu-surface-subtle) !important;
+    background-image: none !important;
+    color: var(--lmu-text-muted) !important;
+    border-bottom: 1px solid var(--lmu-border) !important;
+  }
+
+  .x-date-inner td,
+  .x-ade-date .x-date-inner td {
+    background-color: transparent !important;
+    border-color: transparent !important;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .x-date-inner a,
+  .x-ade-date .x-date-inner a {
+    color: var(--lmu-text) !important;
+    border-radius: var(--lmu-radius-sm) !important;
+  }
+
+  .x-date-inner .x-date-prevday a,
+  .x-date-inner .x-date-nextday a,
+  .x-ade-date .x-date-inner .x-date-prevday a,
+  .x-ade-date .x-date-inner .x-date-nextday a {
+    color: var(--lmu-text-muted) !important;
+    opacity: 0.6;
+  }
+
+  .x-date-inner .x-date-active-hover,
+  .x-date-inner a:hover,
+  .x-ade-date .x-date-inner .x-date-active-hover {
+    background-color: var(--lmu-surface-subtle) !important;
+    color: var(--lmu-text) !important;
+  }
+
+  .x-date-inner .x-date-today a,
+  .x-ade-date .x-date-inner .x-date-today a {
+    background-color: var(--lmu-primary-soft) !important;
+    color: var(--lmu-on-primary-soft) !important;
+    border: 1px solid var(--lmu-primary) !important;
+  }
+
+  .x-date-inner .x-date-selected a,
+  .x-ade-date .x-date-inner .x-date-selected a {
+    background-color: var(--lmu-primary) !important;
+    background-image: none !important;
+    color: var(--lmu-on-primary) !important;
+    border-color: transparent !important;
+  }
+
+  .x-date-bottom,
+  .x-ade-date .x-date-bottom {
+    background-color: var(--lmu-surface-subtle) !important;
+    background-image: none !important;
+    border-top: 1px solid var(--lmu-border) !important;
+  }
+
+  .x-date-bottom .x-btn button,
+  .x-ade-date .x-date-bottom button {
+    background-color: var(--lmu-surface) !important;
+    background-image: none !important;
+    color: var(--lmu-text) !important;
+    border: 1px solid var(--lmu-border-strong) !important;
+    border-radius: var(--lmu-radius-sm) !important;
+  }
+
+  /* Arbre des ressources (lignes aerees, indicateur gauche net sans pilule) */
+  .x-tree3,
+  .x-tree3-root-ct,
+  .x-tree3-node,
+  .x-tree3-node-ct,
+  .x-tree3-el {
+    background-color: var(--lmu-surface) !important;
+    color: var(--lmu-text) !important;
+  }
+
+  .x-tree3-node-el {
+    border-radius: var(--lmu-radius-md) !important;
+    background-color: transparent !important;
+    padding-block: 2px;
+  }
+
+  .x-tree3-node-text,
+  .x-tree3-node-text span {
+    color: var(--lmu-text) !important;
+  }
+
+  .x-tree3-node-over {
+    background-color: var(--lmu-surface-subtle) !important;
+    background-image: none !important;
+  }
+
+  .x-tree3-node-selected,
+  .x-grid3-row-selected,
+  .x-view-item-sel,
+  .x-grid-group-hd .x-grid-group-selected,
+  .my-list-flat .my-list-item-sel {
+    background-color: var(--lmu-primary-soft) !important;
+    background-image: none !important;
+    color: var(--lmu-on-primary-soft) !important;
+    border-radius: var(--lmu-radius-md) !important;
+    border-left: 3px solid var(--lmu-primary) !important;
+    box-shadow: none !important;
+  }
+
+  .x-tree3-node-selected .x-tree3-node-text,
+  .x-tree3-node-selected .x-tree3-node-text span {
+    color: var(--lmu-on-primary-soft) !important;
+    font-weight: 600;
+  }
+
+  /* Grille horaire */
+  .planningPanel .x-panel-body {
+    background-color: var(--lmu-surface) !important;
+    border-color: var(--lmu-border) !important;
+    color: var(--lmu-text) !important;
+  }
+
+  .planning,
+  .grilleSlots,
+  .grilleSlots td,
+  .SlotGrid,
+  .SlotGrid tr,
+  .SlotGrid td,
+  .gridWhite,
+  .gridWhiteNoBorder,
+  .gridWhiteBorderOnlyLeft,
+  .gridWhiteLeftBlack,
+  .gridWhiteRightBlack,
+  .gridWhiteRightLeftBlack,
+  .gridTransparent,
+  .gridTransparentBottomBlack,
+  .gridTransparentTopBlack,
+  .gridTransparentTopBottomBlack,
+  .gridTransparentTopBotttomBlack {
+    background-color: var(--lmu-surface) !important;
+    border-color: var(--lmu-border) !important;
+    color: var(--lmu-text) !important;
+  }
+
+  .DisplayLegend td,
+  .DisplayLegendNoTop td,
+  .DisplayLegendNoLeft td,
+  .EmptyLegend,
+  .tableLegend td {
+    background-color: var(--lmu-surface-subtle) !important;
+    background-image: none !important;
+    border-color: var(--lmu-border) !important;
+    color: var(--lmu-text) !important;
+    font-weight: 600;
+  }
+
+  .gridLabels,
+  .legendSlotV,
+  .labelLegend {
+    background-color: var(--lmu-surface-subtle) !important;
+    color: var(--lmu-text-muted) !important;
+    border-color: var(--lmu-border) !important;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .LegendText,
+  .LegendText-vertical {
+    color: var(--lmu-text) !important;
+  }
+
+  /* Cartes de cours (.event) : ZERO ecrasement top/left/width/height/position */
+  .event,
+  .eventRequest,
+  .eventRelaxed,
+  .eventRequestBooking {
+    box-sizing: border-box !important;
+    outline: 2px solid var(--lmu-surface) !important;
+    outline-offset: -1px;
+    border-radius: var(--lmu-radius-md) !important;
+    padding: 4px 6px !important;
+    border-left: 3px solid var(--lmu-brand-navy) !important;
+    box-shadow: none !important;
+  }
+
+  .eventText,
+  .eventText b,
+  .event td {
+    color: #111625 !important;
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .planning .event,
+    .planningPanel .event,
+    .grilleSlots .event,
+    .x-adePanel .event,
+    .planning .eventRequest,
+    .grilleSlots .eventRequest,
+    .x-adePanel .eventRequest,
+    .planning .eventRelaxed,
+    .grilleSlots .eventRelaxed,
+    .x-adePanel .eventRelaxed,
+    .planning .eventRequestBooking,
+    .grilleSlots .eventRequestBooking,
+    .x-adePanel .eventRequestBooking {
+      filter: brightness(1.06) saturate(0.72);
+      border-left-color: var(--lmu-primary) !important;
+    }
+  }
+
+  /* Selecteurs de semaines et boutons legendes bas de grille */
+  .legendRightBlack,
+  .legendLeftBlack,
+  .legendRightLeftBlack,
+  .legendTopBlack,
+  .legendBottomBlack,
+  .legendTopBottomBlack,
+  .VisuFontPanel,
+  .tablePacFilterStudent {
+    background-color: var(--lmu-surface-subtle) !important;
+    background-image: none !important;
+    color: var(--lmu-text) !important;
+    border-color: var(--lmu-border) !important;
+    border-radius: var(--lmu-radius-sm) !important;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .legendRightBlack:hover,
+  .legendLeftBlack:hover,
+  .legendRightLeftBlack:hover,
+  .legendTopBlack:hover,
+  .legendBottomBlack:hover,
+  .legendTopBottomBlack:hover,
+  .VisuFontPanel:hover {
+    background-color: var(--lmu-primary-soft) !important;
+    color: var(--lmu-on-primary-soft) !important;
+  }
+
+  .legendHighlighted,
+  .slotHighlighted,
+  .x-ade-PacGridEvents .x-grid3-row-selected {
+    background-color: var(--lmu-primary) !important;
+    background-image: none !important;
+    color: var(--lmu-on-primary) !important;
+    border-color: transparent !important;
+  }
+
+  .legendHighlighted *,
+  .slotHighlighted * {
+    color: var(--lmu-on-primary) !important;
+  }
+
+  .legendHighlighted:hover,
+  .slotHighlighted:hover {
+    background-color: var(--lmu-primary-hover) !important;
+  }
+
+  /* Champs, menus et fenetres GXT */
+  .x-form-text,
+  input.x-form-field,
+  textarea.x-form-field,
+  select {
+    background-color: var(--lmu-input-bg) !important;
+    background-image: none !important;
+    color: var(--lmu-text) !important;
+    border-color: var(--lmu-border-strong) !important;
+    border-radius: var(--lmu-radius-sm) !important;
+  }
+
+  .x-combo-list,
+  .x-combo-list-inner,
+  .x-menu,
+  .x-window,
+  .x-window-body,
+  .x-ade-LoadingDialog,
+  .x-ade-confirmDialog,
+  .x-ade-MixedNodeDialog {
+    background-color: var(--lmu-surface) !important;
+    background-image: none !important;
+    color: var(--lmu-text) !important;
+    border-color: var(--lmu-border) !important;
+    border-radius: var(--lmu-radius-lg) !important;
+    box-shadow: var(--lmu-shadow-popover) !important;
+  }
+
+  .x-combo-list-item,
+  .x-menu-item {
+    color: var(--lmu-text) !important;
+  }
+
+  .x-combo-list .x-combo-selected,
+  .x-menu-item-active {
+    background-color: var(--lmu-primary-soft) !important;
+    background-image: none !important;
+    color: var(--lmu-on-primary-soft) !important;
+    border-color: transparent !important;
+  }
+}

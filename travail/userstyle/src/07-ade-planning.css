@@ -1,0 +1,554 @@
+@-moz-document domain("planning.univ-lemans.fr"), domain("edt.univ-lemans.fr"), domain("ade.univ-lemans.fr") {
+  /* Refonte Google Calendar Material 3 — ne modifie pas position/top/left/width/height de Sencha GXT */
+  html,
+  body,
+  .x-border-layout-ct,
+  .planningPanelBackground,
+  .x-adePanel,
+  .x-panel-mc,
+  .x-panel-ml,
+  .x-window-mc,
+  .x-layout-popup,
+  .x-tab-panel-header,
+  .x-tab-panel-footer,
+  .x-adeToolbarHeader {
+    background-color: var(--md-sys-color-background) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+    font-family: var(--md-sys-font) !important;
+  }
+
+  .x-splitbar-h,
+  .x-splitbar-v {
+    background-color: var(--md-sys-color-background) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .x-splitbar-h:hover,
+  .x-splitbar-v:hover {
+    background-color: var(--md-sys-color-secondary-container) !important;
+  }
+
+  /* En-têtes Material 3 : CALENDRIER, RECHERCHE, LISTE DES RESSOURCES, OPTIONS */
+  .x-panel-header,
+  .x-panel-tl .x-panel-header,
+  .x-adePanelHeader,
+  .x-adePanelHeaderTimezone,
+  .x-adePanelSimpleHeader,
+  .x-calendarDialogHeader,
+  .x-adeDialogHeader,
+  .x-window-header,
+  .x-ade-PacGridEvents .x-grid3-header,
+  .resourcesPanelHeader {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border: 1px solid var(--md-sys-color-outline-variant) !important;
+    font-family: var(--md-sys-font) !important;
+    font-size: 11.5px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.05em !important;
+    text-transform: uppercase !important;
+    padding: 7px 10px !important;
+  }
+
+  .x-panel-header-text,
+  .x-window-header-text,
+  .x-adePacHeader,
+  .x-adeTextToolHeader,
+  .resourcesPanelHeaderTitle {
+    color: var(--md-sys-color-on-surface) !important;
+    font-family: var(--md-sys-font) !important;
+  }
+
+  /* Supprime tout fond blanc ou filet blanc des panneaux, arbres GXT et conteneurs ADE */
+  .x-panel-body,
+  .x-panel-bwrap,
+  .x-panel-body-noheader,
+  .x-panel-mc .x-panel-body,
+  .x-grid-panel .x-panel-mc .x-panel-body,
+  .x-ade-panelOptions,
+  .x-ade-backgroundMainHeader,
+  .x-ade-tabBackground,
+  .x-ade-fieldSetBorder,
+  .x-adeBodyPanel,
+  .x-adeMenubar,
+  .x-adeLinkPanelBackground,
+  .resourcesPanel,
+  .infoPanel,
+  .errorPanel,
+  .conflictPanel,
+  .my-treetbl,
+  .my-treetbl-data,
+  .x-grid3,
+  .x-tab-panel-body,
+  .planningPanelBorder {
+    background-color: var(--md-sys-color-surface-container-low) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .x-toolbar,
+  .x-ade-date-toolbar,
+  .x-panel-tbar .x-toolbar,
+  .x-panel-bbar .x-toolbar,
+  .x-tab-panel-bbar .x-toolbar,
+  .x-tab-panel-tbar .x-toolbar {
+    background-color: var(--md-sys-color-surface-container) !important;
+    background-image: none !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .x-ade-timezone-text,
+  .x-ade-SimplifyBox,
+  .x-ade-SimplifyBox .x-fieldset-header-text,
+  .x-form-cb-label,
+  .x-form-item-label {
+    color: var(--md-sys-color-on-surface) !important;
+    font-family: var(--md-sys-font) !important;
+  }
+
+  /* Mini-calendrier Google Calendar M3 */
+  .x-date-picker,
+  .x-ade-date .x-date-picker {
+    background-color: var(--md-sys-color-surface-container-low) !important;
+    border: 1px solid var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-md) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    font-family: var(--md-sys-font) !important;
+  }
+
+  .x-date-header,
+  .x-date-middle,
+  .x-date-left,
+  .x-date-right,
+  .x-ade-date .x-date-middle,
+  .x-ade-date .x-date-left,
+  .x-ade-date .x-date-right {
+    background-color: var(--md-sys-color-surface-container) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .x-date-middle .x-btn .x-btn-text,
+  .x-ade-date .x-date-middle .x-btn .x-btn-text {
+    color: var(--md-sys-color-on-surface) !important;
+    font-family: var(--md-sys-font) !important;
+    font-weight: 700 !important;
+  }
+
+  .x-date-days td,
+  .x-date-inner th,
+  .x-ade-date .x-date-inner th {
+    background-color: var(--md-sys-color-surface-container) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface-variant) !important;
+    border-bottom: 1px solid var(--md-sys-color-outline-variant) !important;
+    font-weight: 600 !important;
+    font-family: var(--md-sys-font) !important;
+  }
+
+  .x-date-inner td,
+  .x-ade-date .x-date-inner td {
+    background-color: transparent !important;
+    border-color: transparent !important;
+  }
+
+  .x-date-inner a,
+  .x-ade-date .x-date-inner a {
+    color: var(--md-sys-color-on-surface) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+    font-family: var(--md-sys-font) !important;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .x-date-inner .x-date-prevday a,
+  .x-date-inner .x-date-nextday a,
+  .x-ade-date .x-date-inner .x-date-prevday a,
+  .x-ade-date .x-date-inner .x-date-nextday a {
+    color: var(--md-sys-color-on-surface-variant) !important;
+    opacity: 0.55;
+  }
+
+  .x-date-inner .x-date-active-hover,
+  .x-date-inner a:hover,
+  .x-ade-date .x-date-inner .x-date-active-hover {
+    background: var(--md-sys-color-surface-container-high) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .x-date-inner .x-date-selected a,
+  .x-ade-date .x-date-inner .x-date-selected a {
+    background-color: var(--md-sys-color-primary) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-color: transparent !important;
+    font-weight: 700 !important;
+  }
+
+  .x-date-inner .x-date-today a,
+  .x-ade-date .x-date-inner .x-date-today a {
+    background-color: var(--md-sys-color-tertiary-container) !important;
+    border: 1.5px solid var(--md-sys-color-tertiary) !important;
+    color: var(--md-sys-color-on-tertiary-container) !important;
+    font-weight: 700 !important;
+  }
+
+  .x-date-bottom,
+  .x-ade-date .x-date-bottom {
+    background-color: var(--md-sys-color-surface-container) !important;
+    background-image: none !important;
+    border-top: 1px solid var(--md-sys-color-outline-variant) !important;
+    padding: 4px !important;
+  }
+
+  .x-date-bottom .x-btn button,
+  .x-ade-date .x-date-bottom button {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    border: 1px solid var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+    font-family: var(--md-sys-font) !important;
+    font-weight: 600 !important;
+    padding: 4px 14px !important;
+  }
+
+  /* Arborescence LISTE DES RESSOURCES : zéro filet blanc, pilules M3 propres */
+  .x-tree3,
+  .x-tree3-root-ct,
+  .x-tree3-node,
+  .x-tree3-node-ct,
+  .x-tree3-el {
+    background-color: var(--md-sys-color-surface-container-low) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border: 0 !important;
+    min-height: 26px !important;
+    height: auto !important;
+    padding-top: 2px !important;
+    padding-bottom: 2px !important;
+    border-radius: var(--md-sys-shape-sm) !important;
+  }
+
+  .x-tree3-node-el {
+    border-radius: var(--md-sys-shape-pill) !important;
+    margin: 0 !important;
+    border: 0 !important;
+    padding: 0 8px !important;
+    background-color: transparent !important;
+  }
+
+  .x-tree3-node-text,
+  .x-tree3-node-text span {
+    color: var(--md-sys-color-on-surface) !important;
+    font-family: var(--md-sys-font) !important;
+    font-size: 12.5px !important;
+  }
+
+  /* Icônes Papicons vectorielles à la place des GIF GXT d'époque */
+  .x-tree3-node-icon {
+    width: 16px !important;
+    height: 16px !important;
+    object-position: -9999px -9999px !important;
+    background-image: none !important;
+    background-color: var(--md-sys-color-primary) !important;
+    -webkit-mask-image: var(--papicon-folder) !important;
+    mask-image: var(--papicon-folder) !important;
+    -webkit-mask-size: contain !important;
+    mask-size: contain !important;
+    -webkit-mask-repeat: no-repeat !important;
+    mask-repeat: no-repeat !important;
+    -webkit-mask-position: center !important;
+    mask-position: center !important;
+  }
+
+  .x-tree3-node-leaf .x-tree3-node-icon {
+    background-color: var(--md-sys-color-on-surface-variant) !important;
+    -webkit-mask-image: var(--papicon-paper) !important;
+    mask-image: var(--papicon-paper) !important;
+  }
+
+  .x-tree3-node-over {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+    background-image: none !important;
+  }
+
+  .x-tree3-node-selected,
+  .x-grid3-row-selected,
+  .x-view-item-sel,
+  .x-grid-group-hd .x-grid-group-selected,
+  .my-list-flat .my-list-item-sel {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    background-image: none !important;
+    border-color: transparent !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  .x-tree3-node-selected .x-tree3-node-text,
+  .x-tree3-node-selected .x-tree3-node-text span {
+    color: var(--md-sys-color-on-secondary-container) !important;
+    font-weight: 600 !important;
+  }
+
+  /* VRAIE GRILLE HTML/CSS DE L'EMPLOI DU TEMPS (capture B : fini le fond blanc et traits durs) */
+  .planningPanel .x-panel-body,
+  .planning,
+  .grilleSlots,
+  .grilleSlots td,
+  .SlotGrid,
+  .SlotGrid tr,
+  .SlotGrid td,
+  .gridWhite,
+  .gridWhiteNoBorder,
+  .gridWhiteBorderOnlyLeft,
+  .gridWhiteLeftBlack,
+  .gridWhiteRightBlack,
+  .gridWhiteRightLeftBlack,
+  .gridTransparent,
+  .gridTransparentBottomBlack,
+  .gridTransparentTopBlack,
+  .gridTransparentTopBottomBlack,
+  .gridTransparentTopBotttomBlack {
+    background-color: var(--lmu-surface) !important;
+    background-image: none !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .DisplayLegend td,
+  .DisplayLegendNoTop td,
+  .DisplayLegendNoLeft td,
+  .EmptyLegend,
+  .tableLegend td,
+  .gridLabels,
+  .legendSlotV,
+  .labelLegend {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+    background-image: none !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    padding: 2px 4px !important;
+  }
+
+  .LegendText,
+  .LegendText-vertical,
+  .labelLegend {
+    color: var(--md-sys-color-on-surface) !important;
+    font-family: var(--md-sys-font) !important;
+    font-size: 10.5px !important;
+    line-height: 1.2 !important;
+    font-weight: 600 !important;
+    white-space: nowrap !important;
+  }
+
+  /* Créneaux de cours .event façon Google Calendar Material 3 */
+  .event,
+  .eventRequest,
+  .eventRelaxed,
+  .eventRequestBooking {
+    border-radius: 10px !important;
+    border: 1px solid rgba(25, 28, 26, 0.18) !important;
+    overflow: hidden !important;
+    box-shadow: var(--md-sys-elevation-1) !important;
+  }
+
+  .eventText,
+  .eventText b,
+  .event td {
+    font-family: var(--md-sys-font) !important;
+    color: #111412 !important;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .event,
+    .eventRequest,
+    .eventRelaxed,
+    .eventRequestBooking {
+      filter: brightness(0.90) saturate(0.84);
+      border-color: rgba(255, 255, 255, 0.22) !important;
+    }
+
+    .planningPanel .x-panel-body img.gwt-Image,
+    .planningPanel .x-panel-body img[src*="image" i] {
+      filter: invert(0.91) hue-rotate(180deg) contrast(1.06) saturate(1.04);
+    }
+  }
+
+  /* Barre du bas : Lundi..Dimanche et Semaines 48..15 */
+  .legendRightBlack,
+  .legendLeftBlack,
+  .legendRightLeftBlack,
+  .legendTopBlack,
+  .legendBottomBlack,
+  .legendTopBottomBlack,
+  .VisuFontPanel,
+  .tablePacFilterStudent {
+    background-color: var(--md-sys-color-surface-container) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border: 1px solid var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-sm) !important;
+    font-family: var(--md-sys-font) !important;
+  }
+
+  .legendRightBlack:hover,
+  .legendLeftBlack:hover,
+  .legendRightLeftBlack:hover,
+  .legendTopBlack:hover,
+  .legendBottomBlack:hover,
+  .legendTopBottomBlack:hover,
+  .VisuFontPanel:hover {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+  }
+
+  .legendHighlighted,
+  .slotHighlighted,
+  .x-ade-PacGridEvents .x-grid3-row-selected {
+    background-color: var(--md-sys-color-primary) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-color: transparent !important;
+    font-weight: 700 !important;
+  }
+
+  .legendHighlighted *,
+  .slotHighlighted * {
+    color: var(--md-sys-color-on-primary) !important;
+  }
+
+  .legendHighlighted:hover,
+  .slotHighlighted:hover {
+    background-color: var(--md-sys-color-primary-hover) !important;
+  }
+
+  /* Boutons GXT, champs de recherche, selects, menus et popups */
+  .x-btn-tl,
+  .x-btn-tc,
+  .x-btn-tr,
+  .x-btn-ml,
+  .x-btn-mc,
+  .x-btn-mr,
+  .x-btn-bl,
+  .x-btn-bc,
+  .x-btn-br {
+    background-image: none !important;
+  }
+
+  .x-btn-mc {
+    background-color: var(--md-sys-color-surface-container) !important;
+    border: 1px solid var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+    padding: 3px 12px !important;
+  }
+
+  .x-btn-over .x-btn-mc {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    border-color: var(--md-sys-color-primary) !important;
+  }
+
+  .x-btn-click .x-btn-mc,
+  .x-btn-menu-active .x-btn-mc,
+  .x-btn-pressed .x-btn-mc {
+    background-color: var(--md-sys-color-primary-container) !important;
+    border-color: var(--md-sys-color-primary) !important;
+  }
+
+  .x-btn .x-btn-text,
+  .x-ade-PacToolBarButton .x-btn-text,
+  .x-ade-PacTextColorOver .x-btn-text {
+    color: var(--md-sys-color-on-surface) !important;
+    font-family: var(--md-sys-font) !important;
+    font-weight: 500 !important;
+  }
+
+  .x-form-text,
+  input.x-form-field,
+  textarea.x-form-field,
+  select {
+    background-color: var(--lmu-input-bg) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border: 1px solid var(--md-sys-color-outline) !important;
+    border-radius: var(--md-sys-shape-sm) !important;
+    font-family: var(--md-sys-font) !important;
+  }
+
+  .x-combo-list,
+  .x-combo-list-inner,
+  .x-menu,
+  .x-window,
+  .x-window-body,
+  .x-ade-LoadingDialog,
+  .x-ade-confirmDialog,
+  .x-ade-MixedNodeDialog {
+    background-color: var(--md-sys-color-surface-container-highest) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .x-combo-list-item,
+  .x-menu-item {
+    color: var(--md-sys-color-on-surface) !important;
+    font-family: var(--md-sys-font) !important;
+  }
+
+  .x-combo-list .x-combo-selected,
+  .x-menu-item-active {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    border-color: transparent !important;
+  }
+}
+
+@-moz-document domain("univ-lemans.fr") {
+  /* Secours si ADE est intégré en iframe sur un sous-domaine LMU */
+  .planningPanelBackground,
+  .x-adePanel {
+    background-color: var(--md-sys-color-background) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .x-adePanelHeader,
+  .x-adePanelHeaderTimezone,
+  .x-adePanelSimpleHeader,
+  .x-adeDialogHeader,
+  .x-calendarDialogHeader {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .grilleSlots,
+  .grilleSlots td,
+  .SlotGrid td,
+  .gridWhite,
+  .gridWhiteNoBorder,
+  .gridWhiteLeftBlack,
+  .gridWhiteRightBlack {
+    background-color: var(--lmu-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .DisplayLegend td,
+  .DisplayLegendNoTop td,
+  .DisplayLegendNoLeft td {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .event,
+    .eventRequest,
+    .eventRelaxed,
+    .eventRequestBooking {
+      filter: brightness(0.90) saturate(0.84);
+      border-color: rgba(255, 255, 255, 0.22) !important;
+    }
+  }
+}

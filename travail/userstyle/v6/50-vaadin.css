@@ -1,0 +1,276 @@
+/* ==========================================================================
+   LMU Redesign V6 — Applications Vaadin (MonDossierWeb, eCandidat, PStage, PRdV)
+   Paint-only : menu lateral marine LMU, panneaux nets, CTA orange
+   ========================================================================== */
+
+@-moz-document domain("univ-lemans.fr") {
+  .v-app,
+  .v-ui,
+  .v-ui > .v-widget,
+  .v-app .valo-content,
+  .v-app .v-scrollable,
+  .v-app .v-view {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .v-app .valo-menu,
+  .v-app .valo-menu-part,
+  .v-app .valo-menu-title,
+  .v-app .valo-menu-subtitle {
+    background-color: var(--lmu-nav-bg) !important;
+    background-image: none !important;
+    color: var(--lmu-nav-fg) !important;
+    border-color: var(--lmu-nav-border) !important;
+  }
+
+  .v-app .valo-menu {
+    border-right-color: var(--lmu-nav-border) !important;
+  }
+
+  .v-app .valo-menu-title {
+    border-bottom-color: var(--lmu-nav-border) !important;
+    text-shadow: none !important;
+  }
+
+  .v-app .valo-menu-item {
+    color: var(--lmu-nav-muted) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+    background: transparent !important;
+  }
+
+  .v-app .valo-menu-item:hover {
+    background-color: var(--lmu-nav-hover) !important;
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  .v-app .valo-menu-item.selected,
+  .v-app .valo-menu-item.selected .v-icon,
+  .v-app .valo-menu-item.selected span {
+    background-color: var(--lmu-nav-active-bg) !important;
+    color: var(--lmu-nav-active-fg) !important;
+  }
+
+  .v-app .valo-menu-divider {
+    border-color: var(--lmu-nav-border) !important;
+    color: var(--lmu-nav-muted) !important;
+  }
+
+  .v-app .v-panel {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  .v-app .v-panel-caption {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-bottom-color: var(--md-sys-color-outline-variant) !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+  }
+
+  .v-app .v-panel-content,
+  .v-app .v-panel-deco {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .v-app .v-label,
+  .v-app .v-label-h1,
+  .v-app .v-label-h2,
+  .v-app .v-label-h3,
+  .v-app .v-label-colored,
+  .v-app .v-captiontext {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .v-app .v-label font,
+  .v-app .v-label font span {
+    color: var(--lmu-link) !important;
+  }
+
+  .v-app .v-link a,
+  .v-app a {
+    color: var(--lmu-link) !important;
+  }
+
+  .v-app .v-table,
+  .v-app .v-table-body,
+  .v-app .v-table-row,
+  .v-app .v-grid,
+  .v-app .v-grid-tablewrapper,
+  .v-app .v-grid-row {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .v-app .v-table-row-odd,
+  .v-app .v-grid-row-stripe > td {
+    background-color: var(--md-sys-color-surface-container-low) !important;
+  }
+
+  .v-app .v-table-header-wrap,
+  .v-app .v-grid-header th {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface-variant) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .v-app .v-table-cell-content,
+  .v-app .v-grid-cell {
+    border-color: var(--md-sys-color-outline-variant) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .v-app .v-table-row.v-selected,
+  .v-app .v-grid-row-selected > td {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    box-shadow: inset 3px 0 0 var(--md-sys-color-primary);
+  }
+
+  .v-app .v-button,
+  .v-window .v-button {
+    background: transparent !important;
+    background-image: none !important;
+    color: var(--md-sys-color-secondary) !important;
+    border-color: var(--md-sys-color-secondary) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  .v-app .v-button:hover,
+  .v-window .v-button:hover {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  .v-app .v-button-primary,
+  .v-app .v-button-friendly,
+  .v-window .v-button-primary {
+    background: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-color: transparent !important;
+  }
+
+  .v-app .v-button-primary:hover,
+  .v-app .v-button-friendly:hover {
+    background: var(--md-sys-color-primary-hover) !important;
+  }
+
+  .v-app .v-button-danger {
+    background: var(--md-sys-color-error-container) !important;
+    color: var(--md-sys-color-on-error-container) !important;
+    border-color: var(--md-sys-color-error) !important;
+  }
+
+  .v-app .v-button-link {
+    background: transparent !important;
+    border-color: transparent !important;
+    color: var(--lmu-link) !important;
+  }
+
+  .v-app .v-textfield,
+  .v-app .v-textarea,
+  .v-app .v-filterselect-input,
+  .v-app .v-datefield-textfield,
+  .v-window .v-textfield,
+  .v-window .v-textarea {
+    background: var(--lmu-input-bg) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline) !important;
+    border-radius: var(--md-sys-shape-sm) !important;
+    box-shadow: none !important;
+  }
+
+  .v-app .v-tabsheet-tabitemcell .v-caption,
+  .v-app .v-tabsheet-tabitem {
+    color: var(--md-sys-color-on-surface-variant) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .v-app .v-tabsheet-tabitem-selected .v-caption,
+  .v-app .v-tabsheet-tabitem-selected .v-caption .v-icon {
+    color: var(--lmu-link) !important;
+    border-bottom-color: var(--md-sys-color-primary) !important;
+  }
+
+  .v-app .v-required-field-indicator {
+    color: var(--md-sys-color-error) !important;
+  }
+
+  .v-window,
+  .v-window-outerheader,
+  .v-window-header,
+  .v-window-contents,
+  .v-filterselect-suggestpopup,
+  .v-contextmenu,
+  .v-menubar-popup {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-md) !important;
+    box-shadow: var(--lmu-elev-2) !important;
+  }
+
+  .v-Notification {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline) !important;
+    border-radius: var(--md-sys-shape-md) !important;
+    box-shadow: var(--lmu-elev-2) !important;
+  }
+}
+
+@-moz-document domain("mondossierweb.univ-lemans.fr"), domain("mdw.univ-lemans.fr"), domain("ecandidat.univ-lemans.fr"), domain("pstage.univ-lemans.fr"), domain("ent-etudiant.univ-lemans.fr"), domain("rdv-med.univ-lemans.fr") {
+  html,
+  body {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  body > header,
+  body > [id*="header" i],
+  body > [class*="header" i],
+  body > [class*="bandeau" i],
+  body > [class*="entete" i],
+  #portalPageHeader,
+  .esup-header {
+    background: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-fg) !important;
+    border-bottom-color: var(--lmu-nav-border) !important;
+    box-shadow: none !important;
+  }
+
+  body > header *,
+  body > [id*="header" i] *,
+  body > [class*="header" i] *,
+  body > [class*="bandeau" i] *,
+  body > [class*="entete" i] *,
+  #portalPageHeader *,
+  .esup-header * {
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  body > nav,
+  body > [class*="barre" i],
+  body > [class*="menu" i]:not(.valo-menu) {
+    background: var(--md-sys-color-surface-container-low) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-bottom-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  vaadin-app-layout header,
+  vaadin-app-layout header :is(h1, h2, h3, a, span, button) {
+    background-color: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-fg) !important;
+  }
+}

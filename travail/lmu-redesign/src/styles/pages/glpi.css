@@ -1,0 +1,119 @@
+/* Isolation stricte : csu.univ-lemans.fr/* et demande.univ-lemans.fr/* (GLPI thème lmu11) */
+
+:root {
+  --tblr-body-bg: var(--bg-app);
+  --tblr-body-color: var(--text-primary);
+  --tblr-bg-surface: var(--bg-surface);
+  --tblr-border-color: var(--border-subtle);
+  --tblr-primary: var(--accent-primary);
+  --tblr-font-sans-serif: var(--font-sans);
+}
+
+html body,
+html body.horizontal-layout {
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}
+
+/* Préserve un fond sombre sur le bandeau GLPI pour logo_LEMANS_UNIVERSITE_Blanc_2025.svg */
+header.navbar.topbar[role="banner"] {
+  background: var(--bg-header) !important;
+  color: var(--bg-header-text);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: var(--shadow-sm);
+}
+
+header.navbar.topbar a,
+header.navbar.topbar button {
+  min-height: var(--control-height-compact);
+  color: var(--bg-header-text);
+  border-radius: var(--radius-sm);
+}
+
+header.navbar.topbar a:hover,
+header.navbar.topbar button:hover {
+  background-color: var(--bg-header-hover);
+}
+
+main#page[role="main"],
+main#page.legacy[role="main"] {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4);
+}
+
+main#page .card,
+main#page .box,
+main#page .tab_cadre_fixe {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+main#page .tab_cadre_fixe {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+}
+
+main#page .tab_cadre_fixe th,
+main#page .tab_cadre_fixe td {
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: left;
+}
+
+main#page .tab_cadre_fixe th {
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+main#page #fuzzysearch-sc,
+main#page input.form-control,
+main#page select.form-select {
+  min-height: var(--control-height);
+  background: var(--bg-input);
+  color: var(--text-primary);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-sm);
+}
+
+main#page .btn-primary,
+main#page button[type="submit"] {
+  min-height: var(--control-height);
+  background: var(--accent-primary);
+  border-color: transparent;
+  color: var(--text-on-accent);
+  font-weight: 600;
+}
+
+main#page .btn-primary:hover,
+main#page button[type="submit"]:hover {
+  background: var(--accent-primary-hover);
+  color: var(--text-on-accent);
+}
+
+main#page .alert[role="alert"] {
+  border-radius: var(--radius-sm);
+  padding: var(--space-3) var(--space-4);
+}
+
+main#page .alert.alert-danger {
+  background: var(--status-danger-bg);
+  color: var(--status-danger);
+  border: 1px solid var(--status-danger-border);
+}
+
+@media (max-width: 768px) {
+  main#page[role="main"],
+  main#page.legacy[role="main"] {
+    padding: var(--space-4) var(--space-3);
+  }
+}

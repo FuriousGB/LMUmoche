@@ -1,0 +1,368 @@
+/* ==========================================================================
+   LMU Redesign V6 — Webmail Roundcube (webmail.univ-lemans.fr)
+   Paint-only : rail gauche marine LMU, bouton Rediger orange, lecture papier blanc
+   ========================================================================== */
+
+@-moz-document domain("webmail.univ-lemans.fr") {
+  html,
+  html.dark-mode,
+  body:not(.iframe):not(#tinymce):not(.mce-content-body) {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  #layout-menu,
+  html.dark-mode #layout-menu,
+  #taskmenu,
+  #topline,
+  #topnav {
+    background-color: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-fg) !important;
+    border-color: var(--lmu-nav-border) !important;
+  }
+
+  #layout-menu {
+    border-right-color: var(--lmu-nav-border) !important;
+  }
+
+  #layout-menu .popover-header,
+  html.dark-mode #layout-menu .popover-header {
+    background: transparent !important;
+    border-bottom-color: var(--lmu-nav-border) !important;
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  #taskmenu a,
+  #taskbar a,
+  #layout-menu a,
+  html.dark-mode #taskmenu a {
+    color: var(--lmu-nav-muted) !important;
+    background: transparent !important;
+    border-color: transparent !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+    text-decoration: none !important;
+  }
+
+  #layout-menu #taskmenu a.compose,
+  #taskmenu a.compose,
+  #taskmenu a.button.compose,
+  .floating-action-buttons a.button.compose {
+    background-color: var(--lmu-nav-active-bg) !important;
+    color: var(--lmu-nav-active-fg) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  #layout-menu #taskmenu a.compose:hover,
+  #taskmenu a.compose:hover,
+  .floating-action-buttons a.button.compose:hover {
+    background-color: var(--md-sys-color-primary-hover) !important;
+    color: var(--md-sys-color-on-primary) !important;
+  }
+
+  #layout-menu #taskmenu a.compose::before,
+  #taskmenu a.compose::before,
+  .floating-action-buttons a.button.compose::before {
+    color: inherit !important;
+  }
+
+  #taskmenu a:hover,
+  #taskbar a:hover,
+  #layout-menu a:hover,
+  #taskmenu a.selected,
+  html.dark-mode #taskmenu a.selected,
+  #taskbar a.button-selected,
+  #layout-menu a[aria-current="page"] {
+    background-color: var(--lmu-nav-hover) !important;
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  #taskmenu .special-buttons,
+  html.dark-mode #layout-menu .special-buttons {
+    background: var(--lmu-nav-bg) !important;
+    border-top-color: var(--lmu-nav-border) !important;
+  }
+
+  #layout-menu .special-buttons a:not(:focus),
+  html.dark-mode #layout-menu .special-buttons a:not(:focus) {
+    background: transparent !important;
+    color: var(--lmu-nav-muted) !important;
+  }
+
+  #taskmenu a.logout,
+  #taskmenu a.logout:hover {
+    color: var(--md-sys-color-error-container) !important;
+  }
+
+  #layout > div > .header,
+  html.dark-mode #layout > div > .header {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-bottom-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  #layout > div > .footer,
+  html.dark-mode #layout > div > .footer,
+  .menu.pagenav,
+  .menu.pagenav.pagenav-list,
+  .menu.pagenav.pagenav-list + .navlist {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface-variant) !important;
+    border-top-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  #layout > div > .header a.button,
+  #layout > div > .footer a.button,
+  html.dark-mode #layout > div > .header a.button,
+  html.dark-mode #layout > div > .footer a.button,
+  .menu.pagenav a {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  [role="toolbar"],
+  .toolbar,
+  .menu.toolbar,
+  #mailtoolbar,
+  #messagetoolbar {
+    background: transparent !important;
+  }
+
+  .menu.toolbar a,
+  html.dark-mode .menu.toolbar a,
+  [role="toolbar"] a,
+  [role="toolbar"] button,
+  .toolbar a.button {
+    border-radius: var(--md-sys-shape-sm) !important;
+    color: var(--md-sys-color-on-surface-variant) !important;
+    background: transparent !important;
+    text-decoration: none !important;
+  }
+
+  .menu.toolbar a:hover:not(.disabled),
+  [role="toolbar"] a:hover:not(.disabled),
+  [role="toolbar"] button:hover:not(:disabled),
+  .toolbar a.button:hover:not(.disabled) {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  .searchbar,
+  html.dark-mode .searchbar {
+    border-radius: var(--md-sys-shape-pill) !important;
+    background-color: var(--md-sys-color-surface-container-low) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .searchbar form,
+  html.dark-mode .searchbar form {
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  .searchbar input,
+  .searchbar form::before,
+  .searchbar a {
+    color: var(--md-sys-color-on-surface) !important;
+    background: transparent !important;
+    border-color: transparent !important;
+  }
+
+  .searchbar input::placeholder {
+    color: var(--md-sys-color-on-surface-variant) !important;
+  }
+
+  #layout-sidebar,
+  #mailboxcontainer,
+  .uibox,
+  .boxcontent {
+    background-color: var(--md-sys-color-surface-container-low) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  #layout-list,
+  #messagelistcontainer,
+  #mailview-left {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  #layout-content,
+  #mailview-right {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  #mailboxlist li > a,
+  .folderlist li > a,
+  ul.listing li > a {
+    border-radius: var(--md-sys-shape-pill) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  #mailboxlist li > a::before,
+  .folderlist li > a::before {
+    color: var(--md-sys-color-on-surface-variant) !important;
+  }
+
+  .folderlist li.mailbox .unreadcount,
+  html.dark-mode .folderlist li.mailbox .unreadcount {
+    border-radius: var(--md-sys-shape-pill) !important;
+    background-color: var(--md-sys-color-tertiary-container) !important;
+    color: var(--md-sys-color-on-tertiary-container) !important;
+  }
+
+  #mailboxlist li > a:hover,
+  ul.listing li > a:hover {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  #mailboxlist li.selected > a,
+  .folderlist li.selected > a,
+  ul.listing li.selected > a,
+  ul.listing li[aria-selected="true"] > a {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    box-shadow: inset 3px 0 0 var(--md-sys-color-primary);
+  }
+
+  #mailboxlist li.selected > a::before,
+  .folderlist li.selected > a::before {
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  .folderlist li.mailbox.selected > a > .unreadcount,
+  .folderlist li.mailbox.recent > a > .unreadcount {
+    background-color: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+  }
+
+  table.records-table,
+  table.messagelist,
+  table.headers-table,
+  table.propform {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  table.records-table thead th,
+  table.messagelist thead th {
+    background: var(--md-sys-color-surface-container) !important;
+    color: var(--md-sys-color-on-surface-variant) !important;
+    border-bottom-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  table.records-table tbody tr,
+  table.messagelist tbody tr {
+    background-color: var(--lmu-surface) !important;
+    border-bottom-color: var(--md-sys-color-outline-variant) !important;
+    outline: none !important;
+  }
+
+  table.records-table tbody tr:hover,
+  table.messagelist tbody tr:hover {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+  }
+
+  table.records-table tbody tr.selected,
+  table.records-table tbody tr[aria-selected="true"],
+  table.messagelist tbody tr.selected,
+  table.messagelist tbody tr[aria-selected="true"],
+  table.messagelist tbody tr:focus,
+  table.messagelist tbody tr:focus-within {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    outline: none !important;
+    box-shadow: inset 3px 0 0 var(--md-sys-color-primary) !important;
+  }
+
+  table.records-table tbody tr.selected td,
+  table.messagelist tbody tr.selected td,
+  table.messagelist tbody tr.selected a {
+    background-color: transparent !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    outline: none !important;
+  }
+
+  table.records-table tbody td,
+  table.messagelist tbody td {
+    border-color: var(--md-sys-color-outline-variant) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  table.messagelist td.subject span.fromto,
+  table.messagelist td.subject span.date {
+    color: var(--md-sys-color-on-surface-variant) !important;
+  }
+
+  table.messagelist tr.unread td.subject span.subject a,
+  table.messagelist tr.unread td.subject a {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  table.messagelist tr:not(.flagged):not(.deleted) td.subject span.msgicon.status.unread::before {
+    color: var(--md-sys-color-primary) !important;
+  }
+
+  #message-header,
+  .message-header,
+  #messageheader,
+  #compose-content .compose-headers {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-bottom-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .popover,
+  .ui-dialog,
+  .ui-dialog .ui-dialog-content,
+  .ui-dialog .ui-dialog-buttonpane {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-2) !important;
+  }
+
+  .popover .menu li a {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .popover .menu li a:hover {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  html body:empty {
+    background-color: var(--md-sys-color-background) !important;
+  }
+
+  @media (prefers-color-scheme: light) {
+    html body:empty::before {
+      background: rgba(246, 247, 251, 0.85) !important;
+    }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    html:not(.dark-mode) body:empty::before,
+    html.dark-mode body:empty::before {
+      background: rgba(11, 14, 31, 0.82) !important;
+    }
+  }
+
+  html.iframe,
+  body.iframe,
+  #messagebody,
+  .message-part,
+  .message-htmlpart,
+  body#tinymce,
+  body.mce-content-body {
+    background-color: #ffffff !important;
+    color: #191c1a !important;
+  }
+}

@@ -1,0 +1,8 @@
+Third-Party Open Source Attributions
+====================================
+
+1. @radix-ui/colors v3.0.0 (MIT)
+   https://github.com/radix-ui/colors
+
+2. open-props v1.7.23 (MIT)
+   https://github.com/argyleink/open-props

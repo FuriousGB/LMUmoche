@@ -1,0 +1,677 @@
+/* ==========================================================================
+   LMU Redesign V6 — Portails etendus (*.univ-lemans.fr)
+   Activation, Umotion, Visio, Inscriptions, RDV, Listes, Wiki, GitLab,
+   ePortfolio, GURU/GLPI, PStage, Signature, Reinscriptions, Perso, Matomo
+   ========================================================================== */
+
+/* --- 1. Activation & MonCompte --- */
+@-moz-document domain("activation.univ-lemans.fr"), domain("moncompte.univ-lemans.fr") {
+  .activation-header {
+    background: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-fg) !important;
+    border-bottom-color: var(--lmu-nav-border) !important;
+  }
+
+  .box,
+  .box-content-activation-home,
+  .bloc-encadre,
+  main .card {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  main :is(h1, h2, h3, h4, p, li, label, span) {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  main a:not(.btn) {
+    color: var(--lmu-link) !important;
+  }
+
+  a.btn.btn-lmu,
+  button.btn.btn-lmu,
+  input[type="submit"].btn-lmu {
+    background: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-color: transparent !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  a.btn.btn-lmu:hover,
+  button.btn.btn-lmu:hover,
+  input[type="submit"].btn-lmu:hover {
+    background: var(--md-sys-color-primary-hover) !important;
+  }
+
+  footer#footer.cas-footer {
+    background: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-muted) !important;
+    border-top-color: var(--lmu-nav-border) !important;
+  }
+}
+
+/* --- 2. UMotion --- */
+@-moz-document domain("umotion.univ-lemans.fr") {
+  :root {
+    --pod-background: var(--md-sys-color-background);
+    --pod-background-neutre1-bloc: var(--lmu-surface);
+    --pod-background-neutre2-bloc: var(--md-sys-color-surface-container);
+    --pod-primary: var(--md-sys-color-primary);
+    --pod-primary-darken: var(--md-sys-color-primary-hover);
+    --pod-link-color: var(--lmu-link);
+  }
+
+  header.sticky-top,
+  nav.pod-navbar,
+  footer.pod-footer-container {
+    background: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-fg) !important;
+    border-color: var(--lmu-nav-border) !important;
+  }
+
+  header.sticky-top a,
+  nav.pod-navbar a,
+  footer.pod-footer-container a,
+  nav.pod-navbar .nav-link,
+  nav.pod-navbar .navbar-brand {
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  main .card,
+  .pod-card,
+  .card.box-shadow {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  #pod-mainContent :is(h1, h2, h3, h4, p, li, span),
+  main .card-title,
+  main .card-text {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  #pod-mainContent a:not(.btn),
+  .video-title a,
+  #card-tags .tag-cloud a.btn-link,
+  .tag-cloud a {
+    color: var(--lmu-link) !important;
+  }
+
+  #pod-mainContent a.btn-primary,
+  main .btn-primary {
+    background-color: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+}
+
+/* --- 3. Visioconference --- */
+@-moz-document domain("portail-visio.univ-lemans.fr"), domain("visio.univ-lemans.fr") {
+  body {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  header,
+  footer {
+    background: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-fg) !important;
+    border-color: var(--lmu-nav-border) !important;
+  }
+
+  header a,
+  footer a {
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  main .card,
+  main section,
+  main .box,
+  main [class*="card" i],
+  main [class*="bloc" i] {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  main a.btn,
+  main button,
+  main input[type="submit"] {
+    background: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  main .card a:not(.btn),
+  .card-links a.ensavoirplus {
+    color: var(--lmu-link) !important;
+  }
+}
+
+/* --- 4. Inscriptions & IPWeb --- */
+@-moz-document domain("inscription.univ-lemans.fr"), domain("inscriptions.univ-lemans.fr"), domain("ipweb.univ-lemans.fr") {
+  html,
+  body {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  body > form,
+  body > table,
+  .cadre,
+  .panel,
+  .box {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-md) !important;
+  }
+
+  input[type="submit"],
+  input[type="button"],
+  button {
+    background: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-color: transparent !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+}
+
+/* --- 5. RDV, Listes, Ateliers sante, Annuaire, Sondages, Evento --- */
+@-moz-document domain("rdv.univ-lemans.fr"), domain("rdv-med.univ-lemans.fr"), domain("rdv-sante.univ-lemans.fr"), domain("listes.univ-lemans.fr"), domain("mes-ateliers-sante.univ-lemans.fr"), domain("annuaire.univ-lemans.fr"), domain("sondages.univ-lemans.fr"), domain("evento.univ-lemans.fr") {
+  html,
+  body {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  header,
+  .navbar,
+  #header,
+  .top-bar {
+    background: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-fg) !important;
+    border-bottom-color: var(--lmu-nav-border) !important;
+  }
+
+  header a,
+  .navbar a {
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  main,
+  .container,
+  .panel,
+  .card,
+  .x-panel-body {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .btn-primary,
+  button[type="submit"],
+  input[type="submit"] {
+    background: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-color: transparent !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    body [style*="color: rgb(0, 0, 0)"],
+    body [style*="color: #000"],
+    body [style*="color:#000"],
+    body [style*="color: black"] {
+      color: var(--md-sys-color-on-surface) !important;
+    }
+
+    body [style*="color: rgb(163, 28, 20)"],
+    body [style*="color: rgb(180, 0, 0)"],
+    body [style*="color: #a"],
+    body [style*="color: red"] {
+      color: var(--md-sys-color-error) !important;
+    }
+  }
+}
+
+/* --- 6. UMWiki / BookStack --- */
+@-moz-document domain("wiki.univ-lemans.fr"), domain("doc.univ-lemans.fr"), domain("docs.univ-lemans.fr") {
+  :root {
+    --color-primary: var(--md-sys-color-primary);
+    --color-primary-light: var(--md-sys-color-primary-container);
+    --color-link: var(--lmu-link);
+  }
+
+  html,
+  body {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  header#header,
+  .header-links a {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  header#header a {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .tri-layout-left,
+  .tri-layout-right {
+    background-color: var(--md-sys-color-surface-container-low) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .card,
+  .content-wrap,
+  .page-content,
+  .entity-list-item,
+  #login-form {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  h1, h2, h3, h4, h5, p, .text-muted {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .entity-list-item:hover {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    border-color: var(--md-sys-color-primary) !important;
+  }
+
+  .callout.info {
+    background-color: var(--md-sys-color-tertiary-container) !important;
+    color: var(--md-sys-color-on-tertiary-container) !important;
+    border-radius: var(--md-sys-shape-md) !important;
+  }
+
+  .callout.warning {
+    background-color: var(--md-sys-color-warning-container) !important;
+    color: var(--md-sys-color-on-warning-container) !important;
+    border-radius: var(--md-sys-shape-md) !important;
+  }
+
+  .button,
+  a.button,
+  button.button,
+  #saml-login {
+    background-color: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  .button.outline {
+    background-color: transparent !important;
+    color: var(--md-sys-color-secondary) !important;
+    border-color: var(--md-sys-color-secondary) !important;
+  }
+}
+
+/* --- 7. Forges GitLab --- */
+@-moz-document domain("e-gitlab.univ-lemans.fr"), domain("gitlab.univ-lemans.fr"), domain("git.univ-lemans.fr"), domain("git-lium.univ-lemans.fr"), domain("forge.univ-lemans.fr") {
+  :root {
+    --gl-background-color-default: var(--md-sys-color-background);
+    --gl-background-color-subtle: var(--md-sys-color-surface-container-low);
+    --gl-background-color-strong: var(--md-sys-color-surface-container-high);
+    --gl-text-color-default: var(--md-sys-color-on-surface);
+    --gl-text-color-subtle: var(--md-sys-color-on-surface-variant);
+    --gl-border-color-default: var(--md-sys-color-outline-variant);
+  }
+
+  html,
+  body,
+  .layout-page,
+  .devise-layout-page,
+  .content-wrapper {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .super-sidebar,
+  .navbar-gitlab,
+  .top-bar-fixed {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .gl-card,
+  .login-box,
+  .omniauth-container,
+  .file-holder,
+  .tree-holder,
+  .issuable-list > li {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+  }
+
+  .tree-table th {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .tree-table tr:hover td {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+  }
+
+  .gl-button.btn-confirm,
+  .btn-confirm,
+  input[type="submit"].gl-button,
+  button[data-testid="saml-login-button"],
+  .js-oauth-login .btn-default,
+  .omniauth-container .btn-default {
+    background-color: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-color: transparent !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .js-oauth-login img,
+    .omniauth-container img,
+    .devise-layout-page .login-body img,
+    .login-page .brand-holder img,
+    img[src*="/appearance/"],
+    img[alt*="Gitlab" i] {
+      filter: brightness(0) invert(1);
+    }
+  }
+
+  .gl-badge,
+  .badge-pill {
+    background-color: var(--md-sys-color-tertiary-container) !important;
+    color: var(--md-sys-color-on-tertiary-container) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+}
+
+/* --- 8. ePortfolio / Mahara --- */
+@-moz-document domain("eportfolio.univ-lemans.fr"), domain("mahara.univ-lemans.fr"), domain("portfolio.univ-lemans.fr") {
+  html,
+  body,
+  #main-wrapper,
+  .main-content,
+  .container-fluid,
+  #home-info-container,
+  .home-info-boxes {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  header.header,
+  .navbar,
+  footer.footer {
+    background-color: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-fg) !important;
+    border-color: var(--lmu-nav-border) !important;
+  }
+
+  .sidebar {
+    background-color: var(--md-sys-color-surface-container-low) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  header.header a,
+  .navbar a,
+  footer.footer,
+  footer.footer * {
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  footer.footer img[src*="logo" i],
+  footer.footer img[src*="lemans" i] {
+    filter: brightness(0) invert(1);
+  }
+
+  header.header select {
+    background-color: var(--md-sys-color-surface-container-low) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline) !important;
+  }
+
+  .card,
+  .blockinstance,
+  .card-secondary,
+  .loggedouthome .card {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  .loggedouthome .page-header,
+  .loggedouthome .lead,
+  .jumbotron,
+  #home-info-container .lead {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+  }
+
+  .loggedouthome .lead h1,
+  .loggedouthome .lead p,
+  .loggedouthome .page-header h1 {
+    color: var(--md-sys-color-on-secondary-container) !important;
+    background: transparent !important;
+  }
+
+  .home-info-box,
+  .home-info-box .widget-heading,
+  .home-info-box .widget-content {
+    background-color: var(--lmu-surface) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-radius: var(--md-sys-shape-xl) !important;
+    box-shadow: none !important;
+  }
+
+  .home-info-box {
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .home-info-box .widget-heading,
+  .home-info-box .widget-content {
+    background: transparent !important;
+  }
+
+  .home-info-box h2,
+  .home-info-box .title,
+  .home-info-box p {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .home-info-box .circle-bg {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    box-shadow: none !important;
+  }
+
+  #home-info-share .circle-bg {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  #home-info-engage .circle-bg {
+    background-color: var(--md-sys-color-tertiary-container) !important;
+    color: var(--md-sys-color-on-tertiary-container) !important;
+  }
+
+  .home-info-box .circle-bg h2,
+  .home-info-box .circle-bg p,
+  .home-info-box .circle-bg .icon {
+    color: inherit !important;
+  }
+
+  .btn-primary,
+  input[type="submit"].btn-primary {
+    background-color: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  .btn-secondary {
+    background-color: transparent !important;
+    color: var(--md-sys-color-secondary) !important;
+    border-color: var(--md-sys-color-secondary) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+}
+
+/* --- 9. GURU / Support / Helpdesk GLPI --- */
+@-moz-document domain("guru.univ-lemans.fr"), domain("demande.univ-lemans.fr"), domain("csu.univ-lemans.fr"), domain("helpdesk.univ-lemans.fr"), domain("support.univ-lemans.fr") {
+  :root {
+    --tblr-body-bg: var(--md-sys-color-background);
+    --tblr-body-color: var(--md-sys-color-on-surface);
+    --tblr-bg-surface: var(--lmu-surface);
+    --tblr-border-color: var(--md-sys-color-outline-variant);
+    --tblr-primary: var(--md-sys-color-primary);
+  }
+
+  html,
+  body,
+  .page,
+  .page-wrapper {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  header.navbar,
+  aside.navbar,
+  aside.navbar-vertical {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    box-shadow: none !important;
+  }
+
+  main#page .card,
+  .page-wrapper .card,
+  .login-page .card,
+  main#page .box,
+  main#page .tab_cadre_fixe,
+  main#page .tab_cadrehov {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  main#page .tab_cadre_fixe th,
+  main#page .tab_cadrehov th,
+  .table thead th {
+    background: var(--md-sys-color-surface-container-high) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .btn-primary,
+  button[type="submit"],
+  input[type="submit"].submit {
+    background: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-color: transparent !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  .badge {
+    background-color: var(--md-sys-color-tertiary-container) !important;
+    color: var(--md-sys-color-on-tertiary-container) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+}
+
+/* --- 10. PStage, Esup-Signature, Reinscriptions --- */
+@-moz-document domain("pstage.univ-lemans.fr"), domain("stage.univ-lemans.fr"), domain("stages.univ-lemans.fr"), domain("signature.univ-lemans.fr"), domain("esup-signature.univ-lemans.fr"), domain("reinscription.univ-lemans.fr"), domain("reins.univ-lemans.fr"), domain("iaweb.univ-lemans.fr"), domain("primo.univ-lemans.fr") {
+  html,
+  body {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  header,
+  .navbar,
+  footer {
+    background-color: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-fg) !important;
+    border-color: var(--lmu-nav-border) !important;
+  }
+
+  .bloc,
+  .ente_bloc,
+  .ente_bloc2,
+  .card,
+  .mat-mdc-card,
+  #cas #content,
+  .box {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  .um_mess_important,
+  .alert-info,
+  .alert-warning {
+    background-color: var(--md-sys-color-warning-container) !important;
+    color: var(--md-sys-color-on-warning-container) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-md) !important;
+  }
+
+  .btn-primary,
+  .mat-mdc-raised-button,
+  input[type="submit"],
+  button[type="submit"] {
+    background-color: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+}
+
+/* --- 11. Pages perso & Matomo --- */
+@-moz-document domain("perso.univ-lemans.fr"), domain("pages-perso.univ-lemans.fr"), domain("statistiques-web.univ-lemans.fr") {
+  :where(html, body) {
+    background-color: var(--md-sys-color-background);
+    color: var(--md-sys-color-on-surface);
+  }
+
+  body > table,
+  .card,
+  .loginSection {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+  }
+
+  .btn,
+  button,
+  input[type="submit"] {
+    background-color: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+}

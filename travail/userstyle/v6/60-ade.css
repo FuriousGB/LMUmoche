@@ -1,0 +1,506 @@
+/* ==========================================================================
+   LMU Redesign V6 — Emploi du temps ADE Planning (GXT 2)
+   Couleurs strictes sur .x-panel* (zero layout, zero bord/ombre sur GXT panels)
+   ========================================================================== */
+
+@-moz-document domain("planning.univ-lemans.fr"), domain("edt.univ-lemans.fr"), domain("ade.univ-lemans.fr") {
+  html,
+  body,
+  .x-border-layout-ct,
+  .x-adePanel,
+  .x-panel-mc,
+  .x-panel-ml,
+  .x-window-mc,
+  .x-layout-popup,
+  .x-adeToolbarHeader {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .planningPanelBackground,
+  .x-tab-panel-header,
+  .x-tab-panel-footer {
+    background-color: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .x-splitbar-h,
+  .x-splitbar-v {
+    background-color: var(--md-sys-color-background) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .x-splitbar-h:hover,
+  .x-splitbar-v:hover {
+    background-color: var(--md-sys-color-secondary-container) !important;
+  }
+
+  /* Bandeaux ADE en bleu marine LMU */
+  .x-panel-header,
+  .x-panel-tl .x-panel-header,
+  .x-adePanelHeader,
+  .x-adePanelHeaderTimezone,
+  .x-adePanelSimpleHeader,
+  .x-calendarDialogHeader,
+  .x-adeDialogHeader,
+  .x-window-header,
+  .x-ade-PacGridEvents .x-grid3-header,
+  .resourcesPanelHeader {
+    background-color: var(--lmu-nav-bg) !important;
+    color: var(--lmu-nav-fg) !important;
+    border-color: var(--lmu-nav-border) !important;
+  }
+
+  .x-panel-header-text,
+  .x-window-header-text,
+  .x-adePacHeader,
+  .x-adeTextToolHeader,
+  .resourcesPanelHeaderTitle {
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  /* Corps GXT (.x-panel* : couleurs uniquement) */
+  .x-panel-body,
+  .x-panel-bwrap,
+  .x-panel-body-noheader,
+  .x-panel-mc .x-panel-body,
+  .x-grid-panel .x-panel-mc .x-panel-body,
+  .x-ade-panelOptions,
+  .x-tab-panel-body {
+    background-color: var(--md-sys-color-surface-container-low) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .x-ade-backgroundMainHeader,
+  .x-ade-tabBackground,
+  .x-ade-fieldSetBorder,
+  .x-adeBodyPanel,
+  .x-adeMenubar,
+  .x-adeLinkPanelBackground,
+  .resourcesPanel,
+  .infoPanel,
+  .errorPanel,
+  .conflictPanel,
+  .my-treetbl,
+  .my-treetbl-data,
+  .x-grid3,
+  .planningPanelBorder {
+    background-color: var(--md-sys-color-surface-container-low) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .x-toolbar,
+  .x-ade-date-toolbar,
+  .x-panel-tbar .x-toolbar,
+  .x-panel-bbar .x-toolbar,
+  .x-tab-panel-bbar .x-toolbar,
+  .x-tab-panel-tbar .x-toolbar {
+    background-color: var(--md-sys-color-surface-container) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .x-ade-timezone-text,
+  .x-ade-SimplifyBox,
+  .x-ade-SimplifyBox .x-fieldset-header-text,
+  .x-form-cb-label,
+  .x-form-item-label {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  /* Mini-calendrier */
+  .x-date-picker,
+  .x-ade-date .x-date-picker {
+    background-color: var(--lmu-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-md) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .x-date-header,
+  .x-date-middle,
+  .x-date-left,
+  .x-date-right,
+  .x-ade-date .x-date-middle,
+  .x-ade-date .x-date-left,
+  .x-ade-date .x-date-right {
+    background-color: var(--md-sys-color-surface-container) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .x-date-middle .x-btn .x-btn-text,
+  .x-ade-date .x-date-middle .x-btn .x-btn-text {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .x-date-days td,
+  .x-date-inner th,
+  .x-ade-date .x-date-inner th {
+    background-color: var(--md-sys-color-surface-container) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface-variant) !important;
+    border-bottom-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .x-date-inner td,
+  .x-ade-date .x-date-inner td {
+    background-color: transparent !important;
+    border-color: transparent !important;
+  }
+
+  .x-date-inner a,
+  .x-ade-date .x-date-inner a {
+    color: var(--md-sys-color-on-surface) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  .x-date-inner .x-date-prevday a,
+  .x-date-inner .x-date-nextday a,
+  .x-ade-date .x-date-inner .x-date-prevday a,
+  .x-ade-date .x-date-inner .x-date-nextday a {
+    color: var(--md-sys-color-on-surface-variant) !important;
+    opacity: 0.55;
+  }
+
+  .x-date-inner .x-date-active-hover,
+  .x-date-inner a:hover,
+  .x-ade-date .x-date-inner .x-date-active-hover {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  .x-date-inner .x-date-selected a,
+  .x-ade-date .x-date-inner .x-date-selected a {
+    background-color: var(--md-sys-color-primary) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-color: transparent !important;
+  }
+
+  .x-date-inner .x-date-today a,
+  .x-ade-date .x-date-inner .x-date-today a {
+    background-color: var(--md-sys-color-tertiary-container) !important;
+    border-color: var(--md-sys-color-tertiary) !important;
+    color: var(--md-sys-color-on-tertiary-container) !important;
+  }
+
+  .x-date-bottom,
+  .x-ade-date .x-date-bottom {
+    background-color: var(--md-sys-color-surface-container) !important;
+    background-image: none !important;
+    border-top-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .x-date-bottom .x-btn button,
+  .x-ade-date .x-date-bottom button {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  /* Arbre des ressources */
+  .x-tree3,
+  .x-tree3-root-ct,
+  .x-tree3-node,
+  .x-tree3-node-ct,
+  .x-tree3-el {
+    background-color: var(--md-sys-color-surface-container-low) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-radius: var(--md-sys-shape-sm) !important;
+  }
+
+  .x-tree3-node-el {
+    border-radius: var(--md-sys-shape-pill) !important;
+    background-color: transparent !important;
+  }
+
+  .x-tree3-node-text,
+  .x-tree3-node-text span {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .x-tree3-node-over {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+    background-image: none !important;
+  }
+
+  .x-tree3-node-selected,
+  .x-grid3-row-selected,
+  .x-view-item-sel,
+  .x-grid-group-hd .x-grid-group-selected,
+  .my-list-flat .my-list-item-sel {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    background-image: none !important;
+    border-color: transparent !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    box-shadow: inset 3px 0 0 var(--md-sys-color-primary);
+  }
+
+  .x-tree3-node-selected .x-tree3-node-text,
+  .x-tree3-node-selected .x-tree3-node-text span {
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  /* Grille de planning */
+  .planningPanel .x-panel-body {
+    background-color: var(--lmu-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .planning,
+  .grilleSlots,
+  .grilleSlots td,
+  .SlotGrid,
+  .SlotGrid tr,
+  .SlotGrid td,
+  .gridWhite,
+  .gridWhiteNoBorder,
+  .gridWhiteBorderOnlyLeft,
+  .gridWhiteLeftBlack,
+  .gridWhiteRightBlack,
+  .gridWhiteRightLeftBlack,
+  .gridTransparent,
+  .gridTransparentBottomBlack,
+  .gridTransparentTopBlack,
+  .gridTransparentTopBottomBlack,
+  .gridTransparentTopBotttomBlack {
+    background-color: var(--lmu-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .DisplayLegend td,
+  .DisplayLegendNoTop td,
+  .DisplayLegendNoLeft td,
+  .EmptyLegend,
+  .tableLegend td,
+  .gridLabels,
+  .legendSlotV,
+  .labelLegend {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+    background-image: none !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .LegendText,
+  .LegendText-vertical,
+  .labelLegend {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .event,
+  .eventRequest,
+  .eventRelaxed,
+  .eventRequestBooking {
+    border-radius: var(--md-sys-shape-sm) !important;
+    border-color: rgba(4, 8, 35, 0.22) !important;
+    box-shadow: var(--lmu-elev-1) !important;
+  }
+
+  .eventText,
+  .eventText b,
+  .event td {
+    color: #040823 !important;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .planning .event,
+    .planningPanel .event,
+    .grilleSlots .event,
+    .x-adePanel .event,
+    .planning .eventRequest,
+    .grilleSlots .eventRequest,
+    .x-adePanel .eventRequest,
+    .planning .eventRelaxed,
+    .grilleSlots .eventRelaxed,
+    .x-adePanel .eventRelaxed,
+    .planning .eventRequestBooking,
+    .grilleSlots .eventRequestBooking,
+    .x-adePanel .eventRequestBooking {
+      filter: brightness(0.90) saturate(0.84);
+      border-color: rgba(255, 255, 255, 0.22) !important;
+    }
+  }
+
+  .legendRightBlack,
+  .legendLeftBlack,
+  .legendRightLeftBlack,
+  .legendTopBlack,
+  .legendBottomBlack,
+  .legendTopBottomBlack,
+  .VisuFontPanel,
+  .tablePacFilterStudent {
+    background-color: var(--md-sys-color-surface-container) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-sm) !important;
+  }
+
+  .legendRightBlack:hover,
+  .legendLeftBlack:hover,
+  .legendRightLeftBlack:hover,
+  .legendTopBlack:hover,
+  .legendBottomBlack:hover,
+  .legendTopBottomBlack:hover,
+  .VisuFontPanel:hover {
+    background-color: var(--md-sys-color-secondary-container) !important;
+  }
+
+  .legendHighlighted,
+  .slotHighlighted,
+  .x-ade-PacGridEvents .x-grid3-row-selected {
+    background-color: var(--md-sys-color-primary) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border-color: transparent !important;
+  }
+
+  .legendHighlighted *,
+  .slotHighlighted * {
+    color: var(--md-sys-color-on-primary) !important;
+  }
+
+  .legendHighlighted:hover,
+  .slotHighlighted:hover {
+    background-color: var(--md-sys-color-primary-hover) !important;
+  }
+
+  .x-btn-tl,
+  .x-btn-tc,
+  .x-btn-tr,
+  .x-btn-ml,
+  .x-btn-mc,
+  .x-btn-mr,
+  .x-btn-bl,
+  .x-btn-bc,
+  .x-btn-br {
+    background-image: none !important;
+  }
+
+  .x-btn-mc {
+    background-color: var(--md-sys-color-surface-container) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  .x-btn-over .x-btn-mc {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    border-color: var(--md-sys-color-primary) !important;
+  }
+
+  .x-btn-click .x-btn-mc,
+  .x-btn-menu-active .x-btn-mc,
+  .x-btn-pressed .x-btn-mc {
+    background-color: var(--md-sys-color-primary-container) !important;
+    border-color: var(--md-sys-color-primary) !important;
+  }
+
+  .x-btn .x-btn-text,
+  .x-ade-PacToolBarButton .x-btn-text,
+  .x-ade-PacTextColorOver .x-btn-text {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .x-form-text,
+  input.x-form-field,
+  textarea.x-form-field,
+  select {
+    background-color: var(--lmu-input-bg) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline) !important;
+    border-radius: var(--md-sys-shape-sm) !important;
+  }
+
+  .x-combo-list,
+  .x-combo-list-inner,
+  .x-menu,
+  .x-window,
+  .x-window-body,
+  .x-ade-LoadingDialog,
+  .x-ade-confirmDialog,
+  .x-ade-MixedNodeDialog {
+    background-color: var(--lmu-surface) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .x-combo-list-item,
+  .x-menu-item {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .x-combo-list .x-combo-selected,
+  .x-menu-item-active {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    border-color: transparent !important;
+  }
+}
+
+@-moz-document domain("univ-lemans.fr") {
+  .planningPanelBackground,
+  .x-adePanel {
+    background-color: var(--md-sys-color-background) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .x-adePanelHeader,
+  .x-adePanelHeaderTimezone,
+  .x-adePanelSimpleHeader,
+  .x-adeDialogHeader,
+  .x-calendarDialogHeader {
+    background-color: var(--lmu-nav-bg) !important;
+    background-image: none !important;
+    color: var(--lmu-nav-fg) !important;
+  }
+
+  .grilleSlots,
+  .grilleSlots td,
+  .SlotGrid td,
+  .gridWhite,
+  .gridWhiteNoBorder,
+  .gridWhiteLeftBlack,
+  .gridWhiteRightBlack {
+    background-color: var(--lmu-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .DisplayLegend td,
+  .DisplayLegendNoTop td,
+  .DisplayLegendNoLeft td {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .planning .event,
+    .planningPanel .event,
+    .grilleSlots .event,
+    .x-adePanel .event,
+    .planning .eventRequest,
+    .grilleSlots .eventRequest,
+    .x-adePanel .eventRequest,
+    .planning .eventRelaxed,
+    .grilleSlots .eventRelaxed,
+    .x-adePanel .eventRelaxed,
+    .planning .eventRequestBooking,
+    .grilleSlots .eventRequestBooking,
+    .x-adePanel .eventRequestBooking {
+      filter: brightness(0.90) saturate(0.84);
+      border-color: rgba(255, 255, 255, 0.22) !important;
+    }
+  }
+}

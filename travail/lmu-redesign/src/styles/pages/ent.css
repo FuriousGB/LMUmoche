@@ -1,0 +1,380 @@
+/* Isolation stricte : ent.univ-lemans.fr, mon-ent-etudiant.univ-lemans.fr, intranet.univ-lemans.fr */
+
+html body {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+}
+
+/* Bandeau institutionnel conservant un fond sombre pour la lisibilité de Logo_LMU_Blanc.svg */
+header[role="banner"],
+header.header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-3) var(--space-6);
+  background: var(--bg-header);
+  color: var(--bg-header-text);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: var(--shadow-sm);
+}
+
+header[role="banner"] .headerLogoLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--control-height);
+  padding: var(--space-1) 0;
+  border-radius: var(--radius-xs);
+}
+
+header[role="banner"] .headerLogo {
+  height: 36px;
+  width: auto;
+  display: block;
+}
+
+header[role="banner"] .headerTitle,
+header[role="banner"] h1 {
+  margin: 0;
+  color: var(--bg-header-text);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+header[role="banner"] nav[role="navigation"] .headerBarNav,
+header[role="banner"] ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+header[role="banner"] a.headerItemLink,
+header[role="banner"] nav[role="navigation"] a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--control-height);
+  min-width: var(--control-height);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-sm);
+  color: var(--bg-header-text);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color var(--transition-fast);
+}
+
+header[role="banner"] a.headerItemLink:hover,
+header[role="banner"] nav[role="navigation"] a:hover {
+  background-color: var(--bg-header-hover);
+  color: var(--bg-header-text);
+}
+
+/* Navigation fixe et tiroir offcanvas spécifiques à mon-ent-etudiant.univ-lemans.fr */
+nav.navbar.fixed-top.intraMenuMobile[role="navigation"] {
+  background: var(--bg-header) !important;
+  color: var(--bg-header-text);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-2) var(--space-4);
+}
+
+nav.navbar.fixed-top.intraMenuMobile button,
+nav.navbar.fixed-top.intraMenuMobile a {
+  min-height: var(--control-height);
+  color: var(--bg-header-text);
+}
+
+div#offcanvasNavbar.offcanvas.menuDeroule {
+  background: var(--bg-header) !important;
+  color: var(--bg-header-text);
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+div#offcanvasNavbar.offcanvas.menuDeroule a,
+div#offcanvasNavbar.offcanvas.menuDeroule button {
+  min-height: var(--control-height);
+  color: var(--bg-header-text);
+  border-radius: var(--radius-sm);
+}
+
+div#offcanvasNavbar.offcanvas.menuDeroule a:hover {
+  background: var(--bg-header-hover);
+  color: var(--bg-header-text);
+}
+
+form#form-search-global[role="search"] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+form#form-search-global[role="search"] input[type="search"],
+form#form-search-global[role="search"] input[type="text"] {
+  flex: 1 1 220px;
+  min-height: var(--control-height);
+  background: var(--bg-input);
+  color: var(--text-primary);
+  border: 1px solid var(--border-default);
+}
+
+/* Zone principale Ametys et portlets authentifiés */
+main[role="main"] {
+  flex: 1 0 auto;
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-6);
+}
+
+main[role="main"] .homeInterieure,
+main[role="main"] [data-ametys-zone="default"],
+main[role="main"] #ametys-cms-zone-croise {
+  display: grid;
+  gap: var(--space-6);
+}
+
+main[role="main"] .ametys-cms-content,
+main[role="main"] .ametys-cms-service,
+main[role="main"] [role="region"],
+main[role="main"] .card {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-6);
+}
+
+main[role="main"] .containerMain,
+main[role="main"] .containerContent {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+main[role="main"] .ametys-richtext-title-1,
+main[role="main"] h2 {
+  margin-top: 0;
+  margin-bottom: var(--space-5);
+  color: var(--text-primary);
+  font-size: var(--text-xl);
+  font-weight: 700;
+}
+
+/* Boutons d'orientation Étudiant / Personnel et actions principales */
+main[role="main"] a.ctaPrimary,
+main[role="main"] .btn-primary,
+main[role="main"] button[type="submit"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-width: 220px;
+  min-height: var(--control-height);
+  padding: var(--space-3) var(--space-6);
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  background: var(--accent-primary);
+  color: var(--text-on-accent);
+  font-size: var(--text-base);
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: var(--shadow-xs);
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+main[role="main"] a.ctaPrimary:hover,
+main[role="main"] .btn-primary:hover,
+main[role="main"] button[type="submit"]:hover {
+  background: var(--accent-primary-hover);
+  color: var(--text-on-accent);
+  text-decoration: none;
+}
+
+main[role="main"] .btn-secondary,
+main[role="main"] .btn-outline-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--control-height);
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-sm);
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+main[role="main"] .btn-secondary:hover,
+main[role="main"] .btn-outline-primary:hover {
+  background: var(--bg-subtle);
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+/* Onglets et barres de navigation internes de l'ENT authentifié */
+main[role="main"] [role="tablist"],
+main[role="main"] .nav-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: var(--space-2);
+  margin-bottom: var(--space-5);
+}
+
+main[role="main"] [role="tab"],
+main[role="main"] .nav-tabs .nav-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--control-height);
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-secondary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+main[role="main"] [role="tab"][aria-selected="true"],
+main[role="main"] .nav-tabs .nav-link.active {
+  background: var(--accent-subtle);
+  border-color: var(--accent-border);
+  color: var(--accent-primary);
+}
+
+/* Tableaux de données ENT normalisés sans débordement horizontal */
+main[role="main"] table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+main[role="main"] th,
+main[role="main"] td {
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: left;
+  color: var(--text-primary);
+}
+
+main[role="main"] th {
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Pied de page institutionnel sombre (préserve Logo_LMU_Blanc.svg) */
+footer[role="contentinfo"],
+footer.footer {
+  margin-top: auto;
+  background: var(--bg-header);
+  color: var(--bg-header-muted);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding: var(--space-8) var(--space-6) var(--space-5);
+}
+
+footer[role="contentinfo"] .containerHautFooter {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-6);
+}
+
+footer[role="contentinfo"] h3 {
+  margin: 0 0 var(--space-3) 0;
+  color: var(--bg-header-text);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+footer[role="contentinfo"] ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+footer[role="contentinfo"] a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--control-height-compact);
+  color: var(--bg-header-muted);
+  font-size: var(--text-sm);
+  text-decoration: none;
+}
+
+footer[role="contentinfo"] a:hover {
+  color: var(--bg-header-text);
+  text-decoration: underline;
+}
+
+footer[role="contentinfo"] .logoBlancFooter {
+  max-width: 170px;
+  height: auto;
+  margin-bottom: var(--space-3);
+}
+
+footer[role="contentinfo"] .footerBottomContainer {
+  max-width: 1240px;
+  margin: var(--space-6) auto 0;
+  padding-top: var(--space-4);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+footer[role="contentinfo"] .footerBottomBarNav {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+@media (max-width: 768px) {
+  header[role="banner"],
+  header.header {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  main[role="main"] {
+    padding: var(--space-5) var(--space-3);
+  }
+
+  main[role="main"] .ametys-cms-content,
+  main[role="main"] .ametys-cms-service,
+  main[role="main"] [role="region"],
+  main[role="main"] .card {
+    padding: var(--space-4);
+  }
+
+  main[role="main"] a.ctaPrimary {
+    width: 100%;
+    min-width: 0;
+  }
+}

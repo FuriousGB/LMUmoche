@@ -1,0 +1,336 @@
+/* Pont Bootstrap 4/5 -> tokens Material Design 3 */
+:root {
+  --bs-body-bg: var(--md-sys-color-background);
+  --bs-body-color: var(--md-sys-color-on-surface);
+  --bs-emphasis-color: var(--md-sys-color-on-surface);
+  --bs-secondary-color: var(--md-sys-color-on-surface-variant);
+  --bs-secondary-bg: var(--md-sys-color-surface-container-low);
+  --bs-tertiary-bg: var(--md-sys-color-surface-container);
+  --bs-border-color: var(--md-sys-color-outline-variant);
+  --bs-border-color-translucent: var(--md-sys-color-outline-variant);
+  --bs-link-color: var(--md-sys-color-primary);
+  --bs-link-hover-color: var(--md-sys-color-primary-hover);
+  --bs-primary: var(--md-sys-color-primary);
+  --bs-card-bg: var(--lmu-surface);
+  --bs-card-border-color: var(--md-sys-color-outline-variant);
+  --bs-modal-bg: var(--md-sys-color-surface-container-high);
+  --bs-dropdown-bg: var(--md-sys-color-surface-container-highest);
+  --bs-dropdown-link-color: var(--md-sys-color-on-surface);
+  --bs-dropdown-link-hover-bg: var(--md-sys-color-secondary-container);
+  --bs-dropdown-link-hover-color: var(--md-sys-color-on-secondary-container);
+  --bs-table-bg: var(--lmu-surface);
+  --bs-table-color: var(--md-sys-color-on-surface);
+  --bs-table-border-color: var(--md-sys-color-outline-variant);
+  --bs-font-sans-serif: var(--md-sys-font);
+}
+
+/* Socle HTML basse spécificité (:where) préservant #tinymce / .iframe / .mce-content-body */
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(a:not([class*="btn"]):not([class*="button"])) {
+  color: var(--md-sys-color-primary);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(a:not([class*="btn"]):not([class*="button"])):hover {
+  color: var(--md-sys-color-primary-hover);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(
+  input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]):not([type="reset"]):not([type="range"]):not([type="color"]):not([type="file"]):not(.mdc-text-field__input),
+  select,
+  textarea
+) {
+  background-color: var(--lmu-input-bg);
+  color: var(--md-sys-color-on-surface);
+  border: 1px solid var(--md-sys-color-outline);
+  border-radius: var(--md-sys-shape-sm);
+  font-family: var(--md-sys-font);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(input, select, textarea)::placeholder {
+  color: var(--md-sys-color-on-surface-variant);
+  opacity: 1;
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(button, input[type="submit"], input[type="button"]) {
+  font-family: var(--md-sys-font);
+  border-radius: var(--md-sys-shape-pill);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(table) {
+  border-color: var(--md-sys-color-outline-variant);
+  color: var(--md-sys-color-on-surface);
+  font-variant-numeric: tabular-nums;
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(thead th, th) {
+  background-color: var(--md-sys-color-surface-container-high);
+  color: var(--md-sys-color-on-surface);
+  border-color: var(--md-sys-color-outline-variant);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(td) {
+  border-color: var(--md-sys-color-outline-variant);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(hr) {
+  border-color: var(--md-sys-color-outline-variant);
+  opacity: 1;
+}
+
+/* Composants Bootstrap en Material 3 */
+body:not(#tinymce):not(.iframe):not(.mce-content-body) :where(.card, .popover, .toast) {
+  background-color: var(--lmu-surface);
+  color: var(--md-sys-color-on-surface);
+  border-color: var(--md-sys-color-outline-variant);
+  border-radius: var(--md-sys-shape-lg);
+  box-shadow: var(--md-sys-elevation-1);
+}
+
+body:not(#tinymce):not(.iframe):not(.mce-content-body) :where(.modal-content) {
+  background-color: var(--md-sys-color-surface-container-high);
+  color: var(--md-sys-color-on-surface);
+  border-color: var(--md-sys-color-outline-variant);
+  border-radius: var(--md-sys-shape-xl);
+  box-shadow: var(--md-sys-elevation-1);
+}
+
+body:not(#tinymce):not(.iframe):not(.mce-content-body) :where(.card-header, .card-footer, .modal-header, .modal-footer, .popover-header) {
+  background-color: var(--md-sys-color-surface-container-low);
+  color: var(--md-sys-color-on-surface);
+  border-color: var(--md-sys-color-outline-variant);
+}
+
+body:not(#tinymce):not(.iframe):not(.mce-content-body) :where(.dropdown-menu) {
+  background-color: var(--md-sys-color-surface-container-highest);
+  color: var(--md-sys-color-on-surface);
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: var(--md-sys-shape-md);
+  box-shadow: var(--md-sys-elevation-1);
+}
+
+body:not(#tinymce):not(.iframe):not(.mce-content-body) :where(.dropdown-item) {
+  color: var(--md-sys-color-on-surface);
+  border-radius: var(--md-sys-shape-sm);
+}
+
+body:not(#tinymce):not(.iframe):not(.mce-content-body) :where(.dropdown-item:hover, .dropdown-item:focus) {
+  background-color: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+}
+
+body:not(#tinymce):not(.iframe):not(.mce-content-body) :where(.list-group-item, .accordion-item) {
+  background-color: var(--lmu-surface);
+  color: var(--md-sys-color-on-surface);
+  border-color: var(--md-sys-color-outline-variant);
+}
+
+body:not(#tinymce):not(.iframe):not(.mce-content-body) :where(.accordion-button) {
+  background-color: var(--lmu-surface);
+  color: var(--md-sys-color-on-surface);
+}
+
+body:not(#tinymce):not(.iframe):not(.mce-content-body) :where(.accordion-button:not(.collapsed)) {
+  background-color: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+  box-shadow: none;
+}
+
+body:not(#tinymce):not(.iframe):not(.mce-content-body) :where(.pagination .page-link) {
+  background-color: var(--lmu-surface);
+  color: var(--md-sys-color-on-surface);
+  border-color: var(--md-sys-color-outline-variant);
+  border-radius: var(--md-sys-shape-pill);
+}
+
+body:not(#tinymce):not(.iframe):not(.mce-content-body) :where(.pagination .page-item.active .page-link) {
+  background-color: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+  border-color: var(--md-sys-color-primary);
+}
+
+body:not(#tinymce):not(.iframe):not(.mce-content-body) :where(.bg-white, .bg-light) {
+  background-color: var(--lmu-surface) !important;
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+body:not(#tinymce):not(.iframe):not(.mce-content-body) :where(.text-dark, .text-body) {
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+body:not(#tinymce):not(.iframe):not(.mce-content-body) :where(.text-muted, .text-secondary) {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+/* Bannière et modale cookies Tarteaucitron façon Material 3 Dialog */
+#tarteaucitronRoot #tarteaucitronAlertBig,
+#tarteaucitronRoot #tarteaucitron,
+#tarteaucitronRoot #tarteaucitronServices {
+  background: var(--md-sys-color-surface-container-high) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-xl) !important;
+  box-shadow: var(--md-sys-elevation-1) !important;
+  font-family: var(--md-sys-font) !important;
+  max-width: calc(100vw - 24px) !important;
+  box-sizing: border-box !important;
+}
+
+#tarteaucitronRoot #tarteaucitronServices .tarteaucitronH1,
+#tarteaucitronRoot #tarteaucitronServices .tarteaucitronH2,
+#tarteaucitronRoot #tarteaucitronServices .tarteaucitronH3,
+#tarteaucitronRoot #tarteaucitronDisclaimerAlert,
+#tarteaucitronRoot .tarteaucitronTitle button {
+  color: var(--md-sys-color-on-surface) !important;
+  background: transparent !important;
+  font-family: var(--md-sys-font) !important;
+}
+
+#tarteaucitronRoot .tarteaucitronAllow,
+#tarteaucitronRoot #tarteaucitronPersonalize2,
+#tarteaucitronRoot #tarteaucitronAllAllowed,
+#tarteaucitronRoot button.tarteaucitronIsSelected,
+#tarteaucitronRoot button[aria-pressed="true"] {
+  background: var(--md-sys-color-primary) !important;
+  color: var(--md-sys-color-on-primary) !important;
+  border: 1px solid transparent !important;
+  border-radius: var(--md-sys-shape-pill) !important;
+}
+
+#tarteaucitronRoot .tarteaucitronDeny,
+#tarteaucitronRoot #tarteaucitronCloseAlert,
+#tarteaucitronRoot #tarteaucitronClosePanel {
+  background: var(--md-sys-color-surface-container-lowest) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-pill) !important;
+}
+
+/* Socle universel Ametys CMS */
+.ametys-cms-content h1,
+.ametys-cms-content h2,
+.ametys-cms-content h3,
+.ametys-cms-content h4,
+.ametys-cms-content h5,
+.ametys-cms-content h6,
+.ametys-cms-service h1,
+.ametys-cms-service h2,
+.ametys-cms-service h3,
+.ametys-cms-service h4,
+.ametys-cms-service h5,
+.ametys-cms-service h6 {
+  color: var(--md-sys-color-on-surface);
+  font-family: var(--md-sys-font);
+}
+
+.ametys-cms-content p.chapo,
+.ametys-cms-content p.exergue,
+.ametys-cms-content p.citation {
+  color: var(--md-sys-color-on-surface);
+  font-family: var(--md-sys-font);
+}
+
+.ametys-cms-content p.important {
+  color: var(--md-sys-color-on-secondary-container);
+  border-left: 3px solid var(--md-sys-color-primary);
+  background: var(--md-sys-color-secondary-container);
+  padding: 12px 16px;
+  border-radius: 0 var(--md-sys-shape-sm) var(--md-sys-shape-sm) 0;
+}
+
+.ametys-cms-content a:not([class*="btn"]):not(.ctaPrimary),
+.ametys-cms-service a:not([class*="btn"]):not(.ctaPrimary) {
+  color: var(--md-sys-color-primary);
+}
+
+.ametys-cms-content ul li::marker,
+.ametys-cms-content ol li::marker,
+.ametys-cms-service ul li::marker,
+.ametys-cms-service ol li::marker {
+  color: var(--md-sys-color-primary);
+}
+
+.ametys-cms-content .ctaPrimary,
+.ametys-cms-service .ctaPrimary,
+.ametys-cms-content form .input-submit input,
+.ametys-cms-service.forms form .button input.submit {
+  background-color: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+  border: 1px solid transparent;
+  border-radius: var(--md-sys-shape-pill);
+}
+
+.ametys-cms-content .ctaPrimary:hover,
+.ametys-cms-service .ctaPrimary:hover,
+.ametys-cms-content form .input-submit input:hover,
+.ametys-cms-service.forms form .button input.submit:hover {
+  background-color: var(--md-sys-color-primary-hover);
+  color: var(--md-sys-color-on-primary);
+}
+
+.breadcrumb li a,
+.breadcrumb i {
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.ametys-cms-service.filtered-pages.filtered-pagesDefaut .serviceContainer .page-list .pageList {
+  background-color: var(--md-sys-color-surface-container);
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: var(--md-sys-shape-lg);
+}
+
+.ametys-cms-service.filtered-pages.filtered-pagesDefaut .serviceContainer .page-list .pageList .page-list-item a {
+  color: var(--md-sys-color-primary);
+}
+
+.ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item,
+.ametys-cms-service.filtered-pages.filtered-liensUtiles .serviceContainer .pagesListPage .page-list .pageList .page-list-item a,
+.ametys-cms-content.viewUtilLink .utilLinks .linkItem {
+  background-color: var(--md-sys-color-surface-container-high);
+  color: var(--md-sys-color-on-surface);
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: var(--md-sys-shape-lg);
+  box-shadow: none;
+}
+
+.ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item a {
+  color: var(--md-sys-color-on-surface);
+  background: transparent;
+}
+
+.ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item a:hover,
+.ametys-cms-service.filtered-pages.filtered-liensUtiles .serviceContainer .pagesListPage .page-list .pageList .page-list-item a:hover {
+  background-color: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+  transform: none;
+  box-shadow: none;
+}
+
+.ametys-cms-content.cards .card:hover,
+.ametys-cms-content.link .card:hover {
+  transform: none;
+  box-shadow: var(--md-sys-elevation-1);
+}
+
+/* Adaptation automatique des logos selon thème clair ou sombre de l'appareil */
+@media (prefers-color-scheme: light) {
+  body:not(#tinymce):not(.iframe) :where(
+    header img[src*="blanc" i],
+    header img[src*="white" i],
+    footer img[src*="blanc" i],
+    footer img[src*="white" i],
+    img.headerLogo,
+    img.logoBlancFooter,
+    img.logoBasMenu,
+    .menuPrincipal img[src*="blanc" i],
+    #layout-menu .popover-header img
+  ) {
+    filter: brightness(0) saturate(100%) opacity(0.86);
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  body:not(#tinymce):not(.iframe) :where(header, [id*="header" i], [class*="bandeau" i], [class*="entete" i], .topbar, .navbar) img[src*="logo" i]:not([src*="blanc" i]):not([src*="white" i]):not(.headerLogo):not(.logoBlancFooter):not(.logoBasMenu) {
+    background-color: var(--lmu-logo-plate);
+    padding: 4px 10px;
+    border-radius: var(--md-sys-shape-sm);
+  }
+}

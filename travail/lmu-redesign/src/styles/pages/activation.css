@@ -1,0 +1,132 @@
+/* Isolation stricte : https://activation.univ-lemans.fr/* (Perl CGI + Bootstrap 5.3.8) */
+
+html body {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}
+
+main {
+  flex: 1 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-6) var(--space-4);
+}
+
+.activation-container {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.activation-header {
+  text-align: center;
+  margin-bottom: var(--space-6);
+}
+
+.activation-header img.logo-lmu {
+  max-width: 14rem;
+  height: auto;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--bg-logo-plate);
+}
+
+.box,
+.box-content-activation-home,
+.bloc-encadre {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-6);
+}
+
+.selection-profil {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+a.btn.btn-lmu,
+button.btn.btn-lmu {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--control-height);
+  padding: var(--space-3) var(--space-5);
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  background: var(--accent-primary);
+  color: var(--text-on-accent);
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: var(--shadow-xs);
+  transition: background-color var(--transition-fast);
+}
+
+a.btn.btn-lmu:hover,
+button.btn.btn-lmu:hover {
+  background: var(--accent-primary-hover);
+  color: var(--text-on-accent);
+}
+
+#assistModal .modal-content,
+#successModal .modal-content {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+
+form#assistForm input,
+form#assistForm textarea,
+form#assistForm select {
+  min-height: var(--control-height);
+  background: var(--bg-input);
+  color: var(--text-primary);
+  border: 1px solid var(--border-default);
+}
+
+.alertcontent {
+  border-radius: var(--radius-sm);
+  padding: var(--space-3) var(--space-4);
+}
+
+/* Pied de page sombre (préserve logo_LEMANS_UNIVERSITE_Blanc_2025.svg) */
+footer#footer.cas-footer {
+  margin-top: auto;
+  background: var(--bg-header);
+  color: var(--bg-header-muted);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding: var(--space-6) var(--space-4);
+}
+
+footer#footer.cas-footer .liens-footer {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+footer#footer.cas-footer a {
+  color: var(--bg-header-text);
+  min-height: var(--control-height-compact);
+  display: inline-flex;
+  align-items: center;
+}
+
+@media (max-width: 640px) {
+  .box,
+  .box-content-activation-home,
+  .bloc-encadre {
+    padding: var(--space-4);
+  }
+}

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LMU DOM Scraper</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <h1 class="title">LMU DOM Scraper</h1>
+        <p id="hostLabel" class="subtitle">Analyse en cours...</p>
+      </div>
+      <button id="rescanBtn" type="button" class="btn btn-ghost" title="Relancer la capture">
+        Re-scanner
+      </button>
+    </header>
+
+    <section id="statusBox" class="status" role="status" aria-live="polite" hidden></section>
+
+    <section id="summaryCard" class="card" hidden>
+      <div class="stack-row">
+        <span class="label">Techno détectée</span>
+        <span id="stackValue" class="value-strong">-</span>
+      </div>
+
+      <div class="metrics-grid">
+        <div class="metric">
+          <span id="metricCss" class="metric-num">0</span>
+          <span class="metric-label">Feuilles CSS</span>
+        </div>
+        <div class="metric">
+          <span id="metricTables" class="metric-num">0</span>
+          <span class="metric-label">Tableaux</span>
+        </div>
+        <div class="metric">
+          <span id="metricSmallTargets" class="metric-num">0</span>
+          <span class="metric-label">Boutons &lt; 40 px</span>
+        </div>
+        <div class="metric">
+          <span id="metricOverflow" class="metric-num">0 px</span>
+          <span class="metric-label">Débordement</span>
+        </div>
+      </div>
+
+      <label class="toggle-row" for="hideLabelsToggle">
+        <input id="hideLabelsToggle" type="checkbox" />
+        <span>Masquer aussi les libellés de menus (zéro texte)</span>
+      </label>
+
+      <div class="actions-grid">
+        <button id="copyPageBtn" type="button" class="btn btn-secondary">Copier JSON</button>
+        <button id="downloadPageBtn" type="button" class="btn btn-primary">Télécharger (.json)</button>
+      </div>
+
+      <button id="addBatchBtn" type="button" class="btn btn-outline btn-full">
+        + Ajouter cette page au lot
+      </button>
+    </section>
+
+    <section id="batchCard" class="card card-subtle">
+      <div class="batch-header">
+        <h2 class="section-title">Lot multi-pages (<span id="batchCount">0</span>)</h2>
+        <button id="clearBatchBtn" type="button" class="btn btn-link" disabled>Vider</button>
+      </div>
+
+      <ul id="batchList" class="batch-list"></ul>
+
+      <button id="exportBatchBtn" type="button" class="btn btn-primary btn-full" disabled>
+        Télécharger le lot complet (.json)
+      </button>
+    </section>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

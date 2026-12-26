@@ -1,0 +1,143 @@
+:root {
+  color-scheme: light dark;
+
+  /* Surfaces mappées sur @radix-ui/colors (slate) */
+  --bg-app: var(--slate-2);
+  --bg-surface: var(--slate-1);
+  --bg-elevated: #ffffff;
+  --bg-subtle: var(--slate-3);
+  --bg-input: #ffffff;
+  --bg-hover: var(--slate-4);
+
+  /* Bandeaux institutionnels sombres (préservent les SVG blancs LMU) */
+  --bg-header: #111d30;
+  --bg-header-hover: #1a2c47;
+  --bg-header-text: #ffffff;
+  --bg-header-muted: #d6e2f0;
+  --bg-logo-plate: #ffffff;
+
+  /* Hiérarchie typographique WCAG AA */
+  --text-primary: var(--slate-12);
+  --text-secondary: var(--slate-11);
+  --text-muted: var(--slate-11);
+  --text-on-accent: #ffffff;
+
+  /* Bordures */
+  --border-subtle: var(--slate-5);
+  --border-default: var(--slate-6);
+  --border-strong: var(--slate-8);
+  --border-focus: #145091;
+
+  /* Accentuation institutionnelle vérifiée >= 4.5:1 */
+  --accent-primary: #145091;
+  --accent-primary-hover: var(--blue-12);
+  --accent-primary-active: #0c244a;
+  --accent-subtle: var(--blue-3);
+  --accent-border: var(--blue-7);
+  --focus-ring: rgba(20, 80, 145, 0.3);
+
+  /* États sémantiques mappés sur Radix Colors */
+  --status-success: var(--green-12);
+  --status-success-bg: var(--green-3);
+  --status-success-border: var(--green-7);
+  --status-warning: var(--amber-12);
+  --status-warning-bg: var(--amber-3);
+  --status-warning-border: var(--amber-7);
+  --status-danger: var(--red-11);
+  --status-danger-bg: var(--red-3);
+  --status-danger-border: var(--red-7);
+  --status-info: var(--blue-12);
+  --status-info-bg: var(--blue-3);
+  --status-info-border: var(--blue-7);
+
+  /* Rayons, ombres et courbes Open Props */
+  --radius-xs: var(--radius-1, 4px);
+  --radius-sm: var(--radius-2, 6px);
+  --radius-md: 10px;
+  --radius-lg: var(--radius-3, 14px);
+  --radius-pill: var(--radius-round, 9999px);
+
+  --shadow-xs: var(--shadow-1);
+  --shadow-sm: var(--shadow-2);
+  --shadow-md: var(--shadow-3);
+  --shadow-focus: 0 0 0 2px var(--bg-surface), 0 0 0 4px var(--border-focus);
+
+  /* Familles typographiques locales */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "Fira Code", Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+
+  --leading-tight: 1.25;
+  --leading-normal: 1.55;
+
+  /* Rythme d'espacement */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+
+  /* Gabarits tactiles WCAG */
+  --control-height: 44px;
+  --control-height-compact: 40px;
+
+  /* Transitions Open Props */
+  --transition-fast: 150ms var(--ease-out-3, cubic-bezier(0, 0, 0.3, 1));
+  --transition-base: 220ms var(--ease-out-3, cubic-bezier(0, 0, 0.3, 1));
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-app: var(--slate-1);
+    --bg-surface: var(--slate-2);
+    --bg-elevated: var(--slate-3);
+    --bg-subtle: var(--slate-3);
+    --bg-input: var(--slate-2);
+    --bg-hover: var(--slate-4);
+
+    --bg-header: #0c1422;
+    --bg-header-hover: #17253b;
+    --bg-header-text: #f3f6fa;
+    --bg-header-muted: #c8d5e6;
+    --bg-logo-plate: #f4f5f7;
+
+    --text-primary: var(--slate-12);
+    --text-secondary: var(--slate-11);
+    --text-muted: var(--slate-11);
+    --text-on-accent: var(--slate-1);
+
+    --border-subtle: var(--slate-5);
+    --border-default: var(--slate-6);
+    --border-strong: var(--slate-8);
+    --border-focus: var(--blue-11);
+
+    --accent-primary: var(--blue-11);
+    --accent-primary-hover: var(--blue-12);
+    --accent-primary-active: var(--blue-10);
+    --accent-subtle: var(--blue-3);
+    --accent-border: var(--blue-7);
+    --focus-ring: rgba(112, 184, 255, 0.35);
+
+    --status-success: var(--green-11);
+    --status-success-bg: var(--green-3);
+    --status-success-border: var(--green-7);
+    --status-warning: var(--amber-11);
+    --status-warning-bg: var(--amber-3);
+    --status-warning-border: var(--amber-7);
+    --status-danger: var(--red-11);
+    --status-danger-bg: var(--red-3);
+    --status-danger-border: var(--red-7);
+    --status-info: var(--blue-11);
+    --status-info-bg: var(--blue-3);
+    --status-info-border: var(--blue-7);
+  }
+}

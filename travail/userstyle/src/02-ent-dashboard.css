@@ -1,0 +1,673 @@
+html body {
+  min-height: 100dvh;
+  background-color: var(--md-sys-color-background) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  font-family: var(--md-sys-font) !important;
+}
+
+/* Barre latérale gauche façon Google Drive Navigation Drawer (clair/sombre auto) */
+html body .menuPrincipal {
+  width: 272px !important;
+  background: var(--md-sys-color-surface-container-low) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border-right: 1px solid var(--md-sys-color-outline-variant) !important;
+  box-shadow: none !important;
+  z-index: 20 !important;
+}
+
+html body .menuPrincipal .menuImgTitleLink {
+  margin: 18px 16px 12px !important;
+  padding: 6px 10px !important;
+  text-align: left !important;
+  border-radius: var(--md-sys-shape-md);
+}
+
+html body .menuPrincipal .menuImgTitleLink .ENTetudiant {
+  display: block;
+  font-family: var(--md-sys-font) !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  color: var(--md-sys-color-on-surface-variant) !important;
+  line-height: 1.3 !important;
+}
+
+html body .menuPrincipal .menuImgTitleLink .campusEtMoi {
+  display: block;
+  font-family: var(--md-sys-font) !important;
+  font-size: 19px !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em !important;
+  color: var(--md-sys-color-on-surface) !important;
+  line-height: 1.25 !important;
+}
+
+/* Champ recherche pilule Google Workspace (remplace #D4451B) */
+html body .menuPrincipal .moteurRecherche {
+  background: var(--md-sys-color-surface-container-high) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-pill) !important;
+  margin: 0 14px 16px !important;
+  padding: 5px 6px 5px 14px !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+html body .menuPrincipal .moteurRecherche i {
+  color: var(--md-sys-color-on-surface-variant) !important;
+  font-size: 14px !important;
+  margin: 0 !important;
+  flex: 0 0 auto !important;
+}
+
+html body .menuPrincipal .moteurRecherche form {
+  display: flex !important;
+  flex: 1 1 auto !important;
+  align-items: center !important;
+  gap: 6px !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+
+html body .menuPrincipal .moteurRecherche form input[type="text"] {
+  width: 100% !important;
+  min-width: 0 !important;
+  flex: 1 1 auto !important;
+  background: transparent !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border: 0 !important;
+  font-family: var(--md-sys-font) !important;
+  font-size: 13.5px !important;
+  padding: 4px !important;
+}
+
+html body .menuPrincipal .moteurRecherche form input[type="text"]::placeholder {
+  color: var(--md-sys-color-on-surface-variant) !important;
+  opacity: 1 !important;
+}
+
+html body .menuPrincipal .moteurRecherche form input[type="submit"],
+html body .menuPrincipal .moteurRecherche form button[type="submit"] {
+  background: var(--md-sys-color-primary) !important;
+  color: var(--md-sys-color-on-primary) !important;
+  border: 0 !important;
+  border-radius: var(--md-sys-shape-pill) !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  padding: 6px 12px !important;
+  min-height: 30px !important;
+  cursor: pointer;
+  flex: 0 0 auto !important;
+}
+
+html body .menuPrincipal .moteurRecherche form input[type="submit"]:hover,
+html body .menuPrincipal .moteurRecherche form button[type="submit"]:hover {
+  background: var(--md-sys-color-primary-hover) !important;
+}
+
+/* Liens pilules Material 3 dans la sidebar */
+html body .menuPrincipal .listItems {
+  background: transparent !important;
+  margin: 4px 0 !important;
+  padding: 0 12px !important;
+}
+
+html body .menuPrincipal .listItems .li-categorie {
+  margin-bottom: 2px !important;
+}
+
+html body .menuPrincipal .listItems .li-categorie a {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding: 9px 14px !important;
+  border-radius: var(--md-sys-shape-pill) !important;
+  color: var(--md-sys-color-on-surface-variant) !important;
+  font-family: var(--md-sys-font) !important;
+  font-size: 13.5px !important;
+  font-weight: 500 !important;
+}
+
+/* Icônes Papicons dans la navigation latérale ENT */
+html body .menuPrincipal .listItems .li-categorie > a::before {
+  content: "" !important;
+  display: inline-block !important;
+  width: 18px !important;
+  height: 18px !important;
+  flex: 0 0 auto !important;
+  background-color: currentColor !important;
+  -webkit-mask-image: var(--papicon-chevron-right) !important;
+  mask-image: var(--papicon-chevron-right) !important;
+  -webkit-mask-size: contain !important;
+  mask-size: contain !important;
+  -webkit-mask-repeat: no-repeat !important;
+  mask-repeat: no-repeat !important;
+  -webkit-mask-position: center !important;
+  mask-position: center !important;
+}
+
+html body .menuPrincipal .listItems .li-categorie > a[href*="actu" i]::before { -webkit-mask-image: var(--papicon-newspaper) !important; mask-image: var(--papicon-newspaper) !important; }
+html body .menuPrincipal .listItems .li-categorie > a[href*="scolarite" i]::before { -webkit-mask-image: var(--papicon-graduation-hat) !important; mask-image: var(--papicon-graduation-hat) !important; }
+html body .menuPrincipal .listItems .li-categorie > a[href*="vie" i]::before { -webkit-mask-image: var(--papicon-home) !important; mask-image: var(--papicon-home) !important; }
+html body .menuPrincipal .listItems .li-categorie > a[href*="reussir" i]::before { -webkit-mask-image: var(--papicon-sparkles) !important; mask-image: var(--papicon-sparkles) !important; }
+html body .menuPrincipal .listItems .li-categorie > a[href*="bouge" i]::before { -webkit-mask-image: var(--papicon-calendar) !important; mask-image: var(--papicon-calendar) !important; }
+html body .menuPrincipal .listItems .li-categorie > a[href*="international" i]::before { -webkit-mask-image: var(--papicon-globe) !important; mask-image: var(--papicon-globe) !important; }
+html body .menuPrincipal .listItems .li-categorie > a[href*="sante" i]::before { -webkit-mask-image: var(--papicon-heart) !important; mask-image: var(--papicon-heart) !important; }
+html body .menuPrincipal .listItems .li-categorie > a[href*="handicap" i]::before { -webkit-mask-image: var(--papicon-accessibility) !important; mask-image: var(--papicon-accessibility) !important; }
+html body .menuPrincipal .listItems .li-categorie > a[href*="egalite" i]::before { -webkit-mask-image: var(--papicon-user) !important; mask-image: var(--papicon-user) !important; }
+html body .menuPrincipal .listItems .li-categorie > a[href*="service" i]::before,
+html body .menuPrincipal .listItems .li-categorie > a[href*="numerique" i]::before { -webkit-mask-image: var(--papicon-gears) !important; mask-image: var(--papicon-gears) !important; }
+  line-height: 1.35 !important;
+  text-decoration: none !important;
+}
+
+html body .menuPrincipal .listItems .li-categorie a i {
+  width: 18px !important;
+  margin: 0 !important;
+  font-size: 14px !important;
+  color: var(--md-sys-color-on-surface-variant) !important;
+  text-align: center !important;
+  flex: 0 0 auto !important;
+}
+
+html body .menuPrincipal .listItems a:hover {
+  background: var(--md-sys-color-secondary-container) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+}
+
+html body .menuPrincipal .listItems a:hover i {
+  color: var(--md-sys-color-on-secondary-container) !important;
+}
+
+html body .menuPrincipal .listItems .li-categorie .li-sousCategorie {
+  background: var(--md-sys-color-surface-container-highest) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-lg) !important;
+  margin-left: 262px !important;
+  padding: 16px 20px !important;
+  box-shadow: var(--md-sys-elevation-1) !important;
+  transition: none !important;
+  z-index: 40 !important;
+}
+
+html body .menuPrincipal .listItems .li-categorie .li-sousCategorie .camp-second a {
+  font-size: 13px !important;
+  padding: 6px 12px !important;
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+html body .menuPrincipal .logoBasMenu {
+  max-width: 132px !important;
+  height: auto !important;
+  margin: 12px auto 20px !important;
+}
+
+/* Barre mobile & tiroir offcanvas */
+nav.navbar.fixed-top.intraMenuMobile[role="navigation"] {
+  background: var(--md-sys-color-surface-container-low) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border-bottom: 1px solid var(--md-sys-color-outline-variant) !important;
+  box-shadow: none !important;
+}
+
+nav.navbar.fixed-top.intraMenuMobile .ENTetudiant,
+nav.navbar.fixed-top.intraMenuMobile .campusEtMoi,
+nav.navbar.fixed-top.intraMenuMobile .burger i,
+nav.navbar.fixed-top.intraMenuMobile a,
+nav.navbar.fixed-top.intraMenuMobile button {
+  color: var(--md-sys-color-on-surface) !important;
+  font-family: var(--md-sys-font) !important;
+}
+
+div#offcanvasNavbar.offcanvas.menuDeroule,
+div#offcanvasNavbar.offcanvas.menuDeroule .offcanvas-header,
+div#offcanvasNavbar.offcanvas.menuDeroule .offcanvas-body {
+  background: var(--md-sys-color-surface-container-low) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border-color: var(--md-sys-color-outline-variant) !important;
+}
+
+div#offcanvasNavbar.offcanvas.menuDeroule .offcanvas-header h2,
+div#offcanvasNavbar.offcanvas.menuDeroule .offcanvas-header .btnClose i {
+  background: transparent !important;
+  color: var(--md-sys-color-on-surface) !important;
+  font-family: var(--md-sys-font) !important;
+  font-size: 18px !important;
+}
+
+div#offcanvasNavbar.offcanvas.menuDeroule .search-responsive {
+  background: var(--md-sys-color-surface-container-high) !important;
+  border-bottom: 1px solid var(--md-sys-color-outline-variant) !important;
+  padding: 12px 16px !important;
+  gap: 10px !important;
+}
+
+div#offcanvasNavbar.offcanvas.menuDeroule .search-responsive i {
+  color: var(--md-sys-color-on-surface-variant) !important;
+  font-size: 16px !important;
+}
+
+div#offcanvasNavbar.offcanvas.menuDeroule .search-responsive form input {
+  background: var(--lmu-input-bg) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-pill) !important;
+  padding: 8px 14px !important;
+  font-size: 14px !important;
+}
+
+div#offcanvasNavbar.offcanvas.menuDeroule .search-responsive form button {
+  background: var(--md-sys-color-primary) !important;
+  color: var(--md-sys-color-on-primary) !important;
+  border-radius: var(--md-sys-shape-pill) !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  padding: 8px 16px !important;
+  margin-left: 8px !important;
+}
+
+div#offcanvasNavbar.offcanvas.menuDeroule .navbar-nav .nav-item,
+div#offcanvasNavbar.offcanvas.menuDeroule .navbar-nav .nav-item ul {
+  background: transparent !important;
+}
+
+div#offcanvasNavbar.offcanvas.menuDeroule .navbar-nav .nav-item a,
+div#offcanvasNavbar.offcanvas.menuDeroule .navbar-nav .nav-item button {
+  color: var(--md-sys-color-on-surface) !important;
+  border-bottom: 1px solid var(--md-sys-color-outline-variant) !important;
+  font-family: var(--md-sys-font) !important;
+  font-size: 15px !important;
+  padding: 12px 16px !important;
+  min-height: 44px;
+}
+
+div#offcanvasNavbar.offcanvas.menuDeroule .navbar-nav .nav-item a:hover,
+div#offcanvasNavbar.offcanvas.menuDeroule .navbar-nav .nav-item button:hover {
+  background: var(--md-sys-color-secondary-container) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+}
+
+/* Zone principale */
+html body main {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 84px 16px 36px !important;
+  background-color: var(--md-sys-color-background) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  box-sizing: border-box !important;
+}
+
+@media (min-width: 1024px) {
+  html body main {
+    width: calc(100% - 272px) !important;
+    margin-left: 272px !important;
+    margin-top: 0 !important;
+    padding: 28px clamp(20px, 3vw, 44px) 48px !important;
+  }
+
+  html body footer[role="contentinfo"],
+  html body footer {
+    width: calc(100% - 272px) !important;
+    margin-left: 272px !important;
+  }
+}
+
+html body main .ametys-cms-content,
+html body main .ametys-cms-service,
+html body main [role="region"] {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  padding: 0;
+  color: var(--md-sys-color-on-surface);
+}
+
+html body main h1,
+html body main h2,
+html body main h3,
+html body main h4,
+html body main h5,
+html body main h6 {
+  color: var(--md-sys-color-on-surface) !important;
+  font-family: var(--md-sys-font-display) !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em;
+}
+
+/* Correction complète du bloc "Les essentiels" (capture A : plus de cadre gris #D9D9D9 ni de boîtes imbriquées ni de liens #282F63) */
+html body main .ametys-cms-service.filtered-pages.filtered-pagesDefaut .serviceContainer .page-list .pageList,
+html body main .ametys-cms-content.viewUtilLink .containerUtilLink,
+html body main .ametys-cms-content.viewUtilLink .utilLinks,
+html body main [class*="essentiel" i]:not(:has(> h2)),
+html body main .ametys-cms-content:not(.cards):not(.homeTitle):not(.main) > div:has(> ul a) {
+  background: var(--md-sys-color-surface-container) !important;
+  background-color: var(--md-sys-color-surface-container) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: 20px !important;
+  box-shadow: none !important;
+  padding: 16px 20px !important;
+}
+
+html body main .ametys-cms-service.filtered-pages.filtered-pagesDefaut .serviceContainer .page-list .pageList .page-list-item,
+html body main .ametys-cms-content.viewUtilLink .utilLinks .linkItem,
+html body main [class*="essentiel" i] li,
+html body main .ametys-cms-content:not(.cards):not(.homeTitle):not(.main) ul li {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  padding: 4px 6px !important;
+  margin: 0 !important;
+}
+
+html body main .ametys-cms-service.filtered-pages.filtered-pagesDefaut .serviceContainer .page-list .pageList .page-list-item a,
+html body main .ametys-cms-content.viewUtilLink .utilLinks .linkItem a,
+html body main [class*="essentiel" i] a,
+html body main .ametys-cms-content:not(.cards):not(.homeTitle):not(.main) ul li a {
+  color: var(--md-sys-color-primary) !important;
+  font-weight: 500 !important;
+  text-decoration: none !important;
+  text-align: left !important;
+  background: transparent !important;
+}
+
+html body main .ametys-cms-service.filtered-pages.filtered-pagesDefaut .serviceContainer .page-list .pageList .page-list-item a:hover,
+html body main .ametys-cms-content.viewUtilLink .utilLinks .linkItem a:hover,
+html body main [class*="essentiel" i] a:hover,
+html body main .ametys-cms-content:not(.cards):not(.homeTitle):not(.main) ul li a:hover {
+  color: var(--md-sys-color-primary-hover) !important;
+  text-decoration: underline !important;
+}
+
+/* Conteneur externe des 6 tuiles : sans bordure doublée ni fond parasite */
+html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer,
+html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list,
+html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Correction complète des 6 tuiles raccourcis (Gestion de ma scolarité, BU, Pédagogie, Vie étudiante, Stages, Boîte à outils) */
+html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item,
+html body main .ametys-cms-service.filtered-pages.filtered-liensUtiles .serviceContainer .pagesListPage .page-list .pageList .page-list-item a,
+html body main .ametys-cms-content.link .card,
+html body main [class*="raccourci" i],
+html body main [class*="tuile" i],
+html body main [class*="rubrique" i],
+html body main [class*="tile" i],
+html body main [class*="shortcut" i],
+html body main .row > [class*="col-"] > a:not(.ctaPrimary),
+html body main .bg-light,
+html body main .bg-white,
+html body main .bg-secondary,
+html body main [style*="background-color: rgb(2"],
+html body main [style*="background-color:#d" i],
+html body main [style*="background-color:#e" i],
+html body main [style*="background-color:#f" i],
+html body main [style*="background:#d" i],
+html body main [style*="background:#e" i],
+html body main [style*="background:#f" i] {
+  background: var(--md-sys-color-surface-container-high) !important;
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-lg) !important;
+  box-shadow: none !important;
+}
+
+/* Palette M3 Expressive alternée sur les 6 tuiles */
+html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item:nth-child(3n+2) {
+  background: var(--md-sys-color-secondary-container) !important;
+  background-color: var(--md-sys-color-secondary-container) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+  border-color: var(--md-sys-color-outline-variant) !important;
+}
+
+html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item:nth-child(3n) {
+  background: var(--md-sys-color-tertiary-container) !important;
+  background-color: var(--md-sys-color-tertiary-container) !important;
+  color: var(--md-sys-color-on-tertiary-container) !important;
+  border-color: var(--md-sys-color-outline-variant) !important;
+}
+
+html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item a,
+html body main .ametys-cms-content.link .card a,
+html body main .ametys-cms-content.link .card .card-body,
+html body main .ametys-cms-content.link .card .card-title,
+html body main [class*="raccourci" i] *,
+html body main [class*="tuile" i] *,
+html body main [class*="rubrique" i] *,
+html body main [class*="tile" i] *,
+html body main [class*="shortcut" i] *,
+html body main .row > [class*="col-"] > a:not(.ctaPrimary) * {
+  background: transparent !important;
+  color: inherit !important;
+  text-decoration: none !important;
+}
+
+html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item a {
+  font-family: var(--md-sys-font) !important;
+  font-weight: 600 !important;
+  font-size: 1rem !important;
+  padding: 20px 16px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+}
+
+html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item a::before {
+  content: "" !important;
+  display: inline-block !important;
+  width: 24px !important;
+  height: 24px !important;
+  background-color: currentColor !important;
+  opacity: 0.9;
+  -webkit-mask-image: var(--papicon-grid) !important;
+  mask-image: var(--papicon-grid) !important;
+  -webkit-mask-size: contain !important;
+  mask-size: contain !important;
+  -webkit-mask-repeat: no-repeat !important;
+  mask-repeat: no-repeat !important;
+  -webkit-mask-position: center !important;
+  mask-position: center !important;
+}
+
+html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item a[href*="scolarite" i]::before { -webkit-mask-image: var(--papicon-graduation-hat) !important; mask-image: var(--papicon-graduation-hat) !important; }
+html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item a[href*="bu" i]::before,
+html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item a[href*="bibliotheque" i]::before { -webkit-mask-image: var(--papicon-bookmark) !important; mask-image: var(--papicon-bookmark) !important; }
+html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item a[href*="pedagogie" i]::before { -webkit-mask-image: var(--papicon-paper) !important; mask-image: var(--papicon-paper) !important; }
+html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item a[href*="vie" i]::before { -webkit-mask-image: var(--papicon-heart) !important; mask-image: var(--papicon-heart) !important; }
+html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item a[href*="stage" i]::before,
+html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item a[href*="emploi" i]::before { -webkit-mask-image: var(--papicon-card) !important; mask-image: var(--papicon-card) !important; }
+html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item a[href*="outil" i]::before,
+html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item a[href*="boite" i]::before { -webkit-mask-image: var(--papicon-gears) !important; mask-image: var(--papicon-gears) !important; }
+
+html body main .ametys-cms-service.filtered-pages.filtered-pagesGrille .serviceContainer .page-list .pageList .page-list-item:hover,
+html body main .ametys-cms-service.filtered-pages.filtered-liensUtiles .serviceContainer .pagesListPage .page-list .pageList .page-list-item a:hover,
+html body main .ametys-cms-content.link .card:hover,
+html body main [class*="tuile" i]:hover,
+html body main [class*="raccourci" i]:hover,
+html body main [class*="rubrique" i]:hover,
+html body main .row > [class*="col-"] > a:not(.ctaPrimary):hover {
+  background: var(--md-sys-color-primary-container) !important;
+  background-color: var(--md-sys-color-primary-container) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+  border-color: var(--md-sys-color-primary) !important;
+}
+
+/* Grille "Mon fil d'actu" façon cartes Material Design 3 */
+html body main .ametys-cms-service.filtered-pages ul,
+html body main .ametys-cms-service.filtered-pages li,
+html body main .ametys-cms-service.filteredContentsGrilleHome ul,
+html body main .ametys-cms-service.filteredContentsGrilleHome li {
+  list-style: none !important;
+  list-style-type: none !important;
+}
+
+html body main .ametys-cms-service.filteredContentsGrilleHome .grilleHomeContainer .content-list-list .filActusListItem .content-list-items-list {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)) !important;
+  gap: 16px !important;
+  max-width: none !important;
+  margin: 0 0 20px 0 !important;
+}
+
+html body main .ametys-cms-service.filteredContentsGrilleHome .grilleHomeContainer .content-list-list .filActusListItem .content-list-items-list .content-list-item {
+  width: auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+
+html body main .ametys-cms-content.cards {
+  max-width: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+html body main .ametys-cms-content.cards .card {
+  background: var(--lmu-surface) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: 20px !important;
+  box-shadow: var(--md-sys-elevation-1) !important;
+  overflow: hidden !important;
+  height: 100% !important;
+}
+
+html body main .ametys-cms-content.cards .card:hover {
+  border-color: var(--md-sys-color-primary) !important;
+  background: var(--md-sys-color-surface-container-high) !important;
+}
+
+html body main .ametys-cms-content.cards .card a {
+  color: var(--md-sys-color-on-surface) !important;
+  text-decoration: none !important;
+}
+
+html body main .ametys-cms-content.cards .card img {
+  width: 100% !important;
+  max-width: none !important;
+  border-radius: 0 !important;
+  margin: 0 !important;
+}
+
+html body main .ametys-cms-content.cards .card .card-body {
+  background: transparent !important;
+  padding: 16px !important;
+  text-align: left !important;
+  min-height: 0 !important;
+}
+
+html body main .ametys-cms-content.cards .card .card-body .card-title,
+html body main .ametys-cms-content.cards .card .card-body .card-title * {
+  color: var(--md-sys-color-on-surface) !important;
+  font-family: var(--md-sys-font) !important;
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  line-height: 1.35 !important;
+  margin: 0 0 8px 0 !important;
+}
+
+html body main .ametys-cms-content.cards .card .card-body .card-text,
+html body main .ametys-cms-content.cards .card .card-body p,
+html body main .ametys-cms-content.cards .card .card-body div,
+html body main .ametys-cms-content.cards .card .card-body span {
+  color: var(--md-sys-color-on-surface-variant) !important;
+  font-family: var(--md-sys-font) !important;
+  font-size: 0.875rem !important;
+  line-height: 1.5 !important;
+}
+
+html body main .ametys-cms-content.cards .card a .badge,
+html body main .badge {
+  background: var(--md-sys-color-tertiary-container) !important;
+  color: var(--md-sys-color-on-tertiary-container) !important;
+  border: 0 !important;
+  border-radius: var(--md-sys-shape-pill) !important;
+  font-weight: 600 !important;
+  padding: 5px 11px !important;
+}
+
+/* Pages d'articles intérieures (ex. /fr/sante/ressources-sante.html) */
+html body main .ametys-cms-content.main:not(.cards):not(.homeTitle) {
+  background: var(--lmu-surface) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: 20px !important;
+  box-shadow: var(--md-sys-elevation-1) !important;
+  padding: clamp(20px, 3vw, 32px) !important;
+  max-width: 920px;
+}
+
+html body main .ametys-cms-content.main p,
+html body main .ametys-cms-content.main li,
+html body main .ametys-cms-content.main dd,
+html body main .ametys-cms-content.main dt {
+  color: var(--md-sys-color-on-surface) !important;
+  line-height: 1.65;
+}
+
+html body main .ctaPrimary,
+html body main .serviceButton a,
+html body main .link a {
+  background: var(--md-sys-color-primary) !important;
+  color: var(--md-sys-color-on-primary) !important;
+  border-radius: var(--md-sys-shape-pill) !important;
+  min-height: 44px;
+  padding: 10px 24px !important;
+  font-weight: 600 !important;
+  border: 0 !important;
+}
+
+html body main .ctaPrimary:hover,
+html body main .serviceButton a:hover,
+html body main .link a:hover {
+  background: var(--md-sys-color-primary-hover) !important;
+  color: var(--md-sys-color-on-primary) !important;
+}
+
+/* Footer Material 3 */
+html body footer[role="contentinfo"],
+html body footer {
+  background: var(--md-sys-color-surface-container-low) !important;
+  color: var(--md-sys-color-on-surface-variant) !important;
+  border-top: 1px solid var(--md-sys-color-outline-variant) !important;
+  box-shadow: none !important;
+  padding: 28px clamp(16px, 3vw, 36px) 20px !important;
+}
+
+html body footer .directAccessIntitule,
+html body footer .footerComposantesIntitule,
+html body footer h3 {
+  color: var(--md-sys-color-on-surface) !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+html body footer a {
+  color: var(--md-sys-color-on-surface-variant) !important;
+  text-decoration: none;
+}
+
+html body footer a:hover {
+  color: var(--md-sys-color-primary) !important;
+  text-decoration: underline;
+}
+
+html body footer .reseauxSociaux .reseauxSociauxList .reseauxSociauxItem .reseauxSociauxItemLink {
+  background: var(--md-sys-color-secondary-container) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+  border: 0 !important;
+}

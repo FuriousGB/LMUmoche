@@ -1,0 +1,321 @@
+/* ==========================================================================
+   LMU Redesign V7 — Socle universel :where(), typographie, 4 niveaux boutons, print
+   ========================================================================== */
+
+html {
+  color-scheme: light dark;
+}
+
+::selection {
+  background-color: var(--lmu-primary-soft);
+  color: var(--lmu-on-primary-soft);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) {
+  font-family: var(--lmu-font-sans);
+  background-color: var(--lmu-bg);
+  color: var(--lmu-text);
+  line-height: 1.5;
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(code, pre, kbd, samp) {
+  font-family: var(--lmu-font-mono);
+}
+
+/* Exclusion stricte des polices d'icones */
+:is(.fa, .fas, .far, .fal, .fab, .mdi, .v-icon, .material-icons, [class*="icon-"]) {
+  font-family: inherit;
+}
+
+:is(a, button, input, select, textarea, [tabindex], summary, [role="button"], [role="menuitem"], [role="tab"]):focus-visible {
+  outline: 2px solid var(--lmu-primary) !important;
+  outline-offset: 2px !important;
+}
+
+:is(button, input, select, textarea, [role="button"]):disabled {
+  opacity: 0.45 !important;
+  cursor: not-allowed !important;
+}
+
+/* Pont couleurs Bootstrap -> tokens Surface-First */
+:root {
+  --bs-body-bg: var(--lmu-bg);
+  --bs-body-color: var(--lmu-text);
+  --bs-emphasis-color: var(--lmu-text);
+  --bs-secondary-color: var(--lmu-text-muted);
+  --bs-secondary-bg: var(--lmu-surface-subtle);
+  --bs-tertiary-bg: var(--lmu-surface-subtle);
+  --bs-border-color: var(--lmu-border);
+  --bs-border-color-translucent: var(--lmu-border);
+  --bs-link-color: var(--lmu-link);
+  --bs-link-hover-color: var(--lmu-link-hover);
+  --bs-primary: var(--lmu-primary);
+  --bs-card-bg: var(--lmu-surface);
+  --bs-card-border-color: var(--lmu-border);
+  --bs-modal-bg: var(--lmu-surface);
+  --bs-dropdown-bg: var(--lmu-surface);
+  --bs-dropdown-link-color: var(--lmu-text);
+  --bs-dropdown-link-hover-bg: var(--lmu-surface-subtle);
+  --bs-dropdown-link-hover-color: var(--lmu-text);
+  --bs-table-bg: var(--lmu-surface);
+  --bs-table-color: var(--lmu-text);
+  --bs-table-border-color: var(--lmu-border);
+}
+
+/* Socle HTML basse specificite */
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(a:not([class*="btn"]):not([class*="button"])) {
+  color: var(--lmu-link);
+  text-decoration-color: var(--lmu-link);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(a:not([class*="btn"]):not([class*="button"])):hover {
+  color: var(--lmu-link-hover);
+  text-decoration-color: var(--lmu-link-hover);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(
+  input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]):not([type="reset"]):not([type="range"]):not([type="color"]):not([type="file"]):not(.mdc-text-field__input),
+  select,
+  textarea
+) {
+  background-color: var(--lmu-input-bg);
+  color: var(--lmu-text);
+  border: 1px solid var(--lmu-border-strong);
+  border-radius: var(--lmu-radius-md);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(input, select, textarea)::placeholder {
+  color: var(--lmu-text-muted);
+  opacity: 1;
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(input[type="checkbox"], input[type="radio"]) {
+  accent-color: var(--lmu-primary);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(table) {
+  border-color: var(--lmu-border);
+  color: var(--lmu-text);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(thead th, th) {
+  background-color: var(--lmu-surface-subtle);
+  color: var(--lmu-text);
+  border-color: var(--lmu-border);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(td) {
+  border-color: var(--lmu-border);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(hr) {
+  border-color: var(--lmu-border);
+  opacity: 1;
+}
+
+/* Composants Bootstrap & modales (1px bordure au repos, ombre reservee aux popovers/modales) */
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.card, .popover, .toast) {
+  background-color: var(--lmu-surface);
+  color: var(--lmu-text);
+  border: 1px solid var(--lmu-border);
+  border-radius: var(--lmu-radius-lg);
+  box-shadow: none;
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.modal-content) {
+  background-color: var(--lmu-surface);
+  color: var(--lmu-text);
+  border: 1px solid var(--lmu-border);
+  border-radius: var(--lmu-radius-xl);
+  box-shadow: var(--lmu-shadow-popover);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.card-header, .card-footer, .modal-header, .modal-footer, .popover-header) {
+  background-color: var(--lmu-surface-subtle);
+  color: var(--lmu-text);
+  border-color: var(--lmu-border);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.dropdown-menu, .popover) {
+  background-color: var(--lmu-surface);
+  color: var(--lmu-text);
+  border: 1px solid var(--lmu-border);
+  border-radius: var(--lmu-radius-lg);
+  box-shadow: var(--lmu-shadow-popover);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.dropdown-item) {
+  color: var(--lmu-text);
+  border-radius: var(--lmu-radius-sm);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.dropdown-item:hover, .dropdown-item:focus) {
+  background-color: var(--lmu-surface-subtle);
+  color: var(--lmu-text);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.list-group-item, .accordion-item) {
+  background-color: var(--lmu-surface);
+  color: var(--lmu-text);
+  border-color: var(--lmu-border);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.accordion-button) {
+  background-color: var(--lmu-surface);
+  color: var(--lmu-text);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.accordion-button:not(.collapsed)) {
+  background-color: var(--lmu-primary-soft);
+  color: var(--lmu-on-primary-soft);
+  box-shadow: none;
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.pagination .page-link) {
+  background-color: var(--lmu-surface);
+  color: var(--lmu-text);
+  border-color: var(--lmu-border);
+  border-radius: var(--lmu-radius-md);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.pagination .page-item.active .page-link) {
+  background-color: var(--lmu-primary);
+  color: var(--lmu-on-primary);
+  border-color: var(--lmu-primary);
+}
+
+/* Hierarchie de boutons a 4 niveaux (basse specificite via :where) */
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.btn-primary, button.btn-primary) {
+  background-color: var(--lmu-primary);
+  color: var(--lmu-on-primary);
+  border: 1px solid transparent;
+  border-radius: var(--lmu-radius-md);
+  min-height: 36px;
+  padding: 0 var(--lmu-space-4);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.btn-primary, button.btn-primary):hover {
+  background-color: var(--lmu-primary-hover);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.btn-secondary, .btn-outline-secondary) {
+  background-color: var(--lmu-surface);
+  color: var(--lmu-text);
+  border: 1px solid var(--lmu-border-strong);
+  border-radius: var(--lmu-radius-md);
+  min-height: 36px;
+  padding: 0 var(--lmu-space-4);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.btn-secondary, .btn-outline-secondary):hover {
+  background-color: var(--lmu-surface-subtle);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.btn-danger) {
+  background-color: transparent;
+  color: var(--lmu-danger);
+  border: 1px solid var(--lmu-danger);
+  border-radius: var(--lmu-radius-md);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.btn-danger):hover {
+  background-color: var(--lmu-danger-soft);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.bg-white, .bg-light) {
+  background-color: var(--lmu-surface) !important;
+  color: var(--lmu-text) !important;
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.text-dark, .text-body) {
+  color: var(--lmu-text) !important;
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(.text-muted, .text-secondary) {
+  color: var(--lmu-text-muted) !important;
+}
+
+/* Banniere et modale cookies Tarteaucitron */
+#tarteaucitronRoot #tarteaucitronAlertBig,
+#tarteaucitronRoot #tarteaucitron,
+#tarteaucitronRoot #tarteaucitronServices {
+  background: var(--lmu-surface) !important;
+  color: var(--lmu-text) !important;
+  border: 1px solid var(--lmu-border) !important;
+  border-radius: var(--lmu-radius-xl) !important;
+  box-shadow: var(--lmu-shadow-popover) !important;
+}
+
+#tarteaucitronRoot #tac_title,
+#tarteaucitronRoot #tarteaucitronServices :is(.tarteaucitronH1, .tarteaucitronH2, .tarteaucitronH3),
+#tarteaucitronRoot #tarteaucitronDisclaimerAlert,
+#tarteaucitronRoot .tarteaucitronTitle button {
+  color: var(--lmu-text) !important;
+  background: transparent !important;
+}
+
+#tarteaucitronRoot :is(.tarteaucitronAllow, #tarteaucitronPersonalize2, #tarteaucitronAllAllowed, button.tarteaucitronIsSelected, button[aria-pressed="true"]) {
+  background: var(--lmu-primary) !important;
+  color: var(--lmu-on-primary) !important;
+  border-color: transparent !important;
+  border-radius: var(--lmu-radius-pill) !important;
+  padding-inline: var(--lmu-space-4);
+}
+
+#tarteaucitronRoot :is(.tarteaucitronDeny, #tarteaucitronCloseAlert, #tarteaucitronClosePanel) {
+  background: var(--lmu-surface-subtle) !important;
+  color: var(--lmu-text) !important;
+  border: 1px solid var(--lmu-border-strong) !important;
+  border-radius: var(--lmu-radius-pill) !important;
+  padding-inline: var(--lmu-space-4);
+}
+
+/* Preservation stricte des corps d'emails & editeurs HTML */
+html.iframe,
+body.iframe,
+#messagebody,
+.message-part,
+.message-htmlpart,
+body#tinymce,
+body.mce-content-body {
+  background-color: #FFFFFF !important;
+  color: #111625 !important;
+}
+
+/* Logos monochromes connus en mode sombre (jamais filter generique sur logos couleur) */
+@media (prefers-color-scheme: dark) {
+  :where(footer#page-footer img[src*="lemans" i], .cas-logo img[src*="logo" i], #loginForm img[src*="lemans" i], #logo-large) {
+    filter: brightness(0) invert(1);
+  }
+}
+
+/* Feuille d'impression propre (ADE, releves de notes, mails, cours) */
+@media print {
+  *,
+  *::before,
+  *::after {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  nav,
+  aside,
+  footer,
+  .navbar,
+  #taskmenu,
+  .drawer,
+  .x-toolbar,
+  .valo-menu,
+  .menu-responsive,
+  .partie-gauche,
+  #tarteaucitronRoot {
+    display: none !important;
+  }
+
+  a {
+    text-decoration: underline !important;
+    color: #000000 !important;
+  }
+}

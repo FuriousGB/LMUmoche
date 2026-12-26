@@ -1,0 +1,270 @@
+/* ==========================================================================
+   LMU Redesign V5 — Espaces Cloud personnels & transfert de fichiers
+   UMBox / Cloud / Nextcloud / ownCloud / Drive / Stockage / FileSender
+   ========================================================================== */
+
+@-moz-document domain("umbox.univ-lemans.fr"), domain("cloud.univ-lemans.fr"), domain("nextcloud.univ-lemans.fr"), domain("owncloud.univ-lemans.fr"), domain("drive.univ-lemans.fr"), domain("stockage.univ-lemans.fr") {
+  :root {
+    --color-main-background: var(--md-sys-color-background);
+    --color-main-background-translucent: var(--md-sys-color-surface-container-low);
+    --color-background-hover: var(--md-sys-color-surface-container-high);
+    --color-background-dark: var(--md-sys-color-surface-container);
+    --color-background-darker: var(--md-sys-color-surface-container-highest);
+    --color-background-plain: var(--md-sys-color-surface-container-low);
+    --color-main-text: var(--md-sys-color-on-surface);
+    --color-text-light: var(--md-sys-color-on-surface-variant);
+    --color-text-lighter: var(--md-sys-color-outline);
+    --color-text-maxcontrast: var(--md-sys-color-on-surface);
+    --color-primary: var(--md-sys-color-primary);
+    --color-primary-element: var(--md-sys-color-primary);
+    --color-primary-element-hover: var(--md-sys-color-primary-hover);
+    --color-primary-element-light: var(--md-sys-color-secondary-container);
+    --color-primary-element-text: var(--md-sys-color-on-primary);
+    --color-primary-element-text-dark: var(--md-sys-color-on-secondary-container);
+    --color-primary-text: var(--md-sys-color-primary);
+    --color-border: var(--md-sys-color-outline-variant);
+    --color-border-dark: var(--md-sys-color-outline);
+    --color-border-maxcontrast: var(--md-sys-color-outline);
+    --color-box-shadow: rgba(0, 0, 0, 0.14);
+    --color-error: var(--md-sys-color-error);
+    --color-warning: var(--md-sys-color-warning);
+    --color-success: var(--md-sys-color-success);
+    --border-radius: var(--md-sys-shape-sm);
+    --border-radius-large: var(--md-sys-shape-lg);
+    --border-radius-pill: var(--md-sys-shape-pill);
+    --border-radius-container: var(--md-sys-shape-xl);
+    --default-font: var(--md-sys-font);
+  }
+
+  html,
+  body,
+  body#body-user,
+  body#body-login {
+    background-color: var(--md-sys-color-background) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+    font-family: var(--md-sys-font) !important;
+  }
+
+  /* Barre supérieure Nextcloud / UMBox façon Google Drive M3E */
+  header#header,
+  .header,
+  body#body-login #header.header-guest,
+  body#body-login footer.guest-box {
+    background: var(--md-sys-color-surface-container-low) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-bottom: 1px solid var(--md-sys-color-outline-variant) !important;
+    box-shadow: none !important;
+  }
+
+  header#header a,
+  .header-menu__trigger,
+  #header .app-menu__entry {
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  #header .app-menu__entry--active,
+  #header .app-menu__entry:hover {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  #unified-search,
+  .unified-search__input-wrapper {
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  /* Navigation latérale gauche : pilules Material 3 Expressive */
+  #app-navigation,
+  .app-navigation {
+    background: var(--md-sys-color-surface-container-low) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-right: 1px solid var(--md-sys-color-outline-variant) !important;
+  }
+
+  #app-navigation .app-navigation-entry,
+  .app-navigation-entry-link {
+    border-radius: var(--md-sys-shape-pill) !important;
+    margin: 2px 8px !important;
+    color: var(--md-sys-color-on-surface-variant) !important;
+  }
+
+  #app-navigation .app-navigation-entry:hover,
+  .app-navigation-entry-link:hover {
+    background: var(--md-sys-color-surface-container-high) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  #app-navigation .app-navigation-entry.active,
+  #app-navigation .app-navigation-entry > a.active,
+  .app-navigation-entry--active > .app-navigation-entry-link {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    font-weight: 600 !important;
+  }
+
+  /* Icônes Papicons sur les entrées principales du Cloud sans masquer d'éventuels SVG Vue */
+  .app-navigation-entry:not(:has(> a > .app-navigation-entry-icon svg)) > a > .app-navigation-entry-icon::before,
+  .app-navigation-entry[data-id="files"]:not(:has(svg)) > a::before,
+  .app-navigation-entry[data-id="recent"]:not(:has(svg)) > a::before,
+  .app-navigation-entry[data-id="favorites"]:not(:has(svg)) > a::before,
+  .app-navigation-entry[data-id="shares"]:not(:has(svg)) > a::before,
+  .app-navigation-entry[data-id="trashbin"]:not(:has(svg)) > a::before,
+  .app-navigation-entry[data-id="settings"]:not(:has(svg)) > a::before {
+    content: "" !important;
+    display: inline-block !important;
+    width: 18px !important;
+    height: 18px !important;
+    flex: 0 0 auto !important;
+    background-color: currentColor !important;
+    -webkit-mask-image: var(--papicon-folder) !important;
+    mask-image: var(--papicon-folder) !important;
+    -webkit-mask-size: contain !important;
+    mask-size: contain !important;
+    -webkit-mask-repeat: no-repeat !important;
+    mask-repeat: no-repeat !important;
+    -webkit-mask-position: center !important;
+    mask-position: center !important;
+  }
+
+  .app-navigation-entry[data-id="recent"]:not(:has(svg)) > a::before { -webkit-mask-image: var(--papicon-clock) !important; mask-image: var(--papicon-clock) !important; }
+  .app-navigation-entry[data-id="favorites"]:not(:has(svg)) > a::before { -webkit-mask-image: var(--papicon-star) !important; mask-image: var(--papicon-star) !important; }
+  .app-navigation-entry[data-id="shares"]:not(:has(svg)) > a::before { -webkit-mask-image: var(--papicon-link) !important; mask-image: var(--papicon-link) !important; }
+  .app-navigation-entry[data-id="trashbin"]:not(:has(svg)) > a::before { -webkit-mask-image: var(--papicon-trash) !important; mask-image: var(--papicon-trash) !important; }
+  .app-navigation-entry[data-id="settings"]:not(:has(svg)) > a::before { -webkit-mask-image: var(--papicon-gears) !important; mask-image: var(--papicon-gears) !important; }
+
+  /* Zone principale, liste de fichiers Nextcloud 28-34 et tableau */
+  #app-content,
+  .app-content,
+  #app-sidebar-vue,
+  .app-sidebar {
+    background: var(--md-sys-color-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .files-list,
+  .files-list__thead,
+  .files-list__header,
+  #app-content table,
+  #app-content tr,
+  #app-content td,
+  #app-content th {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-color: var(--md-sys-color-outline-variant) !important;
+  }
+
+  .files-list__row,
+  #app-content tbody tr {
+    border-bottom: 1px solid var(--md-sys-color-outline-variant) !important;
+  }
+
+  .files-list__row:hover,
+  #app-content tbody tr:hover {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+  }
+
+  .files-list__row--active,
+  #app-content tbody tr.selected {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+  }
+
+  /* Cartes Dashboard & modales Nextcloud */
+  .dashboard-panel,
+  .panel--default,
+  .modal-container,
+  .nc-dialog,
+  .oc-dialog {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border: 1px solid var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-xl) !important;
+    box-shadow: var(--md-sys-elevation-1) !important;
+  }
+
+  .breadcrumb,
+  .files-controls,
+  #controls {
+    background: var(--md-sys-color-surface-container-low) !important;
+    border-bottom: 1px solid var(--md-sys-color-outline-variant) !important;
+  }
+
+  .breadcrumb a,
+  .breadcrumb__crumb {
+    color: var(--md-sys-color-on-surface) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  /* Boutons M3 Expressive Vue & Nouveau (+) */
+  .button-vue--vue-primary,
+  #controls .button.new,
+  button.primary,
+  input[type="submit"].primary {
+    background: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border: 0 !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+    font-weight: 600 !important;
+  }
+
+  .button-vue--vue-primary:hover,
+  #controls .button.new:hover {
+    background: var(--md-sys-color-primary-hover) !important;
+  }
+
+  .button-vue--vue-secondary {
+    background: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    border: 0 !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  .button-vue--vue-tertiary {
+    background: var(--md-sys-color-tertiary-container) !important;
+    color: var(--md-sys-color-on-tertiary-container) !important;
+    border: 0 !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+  }
+
+  body#body-login #login {
+    background: var(--lmu-surface) !important;
+    border: 1px solid var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-xl) !important;
+    box-shadow: var(--md-sys-elevation-1) !important;
+  }
+}
+
+@-moz-document domain("filesender.univ-lemans.fr") {
+  html,
+  body {
+    background: var(--md-sys-color-background) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    font-family: var(--md-sys-font) !important;
+  }
+
+  #wrap,
+  .box,
+  .core,
+  .upload_box,
+  .file_selector {
+    background: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border: 1px solid var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-xl) !important;
+  }
+
+  a.button,
+  button,
+  input[type="submit"],
+  .start_upload {
+    background: var(--md-sys-color-primary) !important;
+    color: var(--md-sys-color-on-primary) !important;
+    border: 0 !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+    min-height: 44px;
+    font-weight: 600 !important;
+  }
+}

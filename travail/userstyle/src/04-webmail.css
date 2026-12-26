@@ -1,0 +1,517 @@
+html,
+html.dark-mode,
+body:not(.iframe):not(#tinymce):not(.mce-content-body) {
+  background-color: var(--md-sys-color-background) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  font-family: var(--md-sys-font) !important;
+}
+
+/* Rail vertical gauche (#layout-menu) façon Gmail Navigation Rail M3 */
+#layout-menu,
+html.dark-mode #layout-menu,
+#taskmenu,
+#topline,
+#topnav {
+  background-color: var(--md-sys-color-surface-container-low) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border-color: var(--md-sys-color-outline-variant) !important;
+}
+
+#layout-menu {
+  border-right: 1px solid var(--md-sys-color-outline-variant) !important;
+}
+
+#layout-menu .popover-header,
+html.dark-mode #layout-menu .popover-header {
+  background: transparent !important;
+  border-bottom: 1px solid var(--md-sys-color-outline-variant) !important;
+  height: 58px !important;
+  line-height: 58px !important;
+}
+
+#taskmenu a,
+#taskbar a,
+#layout-menu a,
+html.dark-mode #taskmenu a {
+  color: var(--md-sys-color-on-surface-variant) !important;
+  background: transparent !important;
+  border-color: transparent !important;
+  border-radius: var(--md-sys-shape-pill) !important;
+  margin: 3px 4px !important;
+  padding: 6px 2px !important;
+  width: auto !important;
+  min-height: 44px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 2px !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  text-decoration: none !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+/* Bouton "Rédiger" = FAB Gmail Material 3 (arrondi 16px, tonal primaire) */
+#layout-menu #taskmenu a.compose,
+#taskmenu a.compose,
+#taskmenu a.button.compose,
+.floating-action-buttons a.button.compose {
+  background-color: var(--md-sys-color-primary-container) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+  border: 0 !important;
+  border-radius: 16px !important;
+  margin: 10px 6px 10px !important;
+  width: auto !important;
+  font-weight: 600 !important;
+  box-shadow: var(--md-sys-elevation-1) !important;
+}
+
+#layout-menu #taskmenu a.compose:hover,
+#taskmenu a.compose:hover,
+.floating-action-buttons a.button.compose:hover {
+  background-color: var(--md-sys-color-secondary-container) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+}
+
+#layout-menu #taskmenu a.compose::before,
+#taskmenu a.compose::before,
+.floating-action-buttons a.button.compose::before {
+  color: inherit !important;
+}
+
+#taskmenu a:hover,
+#taskbar a:hover,
+#layout-menu a:hover,
+#taskmenu a.selected,
+html.dark-mode #taskmenu a.selected,
+#taskbar a.button-selected,
+#layout-menu a[aria-current="page"] {
+  background-color: var(--md-sys-color-secondary-container) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+}
+
+#taskmenu .special-buttons,
+html.dark-mode #layout-menu .special-buttons {
+  background: var(--md-sys-color-surface-container-low) !important;
+  border-top: 1px solid var(--md-sys-color-outline-variant) !important;
+  padding: 6px 0 !important;
+  width: 100% !important;
+}
+
+#layout-menu .special-buttons a:not(:focus),
+html.dark-mode #layout-menu .special-buttons a:not(:focus) {
+  background: transparent !important;
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+#taskmenu a.logout,
+#taskmenu a.logout:hover {
+  color: var(--md-sys-color-error) !important;
+}
+
+/* Correction barre d'en-tête et toolbar (capture C : conserve 58px sans couper les libellés) */
+#layout > div > .header,
+html.dark-mode #layout > div > .header {
+  height: 58px !important;
+  min-height: 58px !important;
+  line-height: 58px !important;
+  background-color: var(--md-sys-color-surface-container-low) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border-bottom: 1px solid var(--md-sys-color-outline-variant) !important;
+}
+
+#layout > div > .footer,
+html.dark-mode #layout > div > .footer,
+.menu.pagenav,
+.menu.pagenav.pagenav-list,
+.menu.pagenav.pagenav-list + .navlist {
+  background-color: var(--md-sys-color-surface-container-low) !important;
+  color: var(--md-sys-color-on-surface-variant) !important;
+  border-top: 1px solid var(--md-sys-color-outline-variant) !important;
+}
+
+#layout > div > .header a.button,
+#layout > div > .footer a.button,
+html.dark-mode #layout > div > .header a.button,
+html.dark-mode #layout > div > .footer a.button,
+.menu.pagenav a {
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+[role="toolbar"],
+.toolbar,
+.menu.toolbar,
+#mailtoolbar,
+#messagetoolbar {
+  background: transparent !important;
+  border-bottom: 0 !important;
+}
+
+.menu.toolbar li {
+  height: 58px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+}
+
+.menu.toolbar a,
+html.dark-mode .menu.toolbar a,
+[role="toolbar"] a,
+[role="toolbar"] button,
+.toolbar a.button {
+  height: 50px !important;
+  min-height: 44px !important;
+  max-width: none !important;
+  width: auto !important;
+  padding: 4px 10px !important;
+  margin: 4px 2px !important;
+  line-height: 1.2 !important;
+  display: inline-flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 2px !important;
+  border-radius: var(--md-sys-shape-sm) !important;
+  color: var(--md-sys-color-on-surface-variant) !important;
+  background: transparent !important;
+  text-decoration: none !important;
+}
+
+.menu.toolbar a::before {
+  float: none !important;
+  margin: 0 !important;
+  height: auto !important;
+  line-height: 1.1 !important;
+}
+
+/* Icônes Papicons pour barres d'outils, navigation gauche et dossiers Roundcube */
+#taskmenu a::before,
+.floating-action-buttons a.button::before,
+.menu.toolbar a::before,
+.folderlist li.mailbox > a::before,
+.searchbar form::before {
+  content: "" !important;
+  display: inline-block !important;
+  width: 19px !important;
+  height: 19px !important;
+  flex: 0 0 auto !important;
+  background-color: currentColor !important;
+  -webkit-mask-image: var(--papicon-paper) !important;
+  mask-image: var(--papicon-paper) !important;
+  -webkit-mask-size: contain !important;
+  mask-size: contain !important;
+  -webkit-mask-repeat: no-repeat !important;
+  mask-repeat: no-repeat !important;
+  -webkit-mask-position: center !important;
+  mask-position: center !important;
+}
+
+#taskmenu a.compose::before,
+.floating-action-buttons a.button.compose::before { -webkit-mask-image: var(--papicon-pen-alt) !important; mask-image: var(--papicon-pen-alt) !important; }
+#taskmenu a.mail::before { -webkit-mask-image: var(--papicon-mail) !important; mask-image: var(--papicon-mail) !important; }
+#taskmenu a.contacts::before { -webkit-mask-image: var(--papicon-user) !important; mask-image: var(--papicon-user) !important; }
+#taskmenu a.settings::before { -webkit-mask-image: var(--papicon-gears) !important; mask-image: var(--papicon-gears) !important; }
+#taskmenu a.logout::before { -webkit-mask-image: var(--papicon-logout) !important; mask-image: var(--papicon-logout) !important; }
+#taskmenu a.theme-dark::before { -webkit-mask-image: var(--papicon-moon) !important; mask-image: var(--papicon-moon) !important; }
+#taskmenu a.theme-light::before { -webkit-mask-image: var(--papicon-sun) !important; mask-image: var(--papicon-sun) !important; }
+#taskmenu a.ent::before,
+#taskmenu a[href*="ent"]::before { -webkit-mask-image: var(--papicon-graduation-hat) !important; mask-image: var(--papicon-graduation-hat) !important; }
+
+.folderlist li.mailbox > a::before { width: 17px !important; height: 17px !important; -webkit-mask-image: var(--papicon-folder) !important; mask-image: var(--papicon-folder) !important; }
+.folderlist li.mailbox.inbox > a::before { -webkit-mask-image: var(--papicon-mail) !important; mask-image: var(--papicon-mail) !important; }
+.folderlist li.mailbox.drafts > a::before { -webkit-mask-image: var(--papicon-pen) !important; mask-image: var(--papicon-pen) !important; }
+.folderlist li.mailbox.sent > a::before { -webkit-mask-image: var(--papicon-arrow-right-up-box) !important; mask-image: var(--papicon-arrow-right-up-box) !important; }
+.folderlist li.mailbox.junk > a::before { -webkit-mask-image: var(--papicon-alert-triangle) !important; mask-image: var(--papicon-alert-triangle) !important; }
+.folderlist li.mailbox.trash > a::before { -webkit-mask-image: var(--papicon-trash) !important; mask-image: var(--papicon-trash) !important; }
+.folderlist li.mailbox.archive > a::before { -webkit-mask-image: var(--papicon-archive) !important; mask-image: var(--papicon-archive) !important; }
+
+.menu.toolbar a.select::before { -webkit-mask-image: var(--papicon-check) !important; mask-image: var(--papicon-check) !important; }
+.menu.toolbar a.threads::before { -webkit-mask-image: var(--papicon-text-bubble) !important; mask-image: var(--papicon-text-bubble) !important; }
+.menu.toolbar a.options::before { -webkit-mask-image: var(--papicon-gears) !important; mask-image: var(--papicon-gears) !important; }
+.menu.toolbar a.checkmail::before,
+.menu.toolbar a.refresh::before { -webkit-mask-image: var(--papicon-sparkles) !important; mask-image: var(--papicon-sparkles) !important; }
+.menu.toolbar a.reply::before { -webkit-mask-image: var(--papicon-arrow-left) !important; mask-image: var(--papicon-arrow-left) !important; }
+.menu.toolbar a.reply-all::before { -webkit-mask-image: var(--papicon-arrow-left-box) !important; mask-image: var(--papicon-arrow-left-box) !important; }
+.menu.toolbar a.forward::before { -webkit-mask-image: var(--papicon-arrow-right) !important; mask-image: var(--papicon-arrow-right) !important; }
+.menu.toolbar a.delete::before { -webkit-mask-image: var(--papicon-trash) !important; mask-image: var(--papicon-trash) !important; }
+.menu.toolbar a.junk::before { -webkit-mask-image: var(--papicon-alert-triangle) !important; mask-image: var(--papicon-alert-triangle) !important; }
+.menu.toolbar a.mark::before { -webkit-mask-image: var(--papicon-bookmark) !important; mask-image: var(--papicon-bookmark) !important; }
+.menu.toolbar a.more::before { -webkit-mask-image: var(--papicon-menu) !important; mask-image: var(--papicon-menu) !important; }
+.searchbar form::before { width: 16px !important; height: 16px !important; -webkit-mask-image: var(--papicon-search) !important; mask-image: var(--papicon-search) !important; }
+
+.menu.toolbar a:hover:not(.disabled),
+[role="toolbar"] a:hover:not(.disabled),
+[role="toolbar"] button:hover:not(:disabled),
+.toolbar a.button:hover:not(.disabled) {
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+/* Barre de recherche pilule M3 */
+.searchbar,
+html.dark-mode .searchbar {
+  height: 42px !important;
+  min-height: 42px !important;
+  line-height: 42px !important;
+  margin: 0 !important;
+  padding: 0 14px !important;
+  border-radius: var(--md-sys-shape-pill) !important;
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.searchbar form,
+html.dark-mode .searchbar form {
+  border-radius: var(--md-sys-shape-pill) !important;
+}
+
+.searchbar input,
+.searchbar form::before,
+.searchbar a {
+  color: var(--md-sys-color-on-surface) !important;
+  background: transparent !important;
+  border-color: transparent !important;
+}
+
+.searchbar input::placeholder {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+/* Panneaux principaux harmonisés (plus de cassure noir pur à droite) */
+#layout-sidebar,
+#mailboxcontainer,
+.uibox,
+.boxcontent {
+  background-color: var(--md-sys-color-surface-container-low) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border-color: var(--md-sys-color-outline-variant) !important;
+}
+
+#layout-list,
+#messagelistcontainer,
+#mailview-left {
+  background-color: var(--lmu-surface) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border-color: var(--md-sys-color-outline-variant) !important;
+}
+
+#layout-content,
+#mailview-right {
+  background-color: var(--md-sys-color-surface) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border-color: var(--md-sys-color-outline-variant) !important;
+}
+
+/* Liste des dossiers façon Gmail Drawer M3 : icône à gauche, libellé à gauche, pilule 9999px */
+#mailboxlist li,
+ul.listing li {
+  border-bottom: 0 !important;
+}
+
+#mailboxlist li > a,
+.folderlist li > a,
+ul.listing li > a {
+  min-height: 36px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 10px !important;
+  text-align: left !important;
+  line-height: 1.3 !important;
+  margin: 2px 8px !important;
+  padding: 6px 46px 6px 14px !important;
+  border-radius: var(--md-sys-shape-pill) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  position: relative !important;
+}
+
+#mailboxlist li > a::before,
+.folderlist li > a::before {
+  float: none !important;
+  flex: 0 0 auto !important;
+  margin: 0 !important;
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.folderlist li.mailbox .unreadcount,
+html.dark-mode .folderlist li.mailbox .unreadcount {
+  position: absolute !important;
+  right: 10px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  margin: 0 !important;
+  padding: 1px 8px !important;
+  min-width: 22px !important;
+  line-height: 18px !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  border-radius: var(--md-sys-shape-pill) !important;
+  background-color: var(--md-sys-color-tertiary-container) !important;
+  color: var(--md-sys-color-on-tertiary-container) !important;
+  border: 0 !important;
+}
+
+#mailboxlist li > a:hover,
+ul.listing li > a:hover {
+  background-color: var(--md-sys-color-surface-container-high) !important;
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+#mailboxlist li.selected > a,
+.folderlist li.selected > a,
+ul.listing li.selected > a,
+ul.listing li[aria-selected="true"] > a {
+  background-color: var(--md-sys-color-secondary-container) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+  font-weight: 600 !important;
+}
+
+#mailboxlist li.selected > a::before,
+.folderlist li.selected > a::before {
+  color: var(--md-sys-color-on-secondary-container) !important;
+}
+
+.folderlist li.mailbox.selected > a > .unreadcount,
+.folderlist li.mailbox.recent > a > .unreadcount {
+  background-color: var(--md-sys-color-primary) !important;
+  color: var(--md-sys-color-on-primary) !important;
+}
+
+/* Liste des messages : sélection douce sans bordure bleue agressive (capture C) */
+table.records-table,
+table.messagelist,
+table.headers-table,
+table.propform {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  background-color: var(--lmu-surface) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  font-variant-numeric: tabular-nums;
+}
+
+table.records-table thead th,
+table.messagelist thead th {
+  background: var(--md-sys-color-surface-container) !important;
+  color: var(--md-sys-color-on-surface-variant) !important;
+  border-bottom: 1px solid var(--md-sys-color-outline-variant) !important;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+table.records-table tbody tr,
+table.messagelist tbody tr {
+  background-color: var(--lmu-surface) !important;
+  border-bottom: 1px solid var(--md-sys-color-outline-variant) !important;
+  outline: none !important;
+}
+
+table.records-table tbody tr:hover,
+table.messagelist tbody tr:hover {
+  background-color: var(--md-sys-color-surface-container-high) !important;
+}
+
+table.records-table tbody tr.selected,
+table.records-table tbody tr[aria-selected="true"],
+table.messagelist tbody tr.selected,
+table.messagelist tbody tr[aria-selected="true"],
+table.messagelist tbody tr:focus,
+table.messagelist tbody tr:focus-within {
+  background-color: var(--md-sys-color-secondary-container) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+  border-color: var(--md-sys-color-outline-variant) !important;
+  outline: none !important;
+  box-shadow: inset 3px 0 0 var(--md-sys-color-primary) !important;
+}
+
+table.records-table tbody tr.selected td,
+table.messagelist tbody tr.selected td,
+table.messagelist tbody tr.selected a {
+  background-color: transparent !important;
+  border-color: var(--md-sys-color-outline-variant) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+  outline: none !important;
+}
+
+table.records-table tbody td,
+table.messagelist tbody td {
+  padding: 10px 12px !important;
+  border-color: var(--md-sys-color-outline-variant) !important;
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+table.messagelist td.subject span.fromto,
+table.messagelist td.subject span.date {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+table.messagelist tr.unread td.subject span.subject a,
+table.messagelist tr.unread td.subject a {
+  color: var(--md-sys-color-on-surface) !important;
+  font-weight: 700 !important;
+}
+
+table.messagelist tr:not(.flagged):not(.deleted) td.subject span.msgicon.status.unread::before {
+  color: var(--md-sys-color-tertiary) !important;
+}
+
+/* Lecture, rédaction, popovers et modales */
+#message-header,
+.message-header,
+#messageheader,
+#compose-content .compose-headers {
+  background: var(--md-sys-color-surface-container-low) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border-bottom: 1px solid var(--md-sys-color-outline-variant) !important;
+}
+
+.popover,
+.ui-dialog,
+.ui-dialog .ui-dialog-content,
+.ui-dialog .ui-dialog-buttonpane {
+  background: var(--md-sys-color-surface-container-highest) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border-color: var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-lg) !important;
+  box-shadow: var(--md-sys-elevation-1) !important;
+}
+
+.popover .menu li a {
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.popover .menu li a:hover {
+  background: var(--md-sys-color-secondary-container) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+}
+
+/* Filigrane watermark.html aligné automatiquement avec le thème clair/sombre de l'appareil */
+html body:empty {
+  background-color: var(--md-sys-color-surface) !important;
+}
+
+@media (prefers-color-scheme: light) {
+  html body:empty::before {
+    background: rgba(248, 250, 247, 0.85) !important;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not(.dark-mode) body:empty::before,
+  html.dark-mode body:empty::before {
+    background: rgba(17, 20, 18, 0.82) !important;
+  }
+}
+
+/* Préserve un fond papier clair lisible pour les e-mails HTML et l'éditeur */
+html.iframe,
+body.iframe,
+#messagebody,
+.message-part,
+.message-htmlpart,
+body#tinymce,
+body.mce-content-body {
+  background-color: #ffffff !important;
+  color: #191c1a !important;
+}

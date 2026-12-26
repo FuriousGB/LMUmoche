@@ -1,0 +1,316 @@
+html body {
+  background-color: var(--lmu-bg) !important;
+  color: var(--lmu-text) !important;
+  font-family: var(--lmu-font-sans) !important;
+}
+
+nav.navbar[role="navigation"],
+nav.navbar.fixed-top {
+  background: var(--lmu-surface) !important;
+  color: var(--lmu-text) !important;
+  border-bottom: 1px solid var(--lmu-border) !important;
+  box-shadow: none !important;
+}
+
+nav.navbar .nav-link,
+nav.navbar .dropdown-toggle,
+.moremenu .nav-link {
+  color: var(--lmu-text) !important;
+  border-radius: var(--lmu-radius-sm);
+}
+
+nav.navbar .nav-link:hover,
+nav.navbar .nav-link.active,
+.moremenu .nav-link.active,
+.moremenu .nav-link:hover {
+  background: var(--lmu-subtle) !important;
+  color: var(--lmu-accent) !important;
+}
+
+/* Passerelle de connexion UMTICE (#page-home-login) */
+#page-home-login {
+  padding: clamp(16px, 4vw, 36px) 16px !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+#page-home-login .row,
+#page-home-login [class*="col-"] {
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  box-sizing: border-box !important;
+}
+
+#page-home-login .row.justify-content-center {
+  display: flex !important;
+  justify-content: center !important;
+}
+
+#page-home-login .card {
+  width: 100% !important;
+  max-width: 480px !important;
+  margin: 0 auto !important;
+  background: var(--lmu-surface) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  border-radius: var(--md-sys-shape-xl) !important;
+  box-shadow: var(--md-sys-elevation-1) !important;
+  overflow: hidden;
+  box-sizing: border-box !important;
+}
+
+#page-home-login .card-body h2,
+#page-home-login .card-body h3,
+#page-home-login .card-body p,
+#page-home-login .card-body a.btn {
+  white-space: normal !important;
+  word-break: break-word;
+}
+
+#page-home-login .logo-platform {
+  background: var(--md-sys-color-surface-container-low) !important;
+  padding: 24px 20px !important;
+  border-bottom: 1px solid var(--md-sys-color-outline-variant) !important;
+}
+
+@media (prefers-color-scheme: light) {
+  #page-home-login .logo-platform img[src*="blanc" i] {
+    filter: brightness(0) saturate(100%) opacity(0.86);
+  }
+}
+
+#page-home-login .logo-platform img {
+  max-height: 50px;
+  width: auto;
+}
+
+#page-home-login .card-body {
+  padding: clamp(20px, 4vw, 32px) !important;
+}
+
+#page-home-login .card-body h2,
+#page-home-login .card-body h3 {
+  color: var(--lmu-text) !important;
+  letter-spacing: -0.02em;
+}
+
+#page-home-login .card-body .button-connect-login {
+  margin-bottom: 12px;
+}
+
+/* Supprime les grosses ombres floues et border-radius: 3rem de lemansboost -> bouton pilule Material 3 */
+#page-home-login .card-body .button-connect-UM a.btn-primary,
+.pagelayout-login .card-body .button-connect-UM a {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  width: 100%;
+  min-height: 48px !important;
+  margin-top: 16px !important;
+  padding: 10px 20px !important;
+  border-radius: var(--md-sys-shape-pill) !important;
+  border: 0 !important;
+  background: var(--md-sys-color-primary) !important;
+  color: var(--md-sys-color-on-primary) !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+}
+
+#page-home-login .card-body .button-connect-UM a.btn-primary:hover,
+.pagelayout-login .card-body .button-connect-UM a:hover {
+  background: var(--md-sys-color-primary-hover) !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  #page-home-login .card-body .button-connect-UM a img {
+    filter: brightness(0) opacity(0.88);
+  }
+}
+
+#page-home-login .card-body .button-connect-UM a img {
+  height: 1.5rem !important;
+  width: auto !important;
+  margin-left: 4px !important;
+}
+
+#page-home-login .card-body .button-connect-colours a.btn,
+.pagelayout-login .card-body .button-connect-colours a {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  width: 100%;
+  min-height: 48px !important;
+  padding: 10px 20px !important;
+  border-radius: var(--md-sys-shape-pill) !important;
+  border: 1px solid var(--md-sys-color-outline-variant) !important;
+  background: var(--md-sys-color-surface-container-low) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+}
+
+#page-home-login .card-body .button-connect-colours a:hover {
+  background: var(--lmu-subtle) !important;
+}
+
+#page-home-login .card-body .button-connect-colours a img {
+  height: 1.6rem !important;
+  width: auto !important;
+  background: var(--lmu-logo-plate);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+#page-home-login .btn-secondary,
+#page-home-login #guestlogin button[type="submit"] {
+  min-height: 44px;
+  border-radius: var(--lmu-radius-md) !important;
+  border: 1px solid var(--lmu-border-strong) !important;
+  background: var(--lmu-subtle) !important;
+  color: var(--lmu-text) !important;
+  font-weight: 600;
+  box-shadow: none !important;
+}
+
+#page-home-login .btn-secondary:hover,
+#page-home-login #guestlogin button[type="submit"]:hover {
+  background: var(--lmu-hover) !important;
+}
+
+/* Vues internes UMTICE & EAD (cours, navigation, tiroirs, notes, devoirs, quiz) */
+#page,
+#page-wrapper,
+#topofscroll {
+  background-color: var(--lmu-bg) !important;
+  color: var(--lmu-text) !important;
+}
+
+#page-header,
+.secondary-navigation {
+  background-color: var(--lmu-bg) !important;
+  color: var(--lmu-text) !important;
+  border-color: var(--lmu-border) !important;
+}
+
+#region-main {
+  background: var(--lmu-surface) !important;
+  color: var(--lmu-text) !important;
+  border: 1px solid var(--lmu-border) !important;
+  border-radius: var(--lmu-radius-lg) !important;
+  box-shadow: var(--lmu-shadow) !important;
+}
+
+.drawer,
+[data-region="drawer"],
+[data-region="right-hand-drawer"] {
+  background: var(--lmu-surface) !important;
+  color: var(--lmu-text) !important;
+  border-color: var(--lmu-border) !important;
+}
+
+.courseindex .courseindex-item,
+.courseindex .courseindex-item .courseindex-link {
+  color: var(--lmu-text) !important;
+  border-radius: var(--lmu-radius-sm);
+}
+
+.courseindex .courseindex-item:hover,
+.courseindex .courseindex-item.pageitem {
+  background-color: var(--md-sys-color-primary-container) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+}
+
+.block,
+.dashboard-card,
+.coursebox,
+.activity-item,
+.forumpost,
+.que .content,
+.submissionstatustable {
+  background: var(--lmu-surface) !important;
+  color: var(--lmu-text) !important;
+  border: 1px solid var(--lmu-border) !important;
+  border-radius: var(--lmu-radius-md) !important;
+  box-shadow: none !important;
+}
+
+.course-section,
+.section.main {
+  background: var(--lmu-bg) !important;
+  border: 1px solid var(--lmu-border) !important;
+  border-radius: var(--lmu-radius-md) !important;
+}
+
+.generaltable,
+table.user-grade {
+  background-color: var(--lmu-surface) !important;
+  color: var(--lmu-text) !important;
+  border-color: var(--lmu-border) !important;
+}
+
+.generaltable th,
+.generaltable td,
+table.user-grade th,
+table.user-grade td {
+  background-color: transparent !important;
+  color: var(--lmu-text) !important;
+  border-color: var(--lmu-border) !important;
+}
+
+.generaltable thead th,
+table.user-grade thead th {
+  background-color: var(--lmu-subtle) !important;
+  color: var(--lmu-text-muted) !important;
+}
+
+.btn-primary,
+button.btn-primary,
+a.btn-primary {
+  background-color: var(--lmu-accent) !important;
+  color: var(--lmu-on-accent) !important;
+  border-color: transparent !important;
+  border-radius: var(--lmu-radius-md) !important;
+  box-shadow: none !important;
+}
+
+.btn-primary:hover,
+button.btn-primary:hover,
+a.btn-primary:hover {
+  background-color: var(--lmu-accent-hover) !important;
+  color: var(--lmu-on-accent) !important;
+}
+
+footer#page-footer,
+footer#page-footer.bg-dark {
+  background: var(--lmu-header) !important;
+  color: var(--lmu-header-muted) !important;
+  border-top: 1px solid var(--lmu-header-border) !important;
+}
+
+footer#page-footer h5,
+footer#page-footer h6,
+footer#page-footer p,
+footer#page-footer .logininfo {
+  color: var(--lmu-header-muted) !important;
+}
+
+footer#page-footer .logo-si img {
+  background: var(--lmu-logo-plate);
+  padding: 6px 10px;
+  border-radius: var(--lmu-radius-sm);
+  max-height: 44px;
+  width: auto;
+  margin-bottom: 6px;
+}
+
+footer#page-footer a {
+  color: var(--lmu-header-text) !important;
+}

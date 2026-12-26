@@ -1,0 +1,276 @@
+@-moz-document domain("univ-lemans.fr") {
+  /* Socle universel Vaadin 7/8 Valo (MonDossierWeb, eCandidat, PStage, etc.) */
+  .v-app,
+  .v-ui,
+  .v-ui > .v-widget,
+  .v-app .valo-content,
+  .v-app .v-scrollable,
+  .v-app .v-view {
+    background-color: var(--lmu-bg) !important;
+    color: var(--lmu-text) !important;
+    font-family: var(--lmu-font-sans) !important;
+  }
+
+  .v-app .valo-menu,
+  .v-app .valo-menu-part,
+  .v-app .valo-menu-title,
+  .v-app .valo-menu-subtitle {
+    background-color: var(--lmu-header) !important;
+    background-image: none !important;
+    color: var(--lmu-header-text) !important;
+    border-color: var(--lmu-header-border) !important;
+  }
+
+  .v-app .valo-menu {
+    border-right: 1px solid var(--lmu-header-border) !important;
+  }
+
+  .v-app .valo-menu-title {
+    border-bottom: 1px solid var(--lmu-header-border) !important;
+    text-shadow: none !important;
+  }
+
+  .v-app .valo-menu-item {
+    color: var(--md-sys-color-on-surface-variant) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+    margin: 2px 10px !important;
+    padding: 8px 14px !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  .v-app .valo-menu-item:hover {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+    color: var(--md-sys-color-on-surface) !important;
+  }
+
+  .v-app .valo-menu-item.selected {
+    background-color: var(--md-sys-color-secondary-container) !important;
+    color: var(--md-sys-color-on-secondary-container) !important;
+    font-weight: 600 !important;
+  }
+
+  .v-app .valo-menu-divider {
+    border-color: var(--lmu-header-border) !important;
+    color: var(--lmu-header-muted) !important;
+  }
+
+  /* Panneaux et bandeaux gris #666 d'origine façon cartes Material 3 */
+  .v-app .v-panel {
+    background-color: var(--lmu-surface) !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border: 1px solid var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-lg) !important;
+    box-shadow: var(--md-sys-elevation-1) !important;
+    overflow: hidden !important;
+  }
+
+  .v-app .v-panel-caption {
+    background-color: var(--md-sys-color-surface-container-high) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border-bottom: 1px solid var(--md-sys-color-outline-variant) !important;
+    font-family: var(--md-sys-font) !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+    padding: 10px 16px !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+  }
+
+  .v-app .v-panel-content,
+  .v-app .v-panel-deco {
+    background-color: var(--lmu-surface) !important;
+    color: var(--lmu-text) !important;
+    border-color: var(--lmu-border) !important;
+  }
+
+  .v-app .v-label,
+  .v-app .v-label-h1,
+  .v-app .v-label-h2,
+  .v-app .v-label-h3,
+  .v-app .v-label-colored,
+  .v-app .v-captiontext {
+    color: var(--lmu-text) !important;
+    font-family: var(--lmu-font-sans) !important;
+  }
+
+  .v-app .v-link a,
+  .v-app a {
+    color: var(--lmu-accent) !important;
+  }
+
+  /* Tableaux et grilles Vaadin */
+  .v-app .v-table,
+  .v-app .v-table-body,
+  .v-app .v-table-row,
+  .v-app .v-grid,
+  .v-app .v-grid-tablewrapper,
+  .v-app .v-grid-row {
+    background-color: var(--lmu-surface) !important;
+    color: var(--lmu-text) !important;
+    border-color: var(--lmu-border) !important;
+  }
+
+  .v-app .v-table-row-odd,
+  .v-app .v-grid-row-stripe > td {
+    background-color: var(--lmu-bg) !important;
+  }
+
+  .v-app .v-table-header-wrap,
+  .v-app .v-grid-header th {
+    background-color: var(--lmu-subtle) !important;
+    background-image: none !important;
+    color: var(--lmu-text-muted) !important;
+    border-color: var(--lmu-border) !important;
+    font-weight: 600 !important;
+  }
+
+  .v-app .v-table-cell-content,
+  .v-app .v-grid-cell {
+    border-color: var(--lmu-border) !important;
+    color: var(--lmu-text) !important;
+  }
+
+  .v-app .v-table-row.v-selected,
+  .v-app .v-grid-row-selected > td {
+    background-color: var(--lmu-accent-subtle) !important;
+    color: var(--lmu-accent) !important;
+  }
+
+  /* Boutons, champs, onglets et fenêtres Vaadin */
+  .v-app .v-button,
+  .v-window .v-button {
+    background: var(--md-sys-color-surface-container) !important;
+    background-image: none !important;
+    color: var(--md-sys-color-on-surface) !important;
+    border: 1px solid var(--md-sys-color-outline-variant) !important;
+    border-radius: var(--md-sys-shape-pill) !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  .v-app .v-button:hover,
+  .v-window .v-button:hover {
+    background: var(--lmu-hover) !important;
+  }
+
+  .v-app .v-button-primary,
+  .v-app .v-button-friendly,
+  .v-window .v-button-primary {
+    background: var(--lmu-accent) !important;
+    color: var(--lmu-on-accent) !important;
+    border-color: transparent !important;
+  }
+
+  .v-app .v-button-primary:hover,
+  .v-app .v-button-friendly:hover {
+    background: var(--lmu-accent-hover) !important;
+  }
+
+  .v-app .v-button-danger {
+    background: var(--lmu-danger-bg) !important;
+    color: var(--lmu-danger) !important;
+    border-color: var(--lmu-danger-border) !important;
+  }
+
+  .v-app .v-button-link {
+    background: transparent !important;
+    border-color: transparent !important;
+    color: var(--lmu-accent) !important;
+  }
+
+  .v-app .v-textfield,
+  .v-app .v-textarea,
+  .v-app .v-filterselect-input,
+  .v-app .v-datefield-textfield,
+  .v-window .v-textfield,
+  .v-window .v-textarea {
+    background: var(--lmu-input-bg) !important;
+    color: var(--lmu-text) !important;
+    border: 1px solid var(--lmu-border-strong) !important;
+    border-radius: var(--lmu-radius-sm) !important;
+    box-shadow: none !important;
+  }
+
+  .v-app .v-tabsheet-tabitemcell .v-caption,
+  .v-app .v-tabsheet-tabitem {
+    color: var(--lmu-text-muted) !important;
+    border-color: var(--lmu-border) !important;
+  }
+
+  .v-app .v-tabsheet-tabitem-selected .v-caption {
+    color: var(--lmu-accent) !important;
+    border-bottom-color: var(--lmu-accent) !important;
+  }
+
+  .v-window,
+  .v-window-outerheader,
+  .v-window-header,
+  .v-window-contents,
+  .v-filterselect-suggestpopup,
+  .v-contextmenu,
+  .v-menubar-popup {
+    background: var(--lmu-surface-elevated) !important;
+    color: var(--lmu-text) !important;
+    border: 1px solid var(--lmu-border) !important;
+    border-radius: var(--lmu-radius-md) !important;
+    box-shadow: var(--lmu-shadow) !important;
+  }
+
+  .v-Notification {
+    background: var(--lmu-surface-elevated) !important;
+    color: var(--lmu-text) !important;
+    border: 1px solid var(--lmu-border-strong) !important;
+    border-radius: var(--lmu-radius-md) !important;
+    box-shadow: var(--lmu-shadow) !important;
+  }
+
+  /* Évite que les libellés de boutons disparaissent sous 800 px sur eCandidat */
+  .v-ui.valo-menu-responsive[width-range~="0-800px"] .v-button:not(.v-button-link) .v-button-caption {
+    display: inline !important;
+  }
+}
+
+@-moz-document domain("mondossierweb.univ-lemans.fr"), domain("mdw.univ-lemans.fr"), domain("ecandidat.univ-lemans.fr"), domain("pstage.univ-lemans.fr"), domain("ent-etudiant.univ-lemans.fr") {
+  /* Corrige le bandeau supérieur noir avec logo et titre bleu foncé illisibles (capture 3) */
+  html,
+  body {
+    background-color: var(--lmu-bg) !important;
+    color: var(--lmu-text) !important;
+    font-family: var(--lmu-font-sans) !important;
+  }
+
+  body > header,
+  body > [id*="header" i],
+  body > [class*="header" i],
+  body > [class*="bandeau" i],
+  body > [class*="entete" i],
+  #portalPageHeader,
+  .esup-header {
+    background: var(--lmu-surface) !important;
+    color: var(--lmu-text) !important;
+    border-bottom: 1px solid var(--lmu-border) !important;
+    box-shadow: none !important;
+  }
+
+  body > header *,
+  body > [id*="header" i] *,
+  body > [class*="header" i] *,
+  body > [class*="bandeau" i] *,
+  body > [class*="entete" i] *,
+  #portalPageHeader *,
+  .esup-header * {
+    color: var(--lmu-text) !important;
+    font-family: var(--lmu-font-sans) !important;
+  }
+
+  body > nav,
+  body > [class*="barre" i],
+  body > [class*="menu" i]:not(.valo-menu) {
+    background: var(--lmu-subtle) !important;
+    color: var(--lmu-text) !important;
+    border-bottom: 1px solid var(--lmu-border) !important;
+  }
+}

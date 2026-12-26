@@ -1,0 +1,175 @@
+/* ==========================================================================
+   LMU Redesign V7 — CAS SSO (cas.univ-lemans.fr — Palier B)
+   Carte centree max-width 420px, #fm1 100% intact, bordure champs corrigee
+   ========================================================================== */
+
+@-moz-document domain("cas.univ-lemans.fr") {
+  html body.login.mdc-typography {
+    background: var(--lmu-bg) !important;
+    color: var(--lmu-text) !important;
+  }
+
+  html body.login.mdc-typography #content,
+  html body.login.mdc-typography #column-left {
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  html body.login.mdc-typography #loginForm.login-section {
+    background: var(--lmu-surface) !important;
+    border: 1px solid var(--lmu-border) !important;
+    border-radius: var(--lmu-radius-xl) !important;
+    box-shadow: none !important;
+  }
+
+  html body.login.mdc-typography #column-left {
+    max-width: 420px;
+    padding: var(--lmu-space-8);
+    margin-inline: auto;
+  }
+
+  html body.login.mdc-typography .logo {
+    border-radius: var(--lmu-radius-sm);
+    background: transparent;
+  }
+
+  /* Champs Material : correction bordure rouge au survol */
+  html body.login.mdc-typography #fm1 .mdc-text-field--outlined {
+    background-color: var(--lmu-input-bg) !important;
+    border-radius: var(--lmu-radius-md) !important;
+  }
+
+  html body.login.mdc-typography #fm1 .mdc-notched-outline__leading,
+  html body.login.mdc-typography #fm1 .mdc-notched-outline__notch,
+  html body.login.mdc-typography #fm1 .mdc-notched-outline__trailing {
+    border-color: var(--lmu-border-strong) !important;
+  }
+
+  html body.login.mdc-typography #fm1 .mdc-text-field--outlined:not(.mdc-text-field--disabled):not(.mdc-text-field--focused):hover .mdc-notched-outline__leading,
+  html body.login.mdc-typography #fm1 .mdc-text-field--outlined:not(.mdc-text-field--disabled):not(.mdc-text-field--focused):hover .mdc-notched-outline__notch,
+  html body.login.mdc-typography #fm1 .mdc-text-field--outlined:not(.mdc-text-field--disabled):not(.mdc-text-field--focused):hover .mdc-notched-outline__trailing {
+    border-color: var(--lmu-text-muted) !important;
+  }
+
+  html body.login.mdc-typography #fm1 .mdc-text-field--focused .mdc-notched-outline__leading,
+  html body.login.mdc-typography #fm1 .mdc-text-field--focused .mdc-notched-outline__notch,
+  html body.login.mdc-typography #fm1 .mdc-text-field--focused .mdc-notched-outline__trailing {
+    border-color: var(--lmu-primary) !important;
+  }
+
+  html body.login.mdc-typography #fm1 .mdc-floating-label {
+    color: var(--lmu-text-muted) !important;
+  }
+
+  html body.login.mdc-typography #fm1 .mdc-text-field--focused .mdc-floating-label {
+    color: var(--lmu-primary) !important;
+  }
+
+  html body.login.mdc-typography #fm1 input.mdc-text-field__input,
+  html body.login.mdc-typography #fm1 .mdc-text-field__input {
+    color: var(--lmu-text) !important;
+    caret-color: var(--lmu-primary) !important;
+    background: transparent !important;
+  }
+
+  html body.login.mdc-typography #fm1 input:-webkit-autofill {
+    -webkit-text-fill-color: var(--lmu-text) !important;
+    -webkit-box-shadow: 0 0 0 100px var(--lmu-input-bg) inset !important;
+  }
+
+  html body.login.mdc-typography .reveal-password,
+  html body.login.mdc-typography .mdc-text-field__icon {
+    color: var(--lmu-text-muted) !important;
+  }
+
+  html body.login.mdc-typography .reveal-password:hover {
+    color: var(--lmu-primary) !important;
+  }
+
+  html body.login.mdc-typography .mdc-switch .mdc-switch__track {
+    background-color: var(--lmu-surface-subtle) !important;
+    border: 1px solid var(--lmu-border-strong) !important;
+    border-radius: var(--lmu-radius-pill) !important;
+  }
+
+  html body.login.mdc-typography .mdc-switch--selected .mdc-switch__track,
+  html body.login.mdc-typography .mdc-switch[aria-checked="true"] .mdc-switch__track {
+    background-color: var(--lmu-primary-soft) !important;
+    border-color: var(--lmu-primary) !important;
+  }
+
+  html body.login.mdc-typography .mdc-switch .mdc-switch__handle {
+    background-color: var(--lmu-surface) !important;
+    border: 1px solid var(--lmu-border-strong) !important;
+  }
+
+  html body.login.mdc-typography .mdc-switch--selected .mdc-switch__handle,
+  html body.login.mdc-typography .mdc-switch[aria-checked="true"] .mdc-switch__handle {
+    background-color: var(--lmu-primary) !important;
+  }
+
+  html body.login.mdc-typography #rememberMeButtonLabel {
+    color: var(--lmu-text) !important;
+  }
+
+  /* CTA primaire large pilule */
+  html body.login.mdc-typography #submitBtn.mdc-button--raised,
+  html body.login.mdc-typography input.mdc-button.mdc-button--raised.transportInput {
+    border-radius: var(--lmu-radius-pill) !important;
+    padding-inline: var(--lmu-space-6);
+    background: var(--lmu-primary) !important;
+    color: var(--lmu-on-primary) !important;
+    box-shadow: none !important;
+  }
+
+  html body.login.mdc-typography #submitBtn.mdc-button--raised:hover:not(:disabled),
+  html body.login.mdc-typography input.mdc-button.mdc-button--raised.transportInput:hover:not(:disabled) {
+    background: var(--lmu-primary-hover) !important;
+  }
+
+  html body.login.mdc-typography #submitBtn.mdc-button--raised:active:not(:disabled) {
+    background: var(--lmu-primary-active) !important;
+  }
+
+  /* Liens secondaires */
+  html body.login.mdc-typography #pmlinks {
+    border-top-color: var(--lmu-border);
+  }
+
+  html body.login.mdc-typography #pmlinks a {
+    border: 1px solid var(--lmu-border-strong) !important;
+    border-radius: var(--lmu-radius-md) !important;
+    background: var(--lmu-surface) !important;
+    color: var(--lmu-link) !important;
+    text-decoration: none !important;
+  }
+
+  html body.login.mdc-typography #pmlinks a:hover {
+    background: var(--lmu-surface-subtle) !important;
+    border-color: var(--lmu-primary) !important;
+    text-decoration: none !important;
+  }
+
+  html body.login.mdc-typography #sidebar {
+    border: 1px solid var(--lmu-border) !important;
+    border-radius: var(--lmu-radius-md);
+    background: var(--lmu-surface-subtle) !important;
+    color: var(--lmu-text-muted) !important;
+  }
+
+  html body.login.mdc-typography #sidebar a {
+    color: var(--lmu-link) !important;
+  }
+
+  html body.login.mdc-typography #loginErrorsPanel.banner-danger,
+  html body.login.mdc-typography #msg.errors {
+    border: 1px solid var(--lmu-danger) !important;
+    border-radius: var(--lmu-radius-md) !important;
+    background: var(--lmu-danger-soft) !important;
+    color: var(--md-sys-color-on-error-container) !important;
+  }
+
+  html body.login.mdc-typography .mdc-text-field-helper-line .mdc-text-field-helper-text--validation-msg {
+    color: var(--lmu-danger) !important;
+  }
+}

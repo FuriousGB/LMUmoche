@@ -1,0 +1,211 @@
+/* ==========================================================================
+   LMU Redesign V6 — Papicons (MIT) sans modification de mise en page
+   Technique neutre : conserve les metriques du glyphe, masque sur currentColor
+   ========================================================================== */
+
+:is(
+  i.fa, i.fas, i.far, i.fal, i.fad, i.fa-solid, i.fa-regular, i.fa-light,
+  span.fa, span.fas, span.far, span.fa-solid, span.fa-regular,
+  i.mdi, span.mdi,
+  span.icon, i.icon
+):is(
+  .fa-search, .fa-magnifying-glass, .mdi-magnify, .icon-search,
+  .fa-home, .fa-house, .mdi-home, .mdi-home-outline, .icon-home,
+  .fa-bars, .fa-navicon, .mdi-menu,
+  .fa-user, .fa-user-circle, .mdi-account, .mdi-account-circle, .icon-users,
+  .fa-envelope, .fa-envelope-open, .mdi-email, .mdi-email-outline,
+  .fa-calendar, .fa-calendar-alt, .fa-calendar-days, .mdi-calendar,
+  .fa-clock, .fa-clock-o, .mdi-clock-outline, .mdi-clock,
+  .fa-cog, .fa-cogs, .fa-gear, .fa-gears, .mdi-cog, .icon-cog,
+  .fa-trash, .fa-trash-alt, .fa-trash-can, .mdi-delete, .mdi-trash-can-outline, .icon-trash,
+  .fa-pen, .fa-pencil, .fa-pencil-alt, .fa-edit, .fa-pen-to-square, .mdi-pencil, .icon-pencil,
+  .fa-plus, .fa-plus-circle, .fa-circle-plus, .mdi-plus, .icon-plus,
+  .fa-minus, .fa-minus-circle, .fa-circle-minus, .mdi-minus,
+  .fa-times, .fa-xmark, .fa-close, .fa-remove, .mdi-close,
+  .fa-check, .fa-check-circle, .fa-circle-check, .mdi-check,
+  .fa-info, .fa-info-circle, .fa-circle-info, .mdi-information-outline, .mdi-information, .icon-info-circle,
+  .fa-exclamation-triangle, .fa-triangle-exclamation, .fa-exclamation-circle, .fa-circle-exclamation, .mdi-alert, .mdi-alert-circle,
+  .fa-star, .mdi-star, .mdi-star-outline,
+  .fa-heart, .mdi-heart, .mdi-heart-outline,
+  .fa-bookmark, .mdi-bookmark, .mdi-bookmark-outline,
+  .fa-folder, .fa-folder-open, .mdi-folder, .mdi-folder-outline,
+  .fa-file, .fa-file-alt, .fa-file-lines, .mdi-file-document-outline, .mdi-file-outline,
+  .fa-lock, .mdi-lock, .mdi-lock-outline,
+  .fa-unlock, .fa-lock-open, .mdi-lock-open-outline, .icon-unlock,
+  .fa-eye, .mdi-eye, .mdi-eye-outline,
+  .fa-eye-slash, .mdi-eye-off, .mdi-eye-off-outline,
+  .fa-sign-in-alt, .fa-right-to-bracket, .mdi-login,
+  .fa-sign-out-alt, .fa-right-from-bracket, .mdi-logout,
+  .fa-link, .mdi-link, .mdi-link-variant,
+  .fa-external-link-alt, .fa-up-right-from-square, .mdi-open-in-new,
+  .fa-globe, .fa-earth-europe, .mdi-web, .mdi-earth,
+  .fa-bell, .mdi-bell, .mdi-bell-outline,
+  .fa-filter, .mdi-filter-outline,
+  .fa-list, .fa-list-ul, .mdi-format-list-bulleted,
+  .fa-th, .fa-th-large, .fa-table-cells, .fa-grip, .mdi-view-grid,
+  .fa-chevron-left, .mdi-chevron-left,
+  .fa-chevron-right, .mdi-chevron-right,
+  .fa-chevron-up, .mdi-chevron-up,
+  .fa-chevron-down, .mdi-chevron-down, .icon-caret-down,
+  .fa-arrow-left, .mdi-arrow-left,
+  .fa-arrow-right, .mdi-arrow-right,
+  .fa-arrow-up, .mdi-arrow-up,
+  .fa-arrow-down, .mdi-arrow-down,
+  .fa-graduation-cap, .mdi-school, .mdi-school-outline,
+  .fa-map-marker-alt, .fa-location-dot, .mdi-map-marker,
+  .fa-phone, .mdi-phone,
+  .fa-comment, .fa-comments, .fa-comment-dots, .mdi-comment-outline,
+  .fa-archive, .fa-box-archive, .mdi-archive-outline,
+  .fa-code, .mdi-code-tags,
+  .fa-play, .mdi-play,
+  .fa-pause, .mdi-pause,
+  .fa-volume-up, .fa-volume-high, .mdi-volume-high,
+  .fa-sun, .mdi-white-balance-sunny,
+  .fa-moon, .mdi-weather-night,
+  .fa-wheelchair, .fa-universal-access, .mdi-wheelchair-accessibility,
+  .fa-id-card, .fa-address-card, .mdi-card-account-details-outline,
+  .fa-tasks, .fa-list-check, .mdi-format-list-checks,
+  .fa-image, .fa-images, .mdi-image-outline,
+  .fa-download, .mdi-download,
+  .fa-upload, .mdi-upload,
+  .fa-newspaper, .mdi-newspaper,
+  .fa-qrcode, .mdi-qrcode
+):not(.fa-brands):not(.fa-facebook):not(.fa-facebook-f):not(.fa-linkedin):not(.fa-linkedin-in):not(.fa-instagram):not(.fa-youtube):not(.fa-twitter):not(.fa-x-twitter):not(.fa-github)::before {
+  -webkit-text-fill-color: transparent !important;
+  background-color: currentColor !important;
+  -webkit-mask-size: contain !important;
+  mask-size: contain !important;
+  -webkit-mask-repeat: no-repeat !important;
+  mask-repeat: no-repeat !important;
+  -webkit-mask-position: center !important;
+  mask-position: center !important;
+}
+
+/* Mappings FA / MDI / Mahara -> Papicons */
+:is(.fa-search, .fa-magnifying-glass, .mdi-magnify, .icon-search)::before { -webkit-mask-image: var(--papicon-search) !important; mask-image: var(--papicon-search) !important; }
+:is(.fa-home, .fa-house, .mdi-home, .mdi-home-outline, .icon-home)::before { -webkit-mask-image: var(--papicon-home) !important; mask-image: var(--papicon-home) !important; }
+:is(.fa-bars, .fa-navicon, .mdi-menu)::before { -webkit-mask-image: var(--papicon-menu) !important; mask-image: var(--papicon-menu) !important; }
+:is(.fa-user, .fa-user-circle, .mdi-account, .mdi-account-circle, .icon-users)::before { -webkit-mask-image: var(--papicon-user) !important; mask-image: var(--papicon-user) !important; }
+:is(.fa-envelope, .fa-envelope-open, .mdi-email, .mdi-email-outline)::before { -webkit-mask-image: var(--papicon-mail) !important; mask-image: var(--papicon-mail) !important; }
+:is(.fa-calendar, .fa-calendar-alt, .fa-calendar-days, .mdi-calendar)::before { -webkit-mask-image: var(--papicon-calendar) !important; mask-image: var(--papicon-calendar) !important; }
+:is(.fa-clock, .fa-clock-o, .mdi-clock-outline, .mdi-clock)::before { -webkit-mask-image: var(--papicon-clock) !important; mask-image: var(--papicon-clock) !important; }
+:is(.fa-cog, .fa-cogs, .fa-gear, .fa-gears, .mdi-cog, .icon-cog)::before { -webkit-mask-image: var(--papicon-gears) !important; mask-image: var(--papicon-gears) !important; }
+:is(.fa-trash, .fa-trash-alt, .fa-trash-can, .mdi-delete, .mdi-trash-can-outline, .icon-trash)::before { -webkit-mask-image: var(--papicon-trash) !important; mask-image: var(--papicon-trash) !important; }
+:is(.fa-pen, .fa-pencil, .fa-pencil-alt, .fa-edit, .fa-pen-to-square, .mdi-pencil, .icon-pencil)::before { -webkit-mask-image: var(--papicon-pen) !important; mask-image: var(--papicon-pen) !important; }
+:is(.fa-plus, .fa-plus-circle, .fa-circle-plus, .mdi-plus, .icon-plus)::before { -webkit-mask-image: var(--papicon-plus) !important; mask-image: var(--papicon-plus) !important; }
+:is(.fa-minus, .fa-minus-circle, .fa-circle-minus, .mdi-minus)::before { -webkit-mask-image: var(--papicon-minus) !important; mask-image: var(--papicon-minus) !important; }
+:is(.fa-times, .fa-xmark, .fa-close, .fa-remove, .mdi-close)::before { -webkit-mask-image: var(--papicon-cross) !important; mask-image: var(--papicon-cross) !important; }
+:is(.fa-check, .fa-check-circle, .fa-circle-check, .mdi-check)::before { -webkit-mask-image: var(--papicon-check) !important; mask-image: var(--papicon-check) !important; }
+:is(.fa-info, .fa-info-circle, .fa-circle-info, .mdi-information-outline, .mdi-information, .icon-info-circle)::before { -webkit-mask-image: var(--papicon-info-box) !important; mask-image: var(--papicon-info-box) !important; }
+:is(.fa-exclamation-triangle, .fa-triangle-exclamation, .mdi-alert)::before { -webkit-mask-image: var(--papicon-alert-triangle) !important; mask-image: var(--papicon-alert-triangle) !important; }
+:is(.fa-exclamation-circle, .fa-circle-exclamation, .mdi-alert-circle)::before { -webkit-mask-image: var(--papicon-alert-circle) !important; mask-image: var(--papicon-alert-circle) !important; }
+:is(.fa-star, .mdi-star, .mdi-star-outline)::before { -webkit-mask-image: var(--papicon-star) !important; mask-image: var(--papicon-star) !important; }
+:is(.fa-heart, .mdi-heart, .mdi-heart-outline)::before { -webkit-mask-image: var(--papicon-heart) !important; mask-image: var(--papicon-heart) !important; }
+:is(.fa-bookmark, .mdi-bookmark, .mdi-bookmark-outline)::before { -webkit-mask-image: var(--papicon-bookmark) !important; mask-image: var(--papicon-bookmark) !important; }
+:is(.fa-folder, .fa-folder-open, .mdi-folder, .mdi-folder-outline)::before { -webkit-mask-image: var(--papicon-folder) !important; mask-image: var(--papicon-folder) !important; }
+:is(.fa-file, .fa-file-alt, .fa-file-lines, .mdi-file-document-outline, .mdi-file-outline)::before { -webkit-mask-image: var(--papicon-paper) !important; mask-image: var(--papicon-paper) !important; }
+:is(.fa-lock, .mdi-lock, .mdi-lock-outline, .fa-eye-slash, .mdi-eye-off, .mdi-eye-off-outline)::before { -webkit-mask-image: var(--papicon-lock) !important; mask-image: var(--papicon-lock) !important; }
+:is(.fa-unlock, .fa-lock-open, .mdi-lock-open-outline, .icon-unlock)::before { -webkit-mask-image: var(--papicon-unlock) !important; mask-image: var(--papicon-unlock) !important; }
+:is(.fa-eye, .mdi-eye, .mdi-eye-outline)::before { -webkit-mask-image: var(--papicon-password) !important; mask-image: var(--papicon-password) !important; }
+:is(.fa-sign-in-alt, .fa-right-to-bracket, .mdi-login)::before { -webkit-mask-image: var(--papicon-login) !important; mask-image: var(--papicon-login) !important; }
+:is(.fa-sign-out-alt, .fa-right-from-bracket, .mdi-logout)::before { -webkit-mask-image: var(--papicon-logout) !important; mask-image: var(--papicon-logout) !important; }
+:is(.fa-link, .mdi-link, .mdi-link-variant)::before { -webkit-mask-image: var(--papicon-link) !important; mask-image: var(--papicon-link) !important; }
+:is(.fa-external-link-alt, .fa-up-right-from-square, .mdi-open-in-new)::before { -webkit-mask-image: var(--papicon-external-link) !important; mask-image: var(--papicon-external-link) !important; }
+:is(.fa-globe, .fa-earth-europe, .mdi-web, .mdi-earth)::before { -webkit-mask-image: var(--papicon-globe) !important; mask-image: var(--papicon-globe) !important; }
+:is(.fa-bell, .mdi-bell, .mdi-bell-outline)::before { -webkit-mask-image: var(--papicon-bell) !important; mask-image: var(--papicon-bell) !important; }
+:is(.fa-filter, .mdi-filter-outline)::before { -webkit-mask-image: var(--papicon-filter) !important; mask-image: var(--papicon-filter) !important; }
+:is(.fa-list, .fa-list-ul, .mdi-format-list-bulleted)::before { -webkit-mask-image: var(--papicon-list) !important; mask-image: var(--papicon-list) !important; }
+:is(.fa-th, .fa-th-large, .fa-table-cells, .fa-grip, .mdi-view-grid)::before { -webkit-mask-image: var(--papicon-grid) !important; mask-image: var(--papicon-grid) !important; }
+:is(.fa-chevron-left, .mdi-chevron-left)::before { -webkit-mask-image: var(--papicon-chevron-left) !important; mask-image: var(--papicon-chevron-left) !important; }
+:is(.fa-chevron-right, .mdi-chevron-right)::before { -webkit-mask-image: var(--papicon-chevron-right) !important; mask-image: var(--papicon-chevron-right) !important; }
+:is(.fa-chevron-up, .mdi-chevron-up)::before { -webkit-mask-image: var(--papicon-chevron-up) !important; mask-image: var(--papicon-chevron-up) !important; }
+:is(.fa-chevron-down, .mdi-chevron-down, .icon-caret-down)::before { -webkit-mask-image: var(--papicon-chevron-down) !important; mask-image: var(--papicon-chevron-down) !important; }
+:is(.fa-arrow-left, .mdi-arrow-left)::before { -webkit-mask-image: var(--papicon-arrow-left) !important; mask-image: var(--papicon-arrow-left) !important; }
+:is(.fa-arrow-right, .mdi-arrow-right)::before { -webkit-mask-image: var(--papicon-arrow-right) !important; mask-image: var(--papicon-arrow-right) !important; }
+:is(.fa-arrow-up, .mdi-arrow-up)::before { -webkit-mask-image: var(--papicon-arrow-up) !important; mask-image: var(--papicon-arrow-up) !important; }
+:is(.fa-arrow-down, .mdi-arrow-down)::before { -webkit-mask-image: var(--papicon-arrow-down) !important; mask-image: var(--papicon-arrow-down) !important; }
+:is(.fa-graduation-cap, .mdi-school, .mdi-school-outline)::before { -webkit-mask-image: var(--papicon-graduation-hat) !important; mask-image: var(--papicon-graduation-hat) !important; }
+:is(.fa-map-marker-alt, .fa-location-dot, .mdi-map-marker)::before { -webkit-mask-image: var(--papicon-map-pin) !important; mask-image: var(--papicon-map-pin) !important; }
+:is(.fa-phone, .mdi-phone)::before { -webkit-mask-image: var(--papicon-phone) !important; mask-image: var(--papicon-phone) !important; }
+:is(.fa-comment, .fa-comments, .fa-comment-dots, .mdi-comment-outline)::before { -webkit-mask-image: var(--papicon-text-bubble) !important; mask-image: var(--papicon-text-bubble) !important; }
+:is(.fa-archive, .fa-box-archive, .mdi-archive-outline)::before { -webkit-mask-image: var(--papicon-archive) !important; mask-image: var(--papicon-archive) !important; }
+:is(.fa-code, .mdi-code-tags)::before { -webkit-mask-image: var(--papicon-code) !important; mask-image: var(--papicon-code) !important; }
+:is(.fa-play, .mdi-play)::before { -webkit-mask-image: var(--papicon-play) !important; mask-image: var(--papicon-play) !important; }
+:is(.fa-pause, .mdi-pause)::before { -webkit-mask-image: var(--papicon-pause) !important; mask-image: var(--papicon-pause) !important; }
+:is(.fa-volume-up, .fa-volume-high, .mdi-volume-high)::before { -webkit-mask-image: var(--papicon-volume) !important; mask-image: var(--papicon-volume) !important; }
+:is(.fa-sun, .mdi-white-balance-sunny)::before { -webkit-mask-image: var(--papicon-sun) !important; mask-image: var(--papicon-sun) !important; }
+:is(.fa-moon, .mdi-weather-night)::before { -webkit-mask-image: var(--papicon-moon) !important; mask-image: var(--papicon-moon) !important; }
+:is(.fa-wheelchair, .fa-universal-access, .mdi-wheelchair-accessibility)::before { -webkit-mask-image: var(--papicon-accessibility) !important; mask-image: var(--papicon-accessibility) !important; }
+:is(.fa-id-card, .fa-address-card, .mdi-card-account-details-outline)::before { -webkit-mask-image: var(--papicon-card) !important; mask-image: var(--papicon-card) !important; }
+:is(.fa-tasks, .fa-list-check, .mdi-format-list-checks)::before { -webkit-mask-image: var(--papicon-tasks) !important; mask-image: var(--papicon-tasks) !important; }
+:is(.fa-image, .fa-images, .mdi-image-outline)::before { -webkit-mask-image: var(--papicon-gallery) !important; mask-image: var(--papicon-gallery) !important; }
+:is(.fa-download, .mdi-download)::before { -webkit-mask-image: var(--papicon-arrow-down-box) !important; mask-image: var(--papicon-arrow-down-box) !important; }
+:is(.fa-upload, .mdi-upload)::before { -webkit-mask-image: var(--papicon-arrow-up-box) !important; mask-image: var(--papicon-arrow-up-box) !important; }
+:is(.fa-newspaper, .mdi-newspaper)::before { -webkit-mask-image: var(--papicon-newspaper) !important; mask-image: var(--papicon-newspaper) !important; }
+:is(.fa-qrcode, .mdi-qrcode)::before { -webkit-mask-image: var(--papicon-qr-code) !important; mask-image: var(--papicon-qr-code) !important; }
+
+/* Webmail Roundcube Elastic : glyphes masques sans casser le gabarit natif */
+:is(
+  #taskmenu a.compose,
+  .floating-action-buttons a.button.compose,
+  #taskmenu a.mail,
+  #taskmenu a.contacts,
+  #taskmenu a.settings,
+  #taskmenu a.logout,
+  #taskmenu a.theme-dark,
+  #taskmenu a.theme-light,
+  #taskmenu a.ent,
+  #taskmenu a[href*="ent"],
+  .folderlist li.mailbox > a,
+  .menu.toolbar a.select,
+  .menu.toolbar a.threads,
+  .menu.toolbar a.options,
+  .menu.toolbar a.checkmail,
+  .menu.toolbar a.refresh,
+  .menu.toolbar a.reply,
+  .menu.toolbar a.reply-all,
+  .menu.toolbar a.forward,
+  .menu.toolbar a.delete,
+  .menu.toolbar a.junk,
+  .menu.toolbar a.mark,
+  .menu.toolbar a.more,
+  .searchbar form
+)::before {
+  -webkit-text-fill-color: transparent !important;
+  background-color: currentColor !important;
+  -webkit-mask: var(--papicon-paper) center / contain no-repeat !important;
+  mask: var(--papicon-paper) center / contain no-repeat !important;
+}
+
+#taskmenu a.compose::before,
+.floating-action-buttons a.button.compose::before { -webkit-mask-image: var(--papicon-pen-alt) !important; mask-image: var(--papicon-pen-alt) !important; }
+#taskmenu a.mail::before { -webkit-mask-image: var(--papicon-mail) !important; mask-image: var(--papicon-mail) !important; }
+#taskmenu a.contacts::before { -webkit-mask-image: var(--papicon-user) !important; mask-image: var(--papicon-user) !important; }
+#taskmenu a.settings::before { -webkit-mask-image: var(--papicon-gears) !important; mask-image: var(--papicon-gears) !important; }
+#taskmenu a.logout::before { -webkit-mask-image: var(--papicon-logout) !important; mask-image: var(--papicon-logout) !important; }
+#taskmenu a.theme-dark::before { -webkit-mask-image: var(--papicon-moon) !important; mask-image: var(--papicon-moon) !important; }
+#taskmenu a.theme-light::before { -webkit-mask-image: var(--papicon-sun) !important; mask-image: var(--papicon-sun) !important; }
+#taskmenu a.ent::before,
+#taskmenu a[href*="ent"]::before { -webkit-mask-image: var(--papicon-graduation-hat) !important; mask-image: var(--papicon-graduation-hat) !important; }
+
+.folderlist li.mailbox > a::before { -webkit-mask-image: var(--papicon-folder) !important; mask-image: var(--papicon-folder) !important; }
+.folderlist li.mailbox.inbox > a::before { -webkit-mask-image: var(--papicon-mail) !important; mask-image: var(--papicon-mail) !important; }
+.folderlist li.mailbox.drafts > a::before { -webkit-mask-image: var(--papicon-pen) !important; mask-image: var(--papicon-pen) !important; }
+.folderlist li.mailbox.sent > a::before { -webkit-mask-image: var(--papicon-arrow-right-up-box) !important; mask-image: var(--papicon-arrow-right-up-box) !important; }
+.folderlist li.mailbox.junk > a::before { -webkit-mask-image: var(--papicon-alert-triangle) !important; mask-image: var(--papicon-alert-triangle) !important; }
+.folderlist li.mailbox.trash > a::before { -webkit-mask-image: var(--papicon-trash) !important; mask-image: var(--papicon-trash) !important; }
+.folderlist li.mailbox.archive > a::before { -webkit-mask-image: var(--papicon-archive) !important; mask-image: var(--papicon-archive) !important; }
+
+.menu.toolbar a.select::before { -webkit-mask-image: var(--papicon-check) !important; mask-image: var(--papicon-check) !important; }
+.menu.toolbar a.threads::before { -webkit-mask-image: var(--papicon-text-bubble) !important; mask-image: var(--papicon-text-bubble) !important; }
+.menu.toolbar a.options::before { -webkit-mask-image: var(--papicon-gears) !important; mask-image: var(--papicon-gears) !important; }
+.menu.toolbar a.checkmail::before,
+.menu.toolbar a.refresh::before { -webkit-mask-image: var(--papicon-sparkles) !important; mask-image: var(--papicon-sparkles) !important; }
+.menu.toolbar a.reply::before { -webkit-mask-image: var(--papicon-arrow-left) !important; mask-image: var(--papicon-arrow-left) !important; }
+.menu.toolbar a.reply-all::before { -webkit-mask-image: var(--papicon-arrow-left-box) !important; mask-image: var(--papicon-arrow-left-box) !important; }
+.menu.toolbar a.forward::before { -webkit-mask-image: var(--papicon-arrow-right) !important; mask-image: var(--papicon-arrow-right) !important; }
+.menu.toolbar a.delete::before { -webkit-mask-image: var(--papicon-trash) !important; mask-image: var(--papicon-trash) !important; }
+.menu.toolbar a.junk::before { -webkit-mask-image: var(--papicon-alert-triangle) !important; mask-image: var(--papicon-alert-triangle) !important; }
+.menu.toolbar a.mark::before { -webkit-mask-image: var(--papicon-bookmark) !important; mask-image: var(--papicon-bookmark) !important; }
+.menu.toolbar a.more::before { -webkit-mask-image: var(--papicon-menu) !important; mask-image: var(--papicon-menu) !important; }
+.searchbar form::before { -webkit-mask-image: var(--papicon-search) !important; mask-image: var(--papicon-search) !important; }

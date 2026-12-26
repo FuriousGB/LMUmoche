@@ -1,0 +1,147 @@
+{
+  "manifest_version": 3,
+  "name": "LMU Redesign",
+  "version": "1.0.0",
+  "description": "Modernisation visuelle sobre, accessible (WCAG AA) et sans FOUC des portails numériques de Le Mans Université, basée sur Radix Colors et Open Props.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "lmu-redesign@univ-lemans.local",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://cas.univ-lemans.fr/*"
+      ],
+      "css": [
+        "src/vendor/design-primitives.css",
+        "src/styles/tokens.css",
+        "src/styles/global.css",
+        "src/styles/pages/cas.css"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "*://ent.univ-lemans.fr/*",
+        "*://mon-ent-etudiant.univ-lemans.fr/*",
+        "*://intranet.univ-lemans.fr/*"
+      ],
+      "css": [
+        "src/vendor/design-primitives.css",
+        "src/styles/tokens.css",
+        "src/styles/global.css",
+        "src/styles/pages/ent.css"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://webmail.univ-lemans.fr/*"
+      ],
+      "css": [
+        "src/vendor/design-primitives.css",
+        "src/styles/tokens.css",
+        "src/styles/global.css",
+        "src/styles/pages/webmail.css"
+      ],
+      "all_frames": true,
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://umtice.univ-lemans.fr/*"
+      ],
+      "css": [
+        "src/vendor/design-primitives.css",
+        "src/styles/tokens.css",
+        "src/styles/global.css",
+        "src/styles/pages/moodle.css"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://umbox.univ-lemans.fr/*"
+      ],
+      "css": [
+        "src/vendor/design-primitives.css",
+        "src/styles/tokens.css",
+        "src/styles/global.css",
+        "src/styles/pages/umbox.css"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "*://csu.univ-lemans.fr/*",
+        "https://demande.univ-lemans.fr/*"
+      ],
+      "css": [
+        "src/vendor/design-primitives.css",
+        "src/styles/tokens.css",
+        "src/styles/global.css",
+        "src/styles/pages/glpi.css"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://ecandidat.univ-lemans.fr/*"
+      ],
+      "css": [
+        "src/vendor/design-primitives.css",
+        "src/styles/tokens.css",
+        "src/styles/global.css",
+        "src/styles/pages/ecandidat.css"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "*://activation.univ-lemans.fr/*"
+      ],
+      "css": [
+        "src/vendor/design-primitives.css",
+        "src/styles/tokens.css",
+        "src/styles/global.css",
+        "src/styles/pages/activation.css"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "*://bibliotheques.univ-lemans.fr/*"
+      ],
+      "css": [
+        "src/vendor/design-primitives.css",
+        "src/styles/tokens.css",
+        "src/styles/global.css",
+        "src/styles/pages/bu.css"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "*://ent.univ-lemans.fr/*",
+        "*://mon-ent-etudiant.univ-lemans.fr/*",
+        "*://intranet.univ-lemans.fr/*",
+        "https://webmail.univ-lemans.fr/*",
+        "https://umtice.univ-lemans.fr/*",
+        "https://demande.univ-lemans.fr/*",
+        "https://ecandidat.univ-lemans.fr/*",
+        "*://bibliotheques.univ-lemans.fr/*"
+      ],
+      "js": [
+        "src/content/observer.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
