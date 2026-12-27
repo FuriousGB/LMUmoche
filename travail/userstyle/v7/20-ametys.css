@@ -156,8 +156,10 @@
   }
 
   html body .menuPrincipal .listItems .li-categorie a {
-    border-radius: var(--md-sys-shape-pill) !important;
+    border-radius: var(--md-sys-shape-md) !important;
     color: var(--lmu-nav-fg) !important;
+    min-height: 40px;
+    padding-inline: var(--lmu-space-3) !important;
   }
 
   html body .menuPrincipal .listItems .li-categorie a i {
@@ -167,6 +169,13 @@
   html body .menuPrincipal .listItems a:hover {
     background: var(--lmu-nav-hover) !important;
     color: var(--lmu-nav-fg) !important;
+  }
+
+  html body .menuPrincipal .listItems a[aria-current="page"],
+  html body .menuPrincipal .listItems a.active,
+  html body .menuPrincipal .listItems .active > a {
+    background: var(--lmu-nav-active-bg) !important;
+    color: var(--lmu-nav-active-fg) !important;
   }
 
   html body .menuPrincipal .listItems a:hover i {

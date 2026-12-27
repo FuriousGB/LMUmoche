@@ -18,7 +18,7 @@
   --lmu-space-8: 32px;
 
   /* Rayons unifies */
-  --lmu-radius-sm: 6px;
+  --lmu-radius-sm: 4px;
   --lmu-radius-md: 8px;
   --lmu-radius-lg: 12px;
   --lmu-radius-xl: 16px;
@@ -27,28 +27,28 @@
   /* Ombres (strictement popovers/dropdowns/modales) */
   --lmu-shadow-popover: 0 4px 16px rgba(17, 22, 37, 0.08);
 
-  /* Palette Surface-First Mode Clair (contrastes verifies >= 4.5:1 / >= 3:1) */
-  --lmu-bg: #F7F8FB;
+  /* Palette campus : encre froide, surfaces neutres, orange reserve aux actions */
+  --lmu-bg: #F5F6F8;
   --lmu-surface: #FFFFFF;
-  --lmu-surface-subtle: #F0F2F7;
-  --lmu-border: #E2E6F0;
-  --lmu-border-strong: #8792AB;
-  --lmu-text: #111625;
-  --lmu-text-muted: #525B72;
+  --lmu-surface-subtle: #EEF1F5;
+  --lmu-border: #DCE1E9;
+  --lmu-border-strong: #78849A;
+  --lmu-text: #172033;
+  --lmu-text-muted: #4B566B;
 
-  --lmu-primary: #C83D14;
-  --lmu-primary-hover: #A9310E;
-  --lmu-primary-active: #8E280B;
+  --lmu-primary: #B63D18;
+  --lmu-primary-hover: #96300F;
+  --lmu-primary-active: #7A280D;
   --lmu-on-primary: #FFFFFF;
-  --lmu-primary-soft: #FDECE6;
-  --lmu-on-primary-soft: #6E1C06;
+  --lmu-primary-soft: #FBE8E1;
+  --lmu-on-primary-soft: #64230F;
 
-  --lmu-link: #B0330E;
-  --lmu-link-hover: #8E280B;
+  --lmu-link: #A53716;
+  --lmu-link-hover: #7A280D;
 
-  --lmu-brand-navy: #282F63;
+  --lmu-brand-navy: #243052;
   --lmu-on-brand-navy: #FFFFFF;
-  --lmu-brand-navy-muted: #D9E2F5;
+  --lmu-brand-navy-muted: #D9E0F0;
 
   --lmu-info: #145861;
   --lmu-info-soft: #E5F4F6;
@@ -60,12 +60,13 @@
   --lmu-danger-soft: #FDEAEA;
 
   /* Navigation */
-  --lmu-nav-bg: #282F63;
+  --lmu-nav-bg: #243052;
   --lmu-nav-fg: #FFFFFF;
-  --lmu-nav-muted: #D5DDF2;
-  --lmu-nav-border: #3B4380;
-  --lmu-nav-hover: rgba(255, 255, 255, 0.14);
-  --lmu-nav-active-bg: #C83D14;
+  --lmu-nav-muted: #D9E0F0;
+  --lmu-nav-border: #3B496E;
+  --lmu-nav-field: #344263;
+  --lmu-nav-hover: rgba(255, 255, 255, 0.10);
+  --lmu-nav-active-bg: #B63D18;
   --lmu-nav-active-fg: #FFFFFF;
 
   /* Alias compatibilite interne */
@@ -76,15 +77,18 @@
   --md-sys-color-primary-container: var(--lmu-primary-soft);
   --md-sys-color-on-primary-container: var(--lmu-on-primary-soft);
 
-  --md-sys-color-secondary: #282F63;
+  --md-sys-color-secondary: #243052;
   --md-sys-color-on-secondary: #FFFFFF;
-  --md-sys-color-secondary-container: #EAEFF8;
-  --md-sys-color-on-secondary-container: #18204B;
+  --md-sys-color-secondary-container: #E8ECF5;
+  --md-sys-color-on-secondary-container: #1D2948;
 
   --md-sys-color-tertiary: var(--lmu-info);
   --md-sys-color-on-tertiary: #FFFFFF;
   --md-sys-color-tertiary-container: var(--lmu-info-soft);
   --md-sys-color-on-tertiary-container: #0D3D44;
+
+  --md-sys-color-warning-container: #FFF5DC;
+  --md-sys-color-on-warning-container: #5A3A00;
 
   --md-sys-color-error: var(--lmu-danger);
   --md-sys-color-on-error: #FFFFFF;
@@ -98,8 +102,8 @@
   --md-sys-color-on-surface-variant: var(--lmu-text-muted);
   --md-sys-color-surface-container-low: var(--lmu-surface-subtle);
   --md-sys-color-surface-container: var(--lmu-surface-subtle);
-  --md-sys-color-surface-container-high: #E7EAF2;
-  --md-sys-color-surface-container-highest: #DDE2EE;
+  --md-sys-color-surface-container-high: #E6EAF0;
+  --md-sys-color-surface-container-highest: #DCE2EA;
 
   --md-sys-color-outline: var(--lmu-border-strong);
   --md-sys-color-outline-variant: var(--lmu-border);
@@ -121,27 +125,27 @@
   :root {
     --lmu-shadow-popover: 0 6px 20px rgba(0, 0, 0, 0.45);
 
-    --lmu-bg: #0E1117;
-    --lmu-surface: #161B24;
-    --lmu-surface-subtle: #1D2330;
-    --lmu-border: #2A3142;
-    --lmu-border-strong: #677494;
-    --lmu-text: #ECEFF6;
-    --lmu-text-muted: #9CA6BC;
+    --lmu-bg: #0D111B;
+    --lmu-surface: #151B27;
+    --lmu-surface-subtle: #1B2432;
+    --lmu-border: #2D3748;
+    --lmu-border-strong: #7D8AA3;
+    --lmu-text: #F3F5FA;
+    --lmu-text-muted: #A9B4C7;
 
-    --lmu-primary: #FF8559;
-    --lmu-primary-hover: #FFA07D;
-    --lmu-primary-active: #FFB89E;
-    --lmu-on-primary: #1E0700;
-    --lmu-primary-soft: #3B1E16;
-    --lmu-on-primary-soft: #FFD6C8;
+    --lmu-primary: #FF936C;
+    --lmu-primary-hover: #FFAD8E;
+    --lmu-primary-active: #FFC1A9;
+    --lmu-on-primary: #271008;
+    --lmu-primary-soft: #3B2119;
+    --lmu-on-primary-soft: #FFD8CB;
 
-    --lmu-link: #FF9E7A;
-    --lmu-link-hover: #FFBE9E;
+    --lmu-link: #FFAE8D;
+    --lmu-link-hover: #FFC6AD;
 
-    --lmu-brand-navy: #181E3E;
+    --lmu-brand-navy: #151D36;
     --lmu-on-brand-navy: #F2F5FC;
-    --lmu-brand-navy-muted: #9FB0DC;
+    --lmu-brand-navy-muted: #AEBADB;
 
     --lmu-info: #6ECAD4;
     --lmu-info-soft: #14363C;
@@ -152,26 +156,30 @@
     --lmu-danger: #FF7B72;
     --lmu-danger-soft: #3D1616;
 
-    --lmu-nav-bg: #141926;
-    --lmu-nav-fg: #ECEFF6;
-    --lmu-nav-muted: #A4B0C9;
-    --lmu-nav-border: #2A3142;
+    --lmu-nav-bg: #111827;
+    --lmu-nav-fg: #F3F5FA;
+    --lmu-nav-muted: #B7C1D4;
+    --lmu-nav-border: #303B50;
+    --lmu-nav-field: #202B3D;
     --lmu-nav-hover: rgba(255, 255, 255, 0.08);
-    --lmu-nav-active-bg: #FF8559;
-    --lmu-nav-active-fg: #1E0700;
+    --lmu-nav-active-bg: #FF936C;
+    --lmu-nav-active-fg: #271008;
 
-    --md-sys-color-secondary: #A9BCE8;
-    --md-sys-color-on-secondary: #0F1730;
-    --md-sys-color-secondary-container: #222B45;
-    --md-sys-color-on-secondary-container: #DCE5F8;
+    --md-sys-color-secondary: #B7C5E9;
+    --md-sys-color-on-secondary: #121A2B;
+    --md-sys-color-secondary-container: #263149;
+    --md-sys-color-on-secondary-container: #E2E9F8;
 
     --md-sys-color-tertiary-container: var(--lmu-info-soft);
     --md-sys-color-on-tertiary-container: #B9EDF2;
 
+    --md-sys-color-warning-container: #382B0E;
+    --md-sys-color-on-warning-container: #FFE2A3;
+
     --md-sys-color-on-error-container: #FFD8D5;
 
-    --md-sys-color-surface-container-high: #232A39;
-    --md-sys-color-surface-container-highest: #2C3447;
+    --md-sys-color-surface-container-high: #232C3B;
+    --md-sys-color-surface-container-highest: #2B3547;
 
     --lmu-input-bg: #121620;
   }

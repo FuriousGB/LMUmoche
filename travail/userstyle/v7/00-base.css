@@ -22,6 +22,50 @@ html {
   font-family: var(--lmu-font-mono);
 }
 
+/* Lisibilite et ergonomie de base pour les applications legacy non specialisees */
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(
+  button,
+  input[type="button"],
+  input[type="submit"],
+  input[type="reset"],
+  [role="button"]
+) {
+  min-height: 40px;
+  border-radius: var(--lmu-radius-md);
+  cursor: pointer;
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(
+  input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]):not([type="reset"]):not([type="range"]):not([type="color"]):not([type="file"]):not(.mdc-text-field__input),
+  select,
+  textarea
+) {
+  min-height: 40px;
+  padding: var(--lmu-space-2) var(--lmu-space-3);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(
+  button,
+  input[type="button"],
+  input[type="submit"],
+  input[type="reset"],
+  [role="button"]
+):not(.btn-primary):not(.primary):not([class*="danger"]) {
+  background-color: var(--lmu-surface);
+  color: var(--lmu-text);
+  border: 1px solid var(--lmu-border-strong);
+}
+
+:where(body:not(#tinymce):not(.iframe):not(.mce-content-body)) :where(
+  button,
+  input[type="button"],
+  input[type="submit"],
+  input[type="reset"],
+  [role="button"]
+):not(:disabled):hover {
+  border-color: var(--lmu-primary);
+}
+
 /* Exclusion stricte des polices d'icones */
 :is(.fa, .fas, .far, .fal, .fab, .mdi, .v-icon, .material-icons, [class*="icon-"]) {
   font-family: inherit;

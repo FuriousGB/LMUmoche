@@ -7,7 +7,7 @@ labels: bug
 
 ## Portail concerne
 - URL (sans parametres personnels) :
-- Version du theme : (ex. `v7.0.0-beta.1`)
+- Version du theme : (ex. `v8.0.0`)
 
 ## Environnement
 - Navigateur : (Firefox / Zen / autre)

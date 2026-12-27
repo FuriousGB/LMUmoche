@@ -2,21 +2,20 @@
 
 # LMUmoche
 
-**Refonte visuelle expérimentale des portails de Le Mans Université pour Stylus**
+**Refonte visuelle cohérente des portails de Le Mans Université pour Stylus**
 
 [![Release](https://img.shields.io/github/v/release/FuriousGB/LMUmoche?include_prereleases&style=flat-square&label=release&color=C83D14)](https://github.com/FuriousGB/LMUmoche/releases)
-[![Statut](https://img.shields.io/badge/statut-b%C3%AAta%20%2F%20vibecod%C3%A9-D97706?style=flat-square)](https://github.com/FuriousGB/LMUmoche/releases)
+[![Version](https://img.shields.io/badge/version-8.0.0-243052?style=flat-square)](https://github.com/FuriousGB/LMUmoche)
 [![Domaines](https://img.shields.io/badge/domaines-88%20%2A.univ--lemans.fr-282F63?style=flat-square)](#-portails-couverts)
 [![Stylus](https://img.shields.io/badge/compatible-Stylus-008080?style=flat-square)](https://addons.mozilla.org/firefox/addon/styl-us/)
 [![Licence](https://img.shields.io/badge/licence-CC%20BY--NC--SA%204.0-blue?style=flat-square)](LICENSE)
 
-[**Télécharger LMU-Redesign.json**](https://github.com/FuriousGB/LMUmoche/releases/tag/v7.0.0-beta.1) · [**Variante UserCSS**](https://github.com/FuriousGB/LMUmoche/releases/tag/v7.0.0-beta.1) · [**Signaler un bug**](https://github.com/FuriousGB/LMUmoche/issues/new/choose)
+[**Télécharger LMU-Redesign.json**](https://raw.githubusercontent.com/FuriousGB/LMUmoche/main/lecture/LMU-Redesign.json) · [**Variante UserCSS**](https://raw.githubusercontent.com/FuriousGB/LMUmoche/main/lecture/LMU-Redesign.user.css) · [**Signaler un bug**](https://github.com/FuriousGB/LMUmoche/issues/new/choose)
 
 </div>
 
-> [!WARNING]
-> Ce projet est **largement vibecodé** (généré en grande partie avec des assistants IA) et est **en bêta, pour le moment très mauvais**.
-> Attendez-vous à des bugs visuels, des contrastes imparfaits, des sélecteurs cassés sur les pages authentifiées et des choix CSS parfois maladroits. Utilisez-le à vos risques et périls.
+> [!NOTE]
+> Le thème harmonise les portails recensés, mais ne remplace pas leurs interfaces et ne peut pas garantir un rendu identique sur chaque page, compte ou contenu tiers. Signale les défauts visuels avec une capture anonymisée.
 
 ---
 
@@ -27,7 +26,7 @@
 3. Ouvre **Stylus** → *Gérer*, glisse-dépose le fichier dans la fenêtre et active **LMU Redesign**.
 
 > [!TIP]
-> Le thème suit automatiquement le mode clair/sombre de ton système (`prefers-color-scheme`), embarque les icônes **Papicons (MIT)** en local et inclut une feuille `@media print` propre.
+> Le thème suit automatiquement le mode clair/sombre de ton système (`prefers-color-scheme`), embarque les icônes **Papicons (MIT)** en local et inclut une feuille `@media print` propre. Les formulaires, la navigation et les interactions restent ceux des portails d'origine.
 
 ---
 
@@ -58,7 +57,7 @@ LMUmoche/
 ├── README.md
 ├── LICENSE
 ├── lecture/
-│   ├── LMU-Redesign.json                  # Thème Stylus V7 (22 sections, 88 domaines)
+│   ├── LMU-Redesign.json                  # Thème Stylus V8 (22 sections, 88 domaines)
 │   ├── LMU-Redesign.user.css              # Variante UserCSS
 │   ├── 01-guide-utilisation.md            # Guide d'importation Stylus
 │   ├── 02-fonctionnement-sites-univ.md    # Notes d'architecture des portails
@@ -66,7 +65,7 @@ LMUmoche/
 │   ├── lmu-dom-scraper/                   # Extension de capture anonymisée (optionnelle)
 │   └── donnees/audit-portails-et-oss.json
 └── travail/
-    ├── userstyle/v7/                      # Sources CSS V7 (actives)
+    ├── userstyle/v7/                      # Sources CSS actives du thème V8
     ├── userstyle/v6/                      # Archives V6
     ├── userstyle/src/                     # Archives V5
     ├── userstyle/assets/papicons/         # Icônes SVG Papicons (licence MIT)

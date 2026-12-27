@@ -55,6 +55,7 @@ function checkTokenContrast(tokensCss) {
     ['--lmu-link', '--lmu-surface', 4.5],
     ['--lmu-nav-fg', '--lmu-nav-bg', 4.5],
     ['--lmu-nav-muted', '--lmu-nav-bg', 4.5],
+    ['--md-sys-color-on-warning-container', '--md-sys-color-warning-container', 4.5],
     ['--lmu-border-strong', '--lmu-surface', 3.0],
   ];
 
